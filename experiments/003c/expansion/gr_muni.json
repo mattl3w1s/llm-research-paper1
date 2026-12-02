@@ -1,0 +1,41 @@
+{
+  "n": 166,
+  "sample": [
+    {
+      "id": "wikidata_gr_muni:Q12275550",
+      "subject": "Edessa Municipality",
+      "prompt": "The capital of Edessa Municipality is",
+      "answer": "Edessa",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_gr_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q12275550",
+      "capital_qid": "Q209978",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_gr_muni:Q12284239",
+      "subject": "Xanthi Municipality",
+      "prompt": "The capital of Xanthi Municipality is",
+      "answer": "Xanthi",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_gr_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q12284239",
+      "capital_qid": "Q210296",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_gr_muni:Q12873422",
+      "subject": "Almopia Municipality",
+      "prompt": "The capital of Almopia Municipality is",
+      "answer": "Aridaia",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_gr_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q12873422",
+      "capital_qid": "Q657852",
+      "expansion": true
+    }
+  ]
+}

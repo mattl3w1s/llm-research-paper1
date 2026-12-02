@@ -1,0 +1,29 @@
+{
+  "n": 41,
+  "sample": [
+    {
+      "id": "wikidata_th_admin:Q11751",
+      "subject": "Nagoya",
+      "prompt": "The capital of Nagoya is",
+      "answer": "Naka-ku",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_th_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q11751",
+      "expansion": true,
+      "test_only_expansion": true
+    },
+    {
+      "id": "wikidata_th_admin:Q15674",
+      "subject": "Kagoshima",
+      "prompt": "The capital of Kagoshima is",
+      "answer": "Yamashita-ch\u014d",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_th_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q15674",
+      "expansion": true,
+      "test_only_expansion": true
+    }
+  ]
+}

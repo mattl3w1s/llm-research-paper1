@@ -1,0 +1,41 @@
+{
+  "n": 28,
+  "sample": [
+    {
+      "id": "wikidata_bg_province:Q113120",
+      "subject": "Sliven Province",
+      "prompt": "The capital of Sliven Province is",
+      "answer": "Sliven",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bg_province",
+      "source_url": "https://www.wikidata.org/wiki/Q113120",
+      "capital_qid": "Q178385",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_bg_province:Q182809",
+      "subject": "Haskovo Province",
+      "prompt": "The capital of Haskovo Province is",
+      "answer": "Haskovo",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bg_province",
+      "source_url": "https://www.wikidata.org/wiki/Q182809",
+      "capital_qid": "Q186254",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_bg_province:Q183487",
+      "subject": "Varna Province",
+      "prompt": "The capital of Varna Province is",
+      "answer": "Varna",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bg_province",
+      "source_url": "https://www.wikidata.org/wiki/Q183487",
+      "capital_qid": "Q6506",
+      "expansion": true
+    }
+  ]
+}

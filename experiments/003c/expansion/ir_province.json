@@ -1,0 +1,41 @@
+{
+  "n": 30,
+  "sample": [
+    {
+      "id": "wikidata_ir_province:Q132945",
+      "subject": "Bushehr Province",
+      "prompt": "The capital of Bushehr Province is",
+      "answer": "Bushehr",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ir_province",
+      "source_url": "https://www.wikidata.org/wiki/Q132945",
+      "capital_qid": "Q158928",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_ir_province:Q134228",
+      "subject": "Ardabil Province",
+      "prompt": "The capital of Ardabil Province is",
+      "answer": "Ardabil",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ir_province",
+      "source_url": "https://www.wikidata.org/wiki/Q134228",
+      "capital_qid": "Q180103",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_ir_province:Q134386",
+      "subject": "Kurdistan Province",
+      "prompt": "The capital of Kurdistan Province is",
+      "answer": "Sanandaj",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ir_province",
+      "source_url": "https://www.wikidata.org/wiki/Q134386",
+      "capital_qid": "Q272093",
+      "expansion": true
+    }
+  ]
+}

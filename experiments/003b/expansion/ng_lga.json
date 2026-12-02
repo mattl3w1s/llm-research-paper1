@@ -1,0 +1,29 @@
+{
+  "n": 19,
+  "sample": [
+    {
+      "id": "wikidata_ng_lga:Q5983588",
+      "subject": "Ibadan North-West",
+      "prompt": "The capital of Ibadan North-West is",
+      "answer": "Onireke",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ng_lga",
+      "source_url": "https://www.wikidata.org/wiki/Q5983588",
+      "capital_qid": "Q115938025",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_ng_lga:Q5983592",
+      "subject": "Ibadan North",
+      "prompt": "The capital of Ibadan North is",
+      "answer": "Agodi-Gate",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ng_lga",
+      "source_url": "https://www.wikidata.org/wiki/Q5983592",
+      "capital_qid": "Q115937833",
+      "expansion": true
+    }
+  ]
+}

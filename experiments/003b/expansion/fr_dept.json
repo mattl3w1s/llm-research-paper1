@@ -1,0 +1,41 @@
+{
+  "n": 197,
+  "sample": [
+    {
+      "id": "wikidata_fr_dept:Q3068",
+      "subject": "Loire-Atlantique",
+      "prompt": "The capital of Loire-Atlantique is",
+      "answer": "Nantes",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_fr_dept",
+      "source_url": "https://www.wikidata.org/wiki/Q3068",
+      "capital_qid": "Q12191",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_fr_dept:Q3083",
+      "subject": "Ain",
+      "prompt": "The capital of Ain is",
+      "answer": "Bourg-en-Bresse",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_fr_dept",
+      "source_url": "https://www.wikidata.org/wiki/Q3083",
+      "capital_qid": "Q133069",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_fr_dept:Q3093",
+      "subject": "Aisne",
+      "prompt": "The capital of Aisne is",
+      "answer": "Laon",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_fr_dept",
+      "source_url": "https://www.wikidata.org/wiki/Q3093",
+      "capital_qid": "Q167141",
+      "expansion": true
+    }
+  ]
+}

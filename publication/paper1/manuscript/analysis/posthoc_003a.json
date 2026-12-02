@@ -1,0 +1,48 @@
+{
+ "label": "post-hoc descriptive; frozen 003a decision unchanged",
+ "source": "experiments/003a/runs/test_1796097257131362000/pairs.jsonl",
+ "n_eligible": 1835,
+ "ni_margin": 0.1,
+ "rate_ni_observed": {
+  "direct_rate": 0.06103542234332425,
+  "composed_rate": 0.05885558583106267,
+  "rate_difference": -0.0021798365122615805,
+  "bootstrap_95": [
+   -0.007084468664850136,
+   0.0027247956403269754
+  ],
+  "one_sided_95_lb": -0.006539509536784741
+ },
+ "rate_ni_counterfactual_all_composed_zero": {
+  "direct_rate": 0.06103542234332425,
+  "composed_rate": 0.0,
+  "rate_difference": -0.06103542234332425,
+  "bootstrap_95": [
+   -0.07247956403269755,
+   -0.05013623978201635
+  ],
+  "one_sided_95_lb": -0.07029972752043596
+ },
+ "counterfactual_passes_ni": true,
+ "margin_raw_paired_diff_composed_minus_direct_gain": {
+  "mean": 0.09113935839577657,
+  "bootstrap_95": [
+   0.045605368965003404,
+   0.1356967221293852
+  ]
+ },
+ "margin_archived_paired_diff_field": {
+  "mean": 0.09113935839577657,
+  "bootstrap_95": [
+   0.045605368965003404,
+   0.1356967221293852
+  ]
+ },
+ "margin_diff_of_control_adjusted_primaries": {
+  "mean": 0.11148245912806541,
+  "bootstrap_95": [
+   0.044779433026084246,
+   0.17758067838719058
+  ]
+ }
+}

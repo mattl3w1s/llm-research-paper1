@@ -1,0 +1,499 @@
+{
+  "generated_unix": 1796173324.582677,
+  "git_head": "1ff6ef707f2975fe52c5887ee302f1eb080a8d0e",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "models_lock_sha256": "247539d3827a297eaa4520ba13755477e58b4db0ca9167797c67bbfc623a4b5b",
+  "evidence_revision": "track-e-final-corrections",
+  "entries": [
+    {
+      "experiment": "000",
+      "role": "memo_only",
+      "artifacts": [
+        {
+          "path": "experiments/000/result-memo.md",
+          "kind": "memo"
+        }
+      ],
+      "raw_archive": null,
+      "claim_mode": "memo_only",
+      "design_mode": "infrastructure_probe",
+      "limitation": "No checksummed raw archive located in repo; memo-only evidence. Exclude unsupported quantitative scientific claims.",
+      "status": "blocker_raw_missing",
+      "reproduction": "memo_only"
+    },
+    {
+      "experiment": "001",
+      "role": "geometry_campaign",
+      "artifacts": [
+        {
+          "path": "experiments/001/result-memo.md",
+          "kind": "memo"
+        },
+        {
+          "path": "experiments/001/protocol.md",
+          "kind": "protocol"
+        },
+        {
+          "path": "experiments/001/campaign/manifest.json",
+          "kind": "campaign_manifest",
+          "sha256": "79a4ffb541eef52b8ef8ffdeca33387632970db795075a2c8f067232891a1a99"
+        }
+      ],
+      "raw_archive": "experiments/001/campaign",
+      "claim_mode": "exploratory",
+      "design_mode": "exploratory",
+      "limitation": "Campaign manifest present; activations under artifacts/ not in git.",
+      "status": "verified_archived_campaign_result",
+      "reproduction": "verified_archived_campaign_result",
+      "n_pairs": 9
+    },
+    {
+      "experiment": "001b",
+      "role": "geometry_confirmatory",
+      "artifacts": [
+        {
+          "path": "experiments/001b/result-memo.md",
+          "kind": "memo"
+        },
+        {
+          "path": "experiments/001b/protocol.md",
+          "kind": "protocol"
+        },
+        {
+          "path": "experiments/001b/campaign/manifest.json",
+          "kind": "campaign_manifest",
+          "sha256": "12caacc4800811270e69c3baddd8ea047c2def88f4187a3ad5d3208143772fa8"
+        }
+      ],
+      "raw_archive": "experiments/001b/campaign",
+      "claim_mode": "confirmatory_geometry",
+      "design_mode": "confirmatory_sealed",
+      "scope": "geometry_only_not_causal",
+      "n_total": 294,
+      "n_calibration": 205,
+      "n_development": 44,
+      "n_test": 45,
+      "primary_nmse": 0.5484653638502017,
+      "shuffled_nmse": 1.066570335160653,
+      "limitation": "Confirmatory geometry-only; activations under artifacts/ not in git.",
+      "status": "verified_archived_campaign_result",
+      "reproduction": "verified_archived_campaign_result",
+      "sources_for_label_correction": [
+        "experiments/001b/result-memo.md",
+        "experiments/001b/protocol.md",
+        "experiments/001b/campaign/manifest.json"
+      ],
+      "correction_reason": "Prior Track E package mislabeled 001b as exploratory; original freeze/memo is sealed confirmatory geometry."
+    },
+    {
+      "experiment": "002",
+      "role": "sealed_causal",
+      "freeze_path": "experiments/002/freeze_expanded.json",
+      "artifacts": [
+        {
+          "path": "experiments/002/result-memo.md",
+          "kind": "memo"
+        },
+        {
+          "path": "experiments/002/result-memo-dev.md",
+          "kind": "memo"
+        },
+        {
+          "path": "experiments/002/runs/test_1796069899836687000",
+          "kind": "run_dir"
+        }
+      ],
+      "raw_archive": "experiments/002/runs/test_1796069899836687000",
+      "checksums": {
+        "ok": true,
+        "path": "experiments/002/runs/test_1796069899836687000",
+        "files": [
+          {
+            "file": "manifest.json",
+            "ok": true,
+            "expected": "338a3ff8ff8d3171983006b5cf8e281fa9a8cf43c538701c25eebe0b57781269",
+            "actual": "338a3ff8ff8d3171983006b5cf8e281fa9a8cf43c538701c25eebe0b57781269"
+          },
+          {
+            "file": "report.md",
+            "ok": true,
+            "expected": "7eca9892c06f9013e12b9f4c5b5947a491dc92d36ab78a7e4826b157fca6278a",
+            "actual": "7eca9892c06f9013e12b9f4c5b5947a491dc92d36ab78a7e4826b157fca6278a"
+          }
+        ]
+      },
+      "claim_mode": "confirmatory_sealed",
+      "design_mode": "confirmatory_sealed",
+      "n_screened": 4000,
+      "n_eligible": 3769,
+      "limitation": "Sealed run dir is slim (manifest/report/SHA256SUMS); pair rows embedded in manifest.",
+      "status": "independently_recomputed_from_raw_observations",
+      "reproduction": "independently_recomputed_from_raw_observations",
+      "comparisons_ok": true
+    },
+    {
+      "experiment": "003a",
+      "role": "sealed_transitivity",
+      "artifacts": [
+        {
+          "path": "experiments/003a/result-memo-sealed.md",
+          "kind": "memo"
+        },
+        {
+          "path": "experiments/003a/result_sealed.json",
+          "kind": "summary"
+        },
+        {
+          "path": "experiments/003a/runs/test_1796097257131362000",
+          "kind": "run_dir"
+        },
+        {
+          "path": "experiments/003a/APPROVED_FREEZE.json",
+          "kind": "approval"
+        },
+        {
+          "path": "experiments/003a/ANALYSIS_PLAN.md",
+          "kind": "analysis_plan"
+        }
+      ],
+      "raw_archive": "experiments/003a/runs/test_1796097257131362000",
+      "checksums": {
+        "ok": true,
+        "path": "experiments/003a/runs/test_1796097257131362000",
+        "files": [
+          {
+            "file": "checkpoint_identity.json",
+            "ok": true,
+            "expected": "2c9c38d15976f88dee9525e73db2c9aece491f72c3eced3f8ae8ceace58c7581",
+            "actual": "2c9c38d15976f88dee9525e73db2c9aece491f72c3eced3f8ae8ceace58c7581"
+          },
+          {
+            "file": "eligibility.jsonl",
+            "ok": true,
+            "expected": "a28a18c4a00be885ea15f5d04a4d93225efe8bdc5632e512a33ab780961ea475",
+            "actual": "a28a18c4a00be885ea15f5d04a4d93225efe8bdc5632e512a33ab780961ea475"
+          },
+          {
+            "file": "report.md",
+            "ok": true,
+            "expected": "c88c28077ec988364920703d3d8101c27e556dc79a222643be3fa9c6f7901d0e",
+            "actual": "c88c28077ec988364920703d3d8101c27e556dc79a222643be3fa9c6f7901d0e"
+          },
+          {
+            "file": "decision.json",
+            "ok": true,
+            "expected": "ca862dd1616831ab1dfd7b0257002b37a8f3784cab02cacea49aeefa857a9824",
+            "actual": "ca862dd1616831ab1dfd7b0257002b37a8f3784cab02cacea49aeefa857a9824"
+          },
+          {
+            "file": "manifest.json",
+            "ok": true,
+            "expected": "df5313c1ee18ee8d2a71f45d19c4f8147ff805156eee1318216326e6fca07e76",
+            "actual": "df5313c1ee18ee8d2a71f45d19c4f8147ff805156eee1318216326e6fca07e76"
+          },
+          {
+            "file": "pairs.jsonl",
+            "ok": true,
+            "expected": "efaa51d104d394f16dda19e05fa8cc249a62dd278a86655b1e6f157c15c4b6d2",
+            "actual": "efaa51d104d394f16dda19e05fa8cc249a62dd278a86655b1e6f157c15c4b6d2"
+          }
+        ]
+      },
+      "claim_mode": "confirmatory_sealed_qualified",
+      "design_mode": "confirmatory_sealed",
+      "pair_level_decision": "pass",
+      "interpretation": "qualified_success_cluster_fragile",
+      "n_screened": 2376,
+      "n_eligible": 1835,
+      "limitation": "Prospective confirmatory sealed study; geographic/cluster robustness qualifies the success.",
+      "status": "independently_recomputed_from_raw_observations",
+      "reproduction": "independently_recomputed_from_raw_observations",
+      "comparisons_ok": true,
+      "sources_for_label_correction": [
+        "experiments/003a/result-memo-sealed.md",
+        "experiments/003a/ANALYSIS_PLAN.md",
+        "experiments/003a/runs/test_1796097257131362000/decision.json"
+      ],
+      "correction_reason": "Prior Track E package labeled 003a exploratory/qualified because clusters failed; original design is sealed confirmatory with qualified (fragile) interpretation.",
+      "fragile_bits_polarity_note": "In 003a, fragile_bits true means the scheme's lower bound *holds* (inverse of 003b, where true means fragile)."
+    },
+    {
+      "experiment": "003b",
+      "role": "dimreduce_dev_and_heldout",
+      "artifacts": [
+        {
+          "path": "experiments/003b/result-memo-dev.md",
+          "kind": "memo"
+        },
+        {
+          "path": "experiments/003b/result-memo-heldout.md",
+          "kind": "memo"
+        },
+        {
+          "path": "experiments/003b/runs/dev_1796133074363762000",
+          "kind": "run_dir"
+        },
+        {
+          "path": "experiments/003b/runs/test_1796139177895605000",
+          "kind": "run_dir"
+        },
+        {
+          "path": "experiments/003b/FROZEN_CANDIDATE.json",
+          "kind": "freeze_candidate"
+        },
+        {
+          "path": "experiments/003b/independent_recompute.json",
+          "kind": "recompute"
+        }
+      ],
+      "raw_archive": {
+        "dev": "experiments/003b/runs/dev_1796133074363762000",
+        "heldout": "experiments/003b/runs/test_1796139177895605000"
+      },
+      "checksums": {
+        "heldout": {
+          "ok": true,
+          "path": "experiments/003b/runs/test_1796139177895605000",
+          "files": [
+            {
+              "file": "pairs.jsonl",
+              "ok": true,
+              "expected": "354d6f7ea1ab86e1a753c17357ad05e5395a3feb891749ae425c2e644a9d0d7d",
+              "actual": "354d6f7ea1ab86e1a753c17357ad05e5395a3feb891749ae425c2e644a9d0d7d"
+            },
+            {
+              "file": "eligibility.jsonl",
+              "ok": true,
+              "expected": "7dd5e9287440e6fbedbd1465d712f79b355ca154809d7aa3243c12b64f28194f",
+              "actual": "7dd5e9287440e6fbedbd1465d712f79b355ca154809d7aa3243c12b64f28194f"
+            },
+            {
+              "file": "report.md",
+              "ok": true,
+              "expected": "869a81e9b660e941acf8a74111c75c0cc29bf4d2f08ba12f6ba894211a7b9cf6",
+              "actual": "869a81e9b660e941acf8a74111c75c0cc29bf4d2f08ba12f6ba894211a7b9cf6"
+            },
+            {
+              "file": "manifest.json",
+              "ok": true,
+              "expected": "a3a0e48bd66589785a9d4b24aeb525eae0e442557e79e4439c84243a6b2fce57",
+              "actual": "a3a0e48bd66589785a9d4b24aeb525eae0e442557e79e4439c84243a6b2fce57"
+            },
+            {
+              "file": "decision.json",
+              "ok": true,
+              "expected": "e2ce63ad1f5deb9467bc13ca704d79fa2db869a715d21fa721ace73a356ee023",
+              "actual": "e2ce63ad1f5deb9467bc13ca704d79fa2db869a715d21fa721ace73a356ee023"
+            },
+            {
+              "file": "checkpoint_identity.json",
+              "ok": true,
+              "expected": "f6bfad55a44f40efaccae8fdd68edfb8a35f3c5ab5773e9919972506f1816e25",
+              "actual": "f6bfad55a44f40efaccae8fdd68edfb8a35f3c5ab5773e9919972506f1816e25"
+            }
+          ]
+        },
+        "dev": {
+          "ok": true,
+          "path": "experiments/003b/runs/dev_1796133074363762000",
+          "files": [
+            {
+              "file": "manifest.json",
+              "ok": true,
+              "expected": "0a626dae2f836bbc3a9e5f260edf7666f428d44f80541fde8857770a55c93f43",
+              "actual": "0a626dae2f836bbc3a9e5f260edf7666f428d44f80541fde8857770a55c93f43"
+            },
+            {
+              "file": "checkpoint_identity.json",
+              "ok": true,
+              "expected": "0dbc116267644fc1d3ddd270c86836780d4854ba8b50be682921e660bad2a644",
+              "actual": "0dbc116267644fc1d3ddd270c86836780d4854ba8b50be682921e660bad2a644"
+            },
+            {
+              "file": "eligibility.jsonl",
+              "ok": true,
+              "expected": "2c076b85b2aac8fad9a073a3bec75ebc863e1049ff4eb97b716b9eab0541fac1",
+              "actual": "2c076b85b2aac8fad9a073a3bec75ebc863e1049ff4eb97b716b9eab0541fac1"
+            },
+            {
+              "file": "decision.json",
+              "ok": true,
+              "expected": "58377d112ba473f42bd0f87b243ea3d97a8eaac25095a1a2e86853d80f410c1d",
+              "actual": "58377d112ba473f42bd0f87b243ea3d97a8eaac25095a1a2e86853d80f410c1d"
+            },
+            {
+              "file": "report.md",
+              "ok": true,
+              "expected": "64d5f4bbb255b9755d04169ccf263f02e4c19b5a7e4a0c85bbf10c5ba71e6577",
+              "actual": "64d5f4bbb255b9755d04169ccf263f02e4c19b5a7e4a0c85bbf10c5ba71e6577"
+            },
+            {
+              "file": "pairs.jsonl",
+              "ok": true,
+              "expected": "e0f981ac19efebcfcce276fdf15b2dc3fb384ac224ba5e9e60c466f0e8e134d9",
+              "actual": "e0f981ac19efebcfcce276fdf15b2dc3fb384ac224ba5e9e60c466f0e8e134d9"
+            }
+          ]
+        }
+      },
+      "claim_mode": "exploratory",
+      "design_mode": "exploratory",
+      "n_screened_heldout": 173,
+      "n_eligible_heldout": 131,
+      "status": "independently_recomputed_from_raw_observations",
+      "reproduction": "independently_recomputed_from_raw_observations",
+      "comparisons_ok": true,
+      "fragile_bits_polarity_note": "In 003b, fragile_bits true means the scheme is fragile (inverse of 003a, where true means the LB holds)."
+    },
+    {
+      "experiment": "003c",
+      "role": "darkmem_smoke_dev_closed",
+      "dataset_sha256": "ee91d929ac2a1ebcf393837370cfeecefdb955fd157fc946d26a8a00bd218d7b",
+      "freeze_sha256": "df20188fd3dd7f1f09f78ac6995ea32e44ba5c619407cf1dc024f0a488ba6a22",
+      "models_lock_sha256": "247539d3827a297eaa4520ba13755477e58b4db0ca9167797c67bbfc623a4b5b",
+      "artifacts": [
+        {
+          "path": "experiments/003c/result-memo-dev.md",
+          "kind": "memo"
+        },
+        {
+          "path": "experiments/003c/CLOSEOUT.md",
+          "kind": "closeout"
+        },
+        {
+          "path": "publication/paper1/archives/003c/smoke_1796143470467781000",
+          "kind": "run_dir"
+        },
+        {
+          "path": "publication/paper1/archives/003c/dev_1796143550046303000",
+          "kind": "run_dir"
+        },
+        {
+          "path": "publication/paper1/archives/003c/COMBINED_BUDGET.original.json",
+          "kind": "budget"
+        },
+        {
+          "path": "publication/paper1/archives/003c/COMBINED_BUDGET.closed.json",
+          "kind": "budget_closure"
+        }
+      ],
+      "raw_archive": {
+        "smoke": "publication/paper1/archives/003c/smoke_1796143470467781000",
+        "dev": "publication/paper1/archives/003c/dev_1796143550046303000"
+      },
+      "checksums": {
+        "smoke": {
+          "ok": true,
+          "path": "publication/paper1/archives/003c/smoke_1796143470467781000",
+          "files": [
+            {
+              "file": "checkpoint_identity.json",
+              "ok": true,
+              "expected": "77bf5d2619d6da8770bedd09e5df809b47d65a2c90f364b858be22dd6e1c61e9",
+              "actual": "77bf5d2619d6da8770bedd09e5df809b47d65a2c90f364b858be22dd6e1c61e9"
+            },
+            {
+              "file": "decision.json",
+              "ok": true,
+              "expected": "32ec8da21eb0e33b53192eee2138f41f2200ed6b692d19e186fdf99ff86c240b",
+              "actual": "32ec8da21eb0e33b53192eee2138f41f2200ed6b692d19e186fdf99ff86c240b"
+            },
+            {
+              "file": "eligibility.jsonl",
+              "ok": true,
+              "expected": "e37c3a52c5f56b3f6b6cb99c71cf7bc322ba293fb2461c1f84d4044c380e5657",
+              "actual": "e37c3a52c5f56b3f6b6cb99c71cf7bc322ba293fb2461c1f84d4044c380e5657"
+            },
+            {
+              "file": "facts.jsonl",
+              "ok": true,
+              "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "file": "manifest.json",
+              "ok": true,
+              "expected": "ef61a6c04076ef74da9eb9bb382d62bba7bac295fa174437a8b41cc04bb4eccf",
+              "actual": "ef61a6c04076ef74da9eb9bb382d62bba7bac295fa174437a8b41cc04bb4eccf"
+            },
+            {
+              "file": "map_provenance.json",
+              "ok": true,
+              "expected": "730504369b902dd8265dd74e1bb8a63c6433abda0e66d0ae5bbeb8101ffcec6c",
+              "actual": "730504369b902dd8265dd74e1bb8a63c6433abda0e66d0ae5bbeb8101ffcec6c"
+            },
+            {
+              "file": "report.md",
+              "ok": true,
+              "expected": "792cb0e1e8e9b5230c841ec1fe3fe3a7106ccf89de9c2055449f1368d2310d7a",
+              "actual": "792cb0e1e8e9b5230c841ec1fe3fe3a7106ccf89de9c2055449f1368d2310d7a"
+            }
+          ]
+        },
+        "dev": {
+          "ok": true,
+          "path": "publication/paper1/archives/003c/dev_1796143550046303000",
+          "files": [
+            {
+              "file": "checkpoint_identity.json",
+              "ok": true,
+              "expected": "be368fb13862b391e3944001958213adfdabd7b2e0f332eeb55aef25c8ef6089",
+              "actual": "be368fb13862b391e3944001958213adfdabd7b2e0f332eeb55aef25c8ef6089"
+            },
+            {
+              "file": "decision.json",
+              "ok": true,
+              "expected": "e6838efb129c9e1380f5f0138d06aefd25b99719cb5d5aaf7854c2c25a98994d",
+              "actual": "e6838efb129c9e1380f5f0138d06aefd25b99719cb5d5aaf7854c2c25a98994d"
+            },
+            {
+              "file": "eligibility.jsonl",
+              "ok": true,
+              "expected": "f0ea28738d495e57648bdcb3320c8498051c1cc3d273d6a5e5d146aadaa2504a",
+              "actual": "f0ea28738d495e57648bdcb3320c8498051c1cc3d273d6a5e5d146aadaa2504a"
+            },
+            {
+              "file": "facts.jsonl",
+              "ok": true,
+              "expected": "5a03874a59072d15b85ad9d063ff4126b1c9d7fbe813cbc8b925f90529c0336c",
+              "actual": "5a03874a59072d15b85ad9d063ff4126b1c9d7fbe813cbc8b925f90529c0336c"
+            },
+            {
+              "file": "manifest.json",
+              "ok": true,
+              "expected": "022b74f0a376395a18e7d36e04fa8376a040db608baa9a49d99f015809ff3aa3",
+              "actual": "022b74f0a376395a18e7d36e04fa8376a040db608baa9a49d99f015809ff3aa3"
+            },
+            {
+              "file": "map_provenance.json",
+              "ok": true,
+              "expected": "730504369b902dd8265dd74e1bb8a63c6433abda0e66d0ae5bbeb8101ffcec6c",
+              "actual": "730504369b902dd8265dd74e1bb8a63c6433abda0e66d0ae5bbeb8101ffcec6c"
+            },
+            {
+              "file": "report.md",
+              "ok": true,
+              "expected": "72eeed05a121487f7bf7bfc633949df6a86c837e9a4f66d7ed78b46d7699dfde",
+              "actual": "72eeed05a121487f7bf7bfc633949df6a86c837e9a4f66d7ed78b46d7699dfde"
+            }
+          ]
+        }
+      },
+      "claim_mode": "exploratory",
+      "design_mode": "exploratory",
+      "sealed_test_approved": false,
+      "n_screened": 123,
+      "n_eligible": 1,
+      "status": "independently_recomputed_from_raw_margins",
+      "reproduction": "independently_recomputed_from_raw_margins",
+      "recompute_match": true
+    }
+  ],
+  "discrepancies_path": "publication/paper1/docs/DISCREPANCIES.md",
+  "notes": [
+    "artifacts/ is gitignored; 003c real archives are published under publication/paper1/archives/003c/",
+    "Do not fabricate missing 000 pair-level archives",
+    "001b and 003a claim-mode labels corrected against original sealed protocols/memos",
+    "002 primary estimand is conditional on eligible pairs (3769/4000 screened)"
+  ]
+}

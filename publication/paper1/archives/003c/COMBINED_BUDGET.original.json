@@ -1,0 +1,24 @@
+{
+  "limit_seconds": 7200.0,
+  "consumed_seconds": 417.5682351589203,
+  "stages": [
+    {
+      "stage": "smoke",
+      "elapsed_seconds": 67.41392993927002,
+      "ok": true,
+      "run_dir": "artifacts/darkmem/smoke_1796143470467781000",
+      "finished_unix": 1796143537.881747,
+      "consumed_after": 67.41392993927002
+    },
+    {
+      "stage": "dev",
+      "elapsed_seconds": 350.15430521965027,
+      "ok": true,
+      "run_dir": "artifacts/darkmem/dev_1796143550046303000",
+      "finished_unix": 1796143900.2006452,
+      "consumed_after": 417.5682351589203
+    }
+  ],
+  "status": "open",
+  "created_unix": 1796143470.4674299
+}

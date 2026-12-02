@@ -1,0 +1,2224 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{5}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+% Publication I manuscript: LaTeX preamble additions (included by pandoc.yaml).
+\usepackage{amssymb}
+\usepackage{etoolbox}
+\usepackage{newunicodechar}
+
+% Map Unicode symbols used in running text and tables onto math glyphs so the
+% document compiles cleanly with the default Latin Modern text font.
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{✓}{\ensuremath{\checkmark}}
+\newunicodechar{δ}{\ensuremath{\delta}}
+\newunicodechar{Δ}{\ensuremath{\Delta}}
+\newunicodechar{π}{\ensuremath{\pi}}
+\newunicodechar{σ}{\ensuremath{\sigma}}
+\newunicodechar{μ}{\ensuremath{\mu}}
+
+% Compact tables (pandoc emits longtable).
+\AtBeginEnvironment{longtable}{\small\setlength{\tabcolsep}{4pt}}
+
+% Page style: page numbers only. The draft watermark was removed for the
+% private submission candidate (PUB1-W-RELEASE-SYNC-01); release status is
+% recorded in FINAL_PACKAGE.md, not on the page.
+\pagestyle{plain}
+
+% Byline: pandoc escapes \\ inside YAML author metadata, so set the
+% title-page author here (Independent Researcher is descriptive, not an institution).
+\AtBeginDocument{%
+  \author{Matt Lewis\\Independent Researcher}%
+  \hypersetup{pdfauthor={Matt Lewis, Independent Researcher}}%
+}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={Cross-Model Subject-State Transfer on Commodity Hardware: Replication{,} Correspondence Specificity{,} and Calibration-Limited Interface Rank},
+  pdfauthor={Matt Lewis},
+  colorlinks=true,
+  linkcolor={blue!50!black},
+  filecolor={Maroon},
+  citecolor={blue!50!black},
+  urlcolor={blue!50!black},
+  pdfcreator={LaTeX via pandoc}}
+
+\ifXeTeX
+\special{pdf:trailerid [ <fd7a9dd97937e7602151bde02daa0c4e> <fd7a9dd97937e7602151bde02daa0c4e> ]}
+\fi
+\ifPDFTeX
+\pdftrailerid{}
+\pdftrailer{/ID [ <fd7a9dd97937e7602151bde02daa0c4e> <fd7a9dd97937e7602151bde02daa0c4e> ]}
+\fi
+\ifLuaTeX
+\pdfvariable trailerid {[ <fd7a9dd97937e7602151bde02daa0c4e> <fd7a9dd97937e7602151bde02daa0c4e> ]}
+\fi
+
+\title{Cross-Model Subject-State Transfer on Commodity Hardware:
+Replication, Correspondence Specificity, and Calibration-Limited
+Interface Rank}
+\author{Matt Lewis}
+\date{1 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+\emph{Plato's Key} (\citeproc{ref-cheng2026platoskey}{Cheng et al.
+2026}), an unreviewed research write-up, reports that a closed-form,
+centred, single-scale Procrustes map transfers last-subject-token hidden
+states between large language models well enough to change factual
+recall. It also reports that such maps compose, that a few hundred
+principal components suffice, and that donor states can surface facts a
+recipient fails to recall. We test these claims independently and
+narrowly on one laptop with three ≈1--2B base models and one relation
+(capital-of). Analyses were internally frozen before each held-out
+evaluation, and every run, including nulls and failures, is reported.
+
+Mapped states beat shuffled-correspondence maps in this setting, but the
+shared finding is narrower than entity-level factual transfer. On 3,769
+eligible pairs (of 4,000 screened), mapping Qwen2.5-1.5B states into
+SmolLM2-1.7B raises the donor-vs-recipient answer log-probability margin
+by 1.386 nats more than shuffled maps (95\% CI {[}1.255, 1.516{]}). Most
+test items are subject--answer name overlaps (≈83\% of eligible donors),
+and a retrospective same-country-class split shrinks \(\Delta\) from
+1.712 cross-class to 0.364 same-class (and to −0.094 excluding French
+donors). The correspondence-specific flip excess over control patches is
+about five points in 002 (aligned 13.9\% vs shuffled≈8.6\%) and about
+one point in 003a, where composed and direct rates (5.9\% / 6.1\%) both
+sit near the nonspecific floor. Interpreting the results requires
+separating \emph{geometric alignment}, \emph{correspondence-specific
+contrast relative to shuffled maps} (not proven entity-level
+specificity), large \emph{nonspecific margin shifts}, and
+\emph{calibration-limited map rank}. On rank: grid ranks 8--128 lose a
+reliable amount of raw gain on development, miss 90\% retention under a
+common null at four of five ranks, and the only held-out passing rank
+(299) equals \(n_{\mathrm{cal}}-1\).
+
+Several results are fragile or uninformative by design. The 003a
+transitivity pass is cluster-fragile, and its absolute noninferiority
+margin is uninformative at the observed base rate. A dark-memory attempt
+found only 1 eligible fact among 123 screened (0/1 recovered), which is
+inconclusive under a recognition-failure rule on mostly name-overlapping
+items. Our endpoints differ from the source's, so we compare directions,
+not magnitudes.
+\end{abstract}
+
+\section{Introduction}\label{introduction}
+
+If two independently trained language models represent the same fact in
+geometrically compatible ways, a cheap linear map might let one model
+use the other's internal state. This possibility matters for model
+stitching, latent communication between models, and modular systems.
+Representational convergence across models is widely discussed
+(\citeproc{ref-huh2024platonic}{Huh et al. 2024}), but most evidence for
+it is \emph{geometric}: similarity indices such as CKA
+(\citeproc{ref-kornblith2019cka}{Kornblith et al. 2019}) or held-out
+prediction error. Geometric compatibility does not establish that a
+recipient model can \emph{use} a mapped state
+(\citeproc{ref-bansal2021stitching}{Bansal et al. 2021}).
+
+\emph{Plato's Key} (\citeproc{ref-cheng2026platoskey}{Cheng et al.
+2026}) tests the functional question directly. It fits a centred
+orthogonal Procrustes map with one global scale between
+last-subject-token hidden states of two LLMs, swaps the mapped donor
+state into the recipient, and measures whether the recipient then
+generates the donor's answer. Across 20 model pairs from 12 base models
+(1.5B--27B) and 16 relations, it reports a median 41\% transfer accuracy
+with controls at or below 2.2\%. It also reports transitive chains
+retaining a median 99\% of direct accuracy, a principal-component curve,
+and 18\% recovery of qualified ``dark memories''. The write-up is a blog
+post with no linked paper or code.
+
+\textbf{This report.} We replicate these claims narrowly: three base
+models of 1--2B parameters, one relation, a single laptop, and \$0 of
+paid compute. Our main conclusion is that mapped states beat shuffled
+maps in this setting, but that reading the result correctly requires
+separating four quantities and narrowing what ``\(\Delta > 0\)'' shows:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Geometric alignment.} How well a fitted map predicts held-out
+  states. This is distinct from causal usefulness; in our studies the
+  two were measured at different layers and token sites.
+\item
+  \textbf{Correspondence-specific contrast.} How much more the aligned
+  map moves the recipient's donor-vs-recipient margin than a
+  shuffled-correspondence map fit the same way. This is the confirmatory
+  estimand. It is \emph{not} a demonstration of entity-level answer
+  specificity: shuffled maps also destroy coarse class cues, and most
+  capital-of test strings overlap their subjects.
+\item
+  \textbf{Nonspecific margin shifts.} Shuffled maps, unrelated subjects,
+  mean patches and norm-matched noise all shift the answer margin
+  substantially, and they also flip a non-trivial fraction of pairs. Raw
+  patch gains and raw flip rates therefore overstate specificity.
+\item
+  \textbf{Calibration-limited interface rank.} A map fit on \(n\)
+  centred calibration points has at most \(n-1\) data-identified
+  directions. Every full map in these studies includes an unidentified
+  completion; rank truncations must be read against that bound.
+\end{enumerate}
+
+\textbf{Contributions.} We do not propose a new method. We provide: (i)
+an independent replication of cross-family subject-state transfer on a
+capital-of template, internally frozen before held-out evaluation, with
+a null suite that includes shuffled, unrelated, mean and norm-matched
+controls plus cluster-aware uncertainty; (ii) a frozen test of map
+composition; (iii) an interface-rank study that separates
+calibration-identified rank, transmitted payload and model size; (iv) an
+inconclusive but fully documented dark-memory attempt; (v) retrospective
+post-hoc strata (subject--answer overlap; same- vs cross-class) that
+bound how far correspondence-specific effects can be read as
+entity-level factual transfer; and (vi) three evaluation lessons for
+cross-model patching studies (Section 7.2). Of these, the noninferiority
+lesson restates a known statistical issue
+(\citeproc{ref-quartagno2020noninferiority}{Quartagno et al. 2020}) and
+the rank lesson is elementary linear algebra. We present both as
+cautions illustrated by our data, not as discoveries.
+
+\section{Related work}\label{related-work}
+
+\textbf{Representation similarity.} CCA-based
+(\citeproc{ref-raghu2017svcca}{Raghu et al. 2017}) and kernel
+(\citeproc{ref-kornblith2019cka}{Kornblith et al. 2019}) indices
+quantify cross-network similarity. The Platonic Representation
+Hypothesis argues for convergence (\citeproc{ref-huh2024platonic}{Huh et
+al. 2024}). Sparse-autoencoder feature spaces show partial universality
+across LLMs (\citeproc{ref-lan2024saeuniversal}{Lan et al. 2024}).
+
+\textbf{Cross-space linear maps and stitching.} Orthogonal Procrustes
+has a closed-form SVD solution
+(\citeproc{ref-schonemann1966procrustes}{Schönemann 1966}). It became
+standard for aligning word-embedding spaces
+(\citeproc{ref-mikolov2013exploiting}{Mikolov et al. 2013};
+\citeproc{ref-xing2015normalized}{Xing et al. 2015};
+\citeproc{ref-smith2017offline}{Smith et al. 2017};
+\citeproc{ref-conneau2018muse}{Conneau et al. 2018}). Relative
+representations and closed-form latent translation stitch independently
+trained encoders and decoders
+(\citeproc{ref-moschella2023relative}{Moschella et al. 2023};
+\citeproc{ref-maiorca2023translation}{Maiorca et al. 2023}). Model
+stitching tests functional compatibility through learned interfaces
+(\citeproc{ref-lenc2015equivariance}{Lenc and Vedaldi 2015};
+\citeproc{ref-bansal2021stitching}{Bansal et al. 2021};
+\citeproc{ref-csiszarik2021similarity}{Csiszárik et al. 2021}), and
+affine residual-stream stitching transfers features between LLMs within
+a family (\citeproc{ref-chen2025stitching}{Chen et al. 2025}).
+
+\textbf{Causal interventions and factual recall.} Activation patching
+derives from causal mediation analysis (\citeproc{ref-vig2020causal}{Vig
+et al. 2020}; \citeproc{ref-geiger2021causal}{Geiger et al. 2021}).
+Factual associations are concentrated at subject positions in middle
+layers (\citeproc{ref-meng2022rome}{Meng et al. 2022},
+\citeproc{ref-meng2023memit}{2023}; \citeproc{ref-geva2021kv}{Geva et
+al. 2021}, \citeproc{ref-geva2023dissecting}{2023}), and relation
+decoding is often approximately linear
+(\citeproc{ref-hernandez2024linearity}{Hernandez et al. 2024}). Patching
+conclusions depend on the metric and corruption scheme
+(\citeproc{ref-zhang2024patching}{Zhang and Nanda 2024};
+\citeproc{ref-heimersheim2024patching}{Heimersheim and Nanda 2024}), and
+patches can change behaviour through directions unrelated to the
+hypothesised mechanism (\citeproc{ref-makelov2023subspace}{Makelov et
+al. 2023}). Patchscopes patch states across models for inspection
+(\citeproc{ref-ghandeharioun2024patchscopes}{Ghandeharioun et al.
+2024}).
+
+\textbf{Elicitation and hidden knowledge.} Measured factual knowledge
+depends on the prompt (\citeproc{ref-petroni2019lama}{Petroni et al.
+2019}; \citeproc{ref-jiang2020know}{Jiang et al. 2020}) and is
+inconsistent across paraphrases
+(\citeproc{ref-elazar2021consistency}{Elazar et al. 2021}). Internal
+states can carry knowledge that outputs do not express
+(\citeproc{ref-burns2023latent}{Burns et al. 2023};
+\citeproc{ref-gekhman2025insideout}{Gekhman et al. 2025}). The source's
+``dark memories'' follow Gekhman et al.
+(\citeproc{ref-gekhman2025insideout}{2025}).
+
+\textbf{Latent communication and low rank.} Learned KV-cache projections
+can carry information between LLMs (\citeproc{ref-fu2026c2c}{Fu et al.
+2026}). Low intrinsic dimension
+(\citeproc{ref-aghajanyan2021intrinsic}{Aghajanyan et al. 2021}) and
+low-rank adaptation (\citeproc{ref-hu2022lora}{Hu et al. 2022}) motivate
+asking whether cross-model interfaces are low rank.
+
+\section{Method}\label{method}
+
+\subsection{Alignment map}\label{alignment-map}
+
+Let model A (donor) and model B (recipient) have residual widths \(d_A\)
+and \(d_B\). For \(n\) calibration facts we collect hidden states
+\(X \in \mathbb{R}^{d_A\times n}\) and
+\(Y \in \mathbb{R}^{d_B\times n}\), one column per fact, at matched
+token sites. Centre them: \(\tilde X = X - \mu_A \mathbf{1}^\top\) and
+\(\tilde Y = Y - \mu_B \mathbf{1}^\top\). With the thin SVD of the
+cross-covariance,
+
+\[M = \tilde Y \tilde X^\top = U \Sigma V^\top, \qquad R = U V^\top \in \mathbb{R}^{d_B \times d_A},\]
+
+\(R\) is a semi-orthogonal maximiser of
+\(\operatorname{tr}(R^\top \tilde Y \tilde X^\top)\)
+(\citeproc{ref-schonemann1966procrustes}{Schönemann 1966}). The causal
+studies (002--003c) use one global Frobenius scale and the affine map
+
+\[s = \frac{\lVert \tilde Y\rVert_F}{\lVert \tilde X\rVert_F}, \qquad f_{A\to B}(x) = \mu_B + s\, R\,(x - \mu_A).\]
+
+Fits use float64 and calibration facts only. The geometry studies
+(001/001b) used the repository's earlier least-squares scale with
+final-prompt-token states.
+
+\textbf{Scale orientation.} The source states that the scale is chosen
+to match the recipient's overall spread. Our \(s\) (recipient norm over
+donor norm) does that for the map above. As printed on the source page
+(accessed 2026-12-01), however, the formula is
+\(\lVert\tilde Z_A\rVert_F/\lVert\tilde Z_B\rVert_F\) with A the donor,
+which is the reciprocal. The difference is large: for the 002 layer
+pair, refit on 300 facts in 003c, \(s \approx 1.727\), versus
+\(\approx 0.579\) under the printed formula. We follow the stated intent
+and flag the printed formula as unresolved.
+
+\textbf{Rank and identifiability.} Centring gives
+\(\operatorname{rank}(M) \le \min(d_A, d_B, n-1)\). This bound applies
+to every causal map in the paper, not only the 003b rank study. With the
+003b/003c calibration size \(n = 300\) and \(d_A = 1536\), at most 299
+singular values are non-zero; numerically \(\sigma_{299} \approx 26.2\)
+and \(\sigma_{300} \approx 2.4\times10^{-10}\). The sealed 002 map was
+fit on \(n_{\mathrm{cal}} = 184\) facts and has archived numerical rank
+183 of 1,536 (\texttt{map\_\allowbreak{}diagnostics.\allowbreak{}rank}).
+The 003a maps were fit on \(n_{\mathrm{cal}} = 300\) facts
+(\texttt{map\_\allowbreak{}calibration\_\allowbreak{}n} in the sealed
+checkpoint); their numerical ranks are not separately archived but are
+bounded by 299. Any semi-orthogonal \(R\) that agrees with
+\(U_{:,1:r}V_{:,1:r}^\top\) on the calibration span attains the same
+objective. The remaining \(d_A - r\) directions of the thin-SVD solution
+are therefore \emph{not identified} by the calibration data---about 88\%
+of the 002 map's directions and, for \(r = 299\), \(1536 - 299 = 1237\)
+directions in the 003b full map. The particular completion returned
+depends on the numerical SVD; shuffled maps share the same deficiency.
+We call \(R_r = U_{:,1:r}V_{:,1:r}^\top\) with
+\(r = n_{\mathrm{cal}}-1\) the \emph{calibration-supported} map when
+that rank is used as a candidate.
+
+\textbf{Rank-\(k\) interface (003b).} \(R_k = U_{:,1:k}V_{:,1:k}^\top\),
+with the same means and scale. It factorises into an encoder
+\(z = V_{:,1:k}^\top (x - \mu_A) \in \mathbb{R}^k\) and a decoder
+\(\hat y = \mu_B + s\,U_{:,1:k}\,z\), so a message is \(k\) numbers.
+This truncates the map in its cross-covariance basis; the source instead
+projects each model onto its own principal components.
+
+\textbf{Composition (003a).} With \(f_{A\to B}\) and \(f_{B\to C}\) fit
+on the same calibration facts at a shared B layer, the composed map
+\(f_{B\to C} \circ f_{A\to B}\) is computed algebraically, with no
+forward pass through B. It is compared with a direct \(f_{A\to C}\) fit
+on the same facts.
+
+\subsection{Intervention and scoring}\label{intervention-and-scoring}
+
+For the prompt \texttt{The capital of \{subject\} is}, we locate the
+last token overlapping the subject span using offset mappings, failing
+closed on ambiguity. We read the block-output residual at that index
+with a forward hook on decoder block \(\ell\). For a donor/recipient
+pair \((d, r)\) with distinct answers \(a_d \ne a_r\), we overwrite the
+recipient's state at its own subject index with \(f(h_A(d))\) and run
+the remaining blocks unchanged (no KV cache). Identity patches are a
+numerical noise floor rather than an exact zero: in 002, eligible
+identity gains have mean \(\approx 0\) with max absolute value 0.102
+nats; in 003a, 79\% of eligible pairs have a non-zero identity gain (SD
+0.013, max absolute 0.047 nats; Track E follow-up).
+
+Each answer string is scored by its summed, teacher-forced continuation
+log-probability with a fixed leading space. The scores are not
+length-normalised. On the recipient prompt the \emph{margin} is
+\(m = \log P(a_d) - \log P(a_r)\), and the \emph{gain} of condition
+\(c\) is \(g_c = m_c - m_{\text{clean}}\). A positive gain can come from
+a higher donor-answer probability, a lower recipient-answer probability,
+or both. Our archives store only margins, so these components cannot be
+separated after the fact. The \emph{primary contrast} is
+
+\[\Delta = g_{\text{aligned}} - \frac{1}{3}\sum_{j=1}^{3} g_{\text{shuffled},j},\]
+
+where the shuffled maps are fit identically after permuting calibration
+correspondences with fixed seeds. \(\Delta\) estimates
+\emph{correspondence-specific} movement relative to this comparator:
+shuffled maps destroy entity-level pairings and also coarse cues such as
+country class. A positive \(\Delta\) therefore does not by itself
+establish entity-level answer specificity. Margins are log-odds-like
+quantities between two candidates; we do not interpret them as amounts
+of information transferred.
+
+The \emph{two-choice transfer rate} is the fraction of eligible pairs
+whose patched recipient prefers \(a_d\). Eligibility requires each
+unpatched model to prefer its own correct answer under the same
+two-candidate rule (on A and C in 003a), so the clean rate is 0 by
+construction. Eligibility is computed and stored before any patched
+outcome is examined. Control flip rates are likewise defined on eligible
+pairs (a pair flips under condition \(c\) when
+\(m_{\text{clean}} + g_c > 0\)).
+
+\subsection{Controls}\label{controls}
+
+Every condition is scored on every pair: clean recipient; identity
+patch; within-model positive control (the recipient's own state for the
+donor subject, patched into the recipient prompt); aligned map; three
+shuffled maps; the aligned map applied to an unrelated subject with a
+different answer; the recipient's calibration mean; and a norm-matched
+random vector. 003b adds rank-matched shuffled maps, random orthonormal
+bases and random projections at matched rank. 003c uses a per-fact union
+of negative controls.
+
+\subsection{Statistics}\label{statistics}
+
+Primary intervals are paired percentile bootstraps with the pair as the
+unit (\citeproc{ref-efron1979bootstrap}{Efron 1979}): 10,000 resamples
+with seed 42 in 002, 003a and 003b. In 002 and 003a each entity appears
+in at most one eligible pair and in one role, which supports treating
+pairs as exchangeable for that bootstrap; class and region strata remain
+dependent across pairs that share a country class. Causal gates require
+the two-sided 95\% lower bound (2.5th percentile) to exceed 0. The 003a
+rate noninferiority gate uses the one-sided 5th percentile. As
+robustness checks only, we resample by donor region, recipient region
+and shared-answer component (\citeproc{ref-cameron2008cluster}{Cameron
+et al. 2008}) and report Kish effective cluster counts
+(\citeproc{ref-kish1965survey}{Kish 1965}). Region labels are proxies
+derived from Wikidata entity-id prefixes. A pass is called
+\emph{cluster-fragile} if an essential lower bound fails under one of
+these schemes; this never reverses a decision. For very small binary
+denominators we report Wilson (\citeproc{ref-wilson1927probable}{Wilson
+1927}) and Clopper--Pearson
+(\citeproc{ref-clopper1934confidence}{Clopper and Pearson 1934})
+intervals. Subject--answer overlap rates and same- versus cross-class
+contrasts reported below are \emph{retrospective / post-hoc descriptive}
+analyses from evidence revision
+\texttt{track-\allowbreak{}e-\allowbreak{}review-\allowbreak{}followup-\allowbreak{}01};
+they do not change frozen decisions.
+
+\subsection{Design discipline and claim
+modes}\label{design-discipline-and-claim-modes}
+
+Studies were specified prospectively in versioned protocols. Frozen
+configurations and analysis plans were committed to git before held-out
+evaluation; we did not register them publicly. Git history shows the 002
+freeze and approval committed about one minute before the sealed run
+started, the 003a analysis plan about two hours before, and the 003b
+plan before its held-out run. The sealed 002 run records git SHA
+\texttt{286fac5}, a six-line loader change in
+\texttt{causal/\allowbreak{}dataset.\allowbreak{}py} committed 23
+seconds after the freeze commit \texttt{19cb60a} and seconds before
+launch; provenance for 003a is recorded in
+\texttt{checkpoint\_\allowbreak{}identity.\allowbreak{}json}
+(dataset/freeze hashes and
+\texttt{map\_\allowbreak{}calibration\_\allowbreak{}n}) rather than a
+git SHA field on the manifest. The 001b protocol was first committed
+together with its results, so git cannot show it was frozen first; the
+experiment record states that it was approved beforehand. Table 3 gives
+each study's claim mode. 001 is a pilot without a held-out set, and 003c
+stopped at development.
+
+\subsection{Conceptual overview
+(schematic)}\label{conceptual-overview-schematic}
+
+The following figures are \textbf{schematics}. They summarize the
+measurement pipeline and two design motifs; they do not report empirical
+magnitudes and do not claim entity-level knowledge transfer.
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio,alt={Schematic
+methods pipeline: donor and recipient models, centred Procrustes
+calibration (with shuffled-correspondence controls), held-out
+subject-state intervention, and two-answer margin scoring. Conceptual
+only; not empirical results.}]{figures/fig_methods_pipeline.pdf}
+\caption{Schematic methods pipeline: donor and recipient models, centred
+Procrustes calibration (with shuffled-correspondence controls), held-out
+subject-state intervention, and two-answer margin scoring. Conceptual
+only; not empirical results.}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio,alt={Schematic:
+direct versus algebraically composed maps (003a) and rank-k
+encoder/decoder interface (003b). Conceptual only; empirical composition
+and rank results appear
+later.}]{figures/fig_methods_composition_rank.pdf}
+\caption{Schematic: direct versus algebraically composed maps (003a) and
+rank-\(k\) encoder/decoder interface (003b). Conceptual only; empirical
+composition and rank results appear later.}
+\end{figure}
+
+\section{Experimental setup}\label{experimental-setup}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1714}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3238}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3714}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1333}}@{}}
+\caption{Models. All are base models; revisions are pinned in
+\texttt{models.\allowbreak{}lock.\allowbreak{}json}. Block counts are
+from verified hidden-state counts (Qwen, SmolLM2) and the model
+configuration (OLMo).}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Role
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Model
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Revision (pinned)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Blocks / width
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Role
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Model
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Revision (pinned)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Blocks / width
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+A (donor) & Qwen2.5-1.5B (\citeproc{ref-qwen2024qwen25}{Qwen Team 2024})
+& \texttt{8faed761d45a…} & 28 / 1536 \\
+B (recipient; intermediate in 003a) & SmolLM2-1.7B
+(\citeproc{ref-allal2025smollm2}{{Ben Allal et al.} 2025}) &
+\texttt{effd688a1292…} & 24 / 2048 \\
+C (recipient in 003a) & OLMo-2-0425-1B
+(\citeproc{ref-olmo2025olmo2}{Team OLMo 2025}) & \texttt{a1847dff3500…}
+& 16 / 2048 \\
+\end{longtable}
+
+All studies use the template \texttt{The capital of \{subject\} is}.
+Facts come from public geographic names (001/001b) and Wikidata
+\texttt{P36} (capital) statements on administrative entities (002 test
+expansion and 003a--c) (\citeproc{ref-vrandecic2014wikidata}{Vrandečić
+and Krötzsch 2014}). Each study is entity-disjoint from all earlier
+ones; 003b and 003c are also answer-disjoint, which limited their size.
+Splits are deterministic (seed 42) and entity-disjoint, and
+donor/recipient pairs have distinct answers.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.0552}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1724}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2069}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2345}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.3310}}@{}}
+\caption{Datasets, splits and frozen configurations. Layer offsets count
+back from the final block; block indices are zero-based. For 002 the
+cal/dev columns are entity counts on the original list; the sealed test
+evaluates pairs from the expansion. For 003a--c the cal/dev/test columns
+are \emph{pair} counts (003b/003c also list entity totals in the
+Entities column). Map calibration size \(n_{\mathrm{cal}}\) is the
+number of facts used to fit the Procrustes map.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Study
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Entities
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Split units (cal / dev / test)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(n_{\mathrm{cal}}\) (map) / numerical rank
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Layers (offset → block)
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Study
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Entities
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Split units (cal / dev / test)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(n_{\mathrm{cal}}\) (map) / numerical rank
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Layers (offset → block)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+001 & 48 countries & entities: 36 / 12 / --- & 36 / (geometry) & final
+prompt token; grid of −1/−5/−9 \\
+001b & 294 subnational & entities: 205 / 44 / 45 & 205 / (geometry) & −9
+→ −9, final prompt token \\
+002 & 307 + 21,574 test expansion & original entity cal/dev; 4,000 of
+10,787 test \emph{pairs} evaluated & 184 / 183 & Qwen −5 (23) → SmolLM2
+−13 (11) \\
+003a & 5,801 & \emph{pairs:} 393 / 131 / 2,376 & 300 / ≤299 (not
+archived) & Qwen −9 (19), SmolLM2 −5 (19), OLMo −13 (3) \\
+003b & 1,735 & \emph{pairs:} 520 / 173 / 173 & 300 / 299 & as 002; rank
+grid \{8, 16, 32, 64, 128\} ∪ \{r\} \\
+003c & 615 & entities: 369 / 123 / 123 & 300 / ≤299 & as 002 (map refit
+on 300 facts) \\
+\end{longtable}
+
+\textbf{Layer grid.} Development searched only offsets \{−5, −9, −13\}.
+The source reports transfer peaking at 22--38\% of the
+\emph{recipient's} depth (counting convention unstated). The relevant
+comparison is therefore the recipient block, not the donor block:
+SmolLM2 block 11 of 24 (≈46--50\%) in 002, 003b and 003c, and OLMo block
+3 of 16 (≈19--25\%) in 003a. So 002 sits moderately above the reported
+band, while 003a is at or inside it. The donor layer in 002 (Qwen block
+23 of 28, ≈82--86\%) is deep, but that is not the source's stated peak
+coordinate. We did not run a controlled depth sweep.
+
+\section{Results}\label{results}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.0580}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2246}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.0870}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.3623}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2681}}@{}}
+\caption{Summary of all studies. Counts are eligible / screened where
+eligibility applies.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Study
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Claim mode
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(n\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary result
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Decision
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Study
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Claim mode
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(n\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary result
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Decision
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+000 & infrastructure & --- & pinned models load; valid hidden states &
+memo only; no quantitative claim \\
+001 & exploratory pilot & 12 dev & 9/9 pairs beat shuffle on NMSE; 1/9
+beat target mean & geometry signal \\
+001b & confirmatory (geometry only) & 45 test & NMSE 0.548 vs shuffled
+1.067 & H1 supported \\
+002 & confirmatory (narrow) & 3,769 / 4,000 & \(\Delta\) = 1.386 nats
+{[}1.255, 1.516{]}; correspondence-specific, not entity-proof & narrow
+transfer vs shuffled supported \\
+003a & confirmatory & 1,835 / 2,376 & composed − direct rate −0.0022;
+primaries 0.173 / 0.284 nats; both near control flip floor & pass;
+qualified (cluster-fragile) \\
+003b & exploratory (prospective) & 131 / 173 & held-out rank 299; grid
+ranks lose raw gain (dev); matched-null pass & exploratory pass;
+cluster-fragile \\
+003c & exploratory (prospective) & 1 / 123 & 0/1 recovered &
+\texttt{fail\_\allowbreak{}null\_\allowbreak{}controls}; inconclusive \\
+\end{longtable}
+
+Experiment 000 verified that both pinned models load and return hidden
+states (Qwen 29 states of width 1536; SmolLM2 25 of width 2048). It has
+no checksummed raw archive and supports no scientific claim.
+
+\subsection{Geometric alignment (001,
+001b)}\label{geometric-alignment-001-001b}
+
+In the 001 pilot (36 calibration and 12 development countries; final
+prompt token), all nine fitted maps had lower held-out normalised MSE
+(NMSE, relative to the calibration target mean) than shuffled maps
+(Appendix Table 9). Only −9→−9 beat the target-mean baseline (0.700 vs
+shuffled 1.255). Cosine similarities were 0.85--0.996 even for maps with
+NMSE above 1, so cosine discriminated poorly between maps. The
+confirmatory geometry test 001b froze −9→−9 on a new subnational set and
+evaluated it once on 45 test entities. It supported H1: NMSE 0.5485 vs
+shuffled 1.0666, with a gain over shuffle of 0.771 (conditional
+bootstrap 95\% {[}0.625, 0.921{]}).
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio,alt={Held-out
+geometric alignment. Left: 001 exploratory pilot, all nine layer pairs
+(development, 12 entities): fitted-map vs shuffled-map NMSE; dashed line
+is the target-mean baseline (NMSE = 1). Right: 001b confirmatory test of
+the frozen −9→−9 pair (45 test entities); annotation gives the gain over
+shuffle with its conditional bootstrap interval. NMSE is relative to the
+calibration target mean; final prompt token. Source: Track E evidence
+package (verified archived campaign
+manifests).}]{figures/fig_001_geometry_nmse.pdf}
+\caption{Held-out geometric alignment. Left: 001 exploratory pilot, all
+nine layer pairs (development, 12 entities): fitted-map vs shuffled-map
+NMSE; dashed line is the target-mean baseline (NMSE = 1). Right: 001b
+confirmatory test of the frozen −9→−9 pair (45 test entities);
+annotation gives the gain over shuffle with its conditional bootstrap
+interval. NMSE is relative to the calibration target mean; final prompt
+token. Source: Track E evidence package (verified archived campaign
+manifests).}
+\end{figure}
+
+These results establish held-out geometric alignment only. The causal
+configuration chosen later in 002 used a different token site, layers,
+scale convention, dataset and endpoint. So the fact that the
+geometry-selected and causally selected layers differ is an observation
+about our choices, not a controlled finding about where each kind of
+optimum lies.
+
+\subsection{Correspondence-specific transfer and nonspecific shifts
+(002)}\label{correspondence-specific-transfer-and-nonspecific-shifts-002}
+
+The frozen configuration was selected on 30 development pairs (29
+eligible; \(\Delta\) = 10.88 {[}8.95, 12.75{]}). A pre-test power
+analysis targeting \(\delta_0 = 0.5\) nats (with σ inflated 1.5×)
+required about 2,053 eligible pairs. A fresh test set was therefore
+curated and approved before any test outcome was seen (Appendix A). Of
+the 4,000 test pairs evaluated, 3,769 were eligible. Ineligible pairs
+were not patched, so all estimands are defined on eligible pairs. The
+frozen decision rule required lower bounds above 0 for the within-model
+control, the aligned gain and \(\Delta\), and an aligned mean above the
+unrelated, mean and norm-matched means. \(\delta_0\) was a power target,
+not a gate. All criteria held (Table 4, Figure 2), and an offline audit
+recomputed every statistic with no discrepancies.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.4368}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1034}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2069}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1149}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1379}}@{}}
+\caption{002 test results (3,769 eligible of 4,000 screened pairs).
+Gains in nats; 95\% paired bootstrap.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Condition / contrast
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mean gain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+95\% CI
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Ratio to aligned
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Frozen criterion
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Condition / contrast
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mean gain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+95\% CI
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Ratio to aligned
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Frozen criterion
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Within-model positive control & 7.232 & {[}7.041, 7.425{]} & 0.99 & LB
+\textgreater{} 0 ✓ \\
+Aligned map & 7.291 & {[}7.096, 7.481{]} & 1.00 & LB \textgreater{} 0
+✓ \\
+Shuffled maps (mean of 3) & 5.905 & --- & 0.81 & --- \\
+Target mean patch & 5.563 & --- & 0.76 & aligned \textgreater{} ✓ \\
+Norm-matched random & 5.497 & --- & 0.75 & aligned \textgreater{} ✓ \\
+Unrelated subject & 4.541 & --- & 0.62 & aligned \textgreater{} ✓ \\
+\textbf{Aligned − shuffled (\(\Delta\))} & \textbf{1.386} &
+\textbf{{[}1.255, 1.516{]}} & --- & LB \textgreater{} 0 ✓ \\
+Two-choice flip rate (aligned) & 0.139 & --- & --- & descriptive \\
+Within-model / shuffled≈ / mean / norm / unrelated flip & 0.124 / 0.086
+/ 0.091 / 0.083 / 0.076 & --- & --- & post hoc \\
+\end{longtable}
+
+The aligned map moves the margin more than shuffled-correspondence maps.
+The lower bound of \(\Delta\) is about 2.5 times the power target. That
+contrast is \emph{correspondence-specific relative to shuffled maps}; it
+is not, by itself, entity-level factual transfer. Several observations
+qualify how it should be read (post-hoc quantities from evidence
+revision
+\texttt{track-\allowbreak{}e-\allowbreak{}review-\allowbreak{}followup-\allowbreak{}01}
+unless noted):
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Subject--answer overlap.} Among eligible pairs, the answer
+  string contains or is contained in the subject for 83.0\% of donors
+  and 82.1\% of recipients (exact equality 35.6\% / 36.7\%).
+  Expansion-wide overlap is 80.0\% of 21,574 entities, against ≈15\% on
+  the 184 calibration facts. Eligibility is higher for overlapping
+  donors (97\% vs 82\%). \(\Delta\) is similar for overlapping and
+  non-overlapping donors (1.396 vs 1.340), so the sealed effect is not
+  purely a copy artefact, but the test distribution is mostly
+  name-overlap items and is not interchangeable with the calibration
+  distribution.
+\item
+  \textbf{Class-level structure (retrospective).} Same-country-class
+  pairs yield \(\Delta\) = 0.364 {[}0.160, 0.575{]} (n = 912) against
+  1.712 {[}1.559, 1.870{]} cross-class (n = 2,857). Excluding French
+  donors, same-class \(\Delta\) is −0.094 {[}−0.342, 0.161{]} (n = 600);
+  Spanish-only same-class is −0.003 (n = 504). Per donor class over all
+  pairs, mean \(\Delta\) is 5.08 (GB), 3.26 (FR), 1.89 (IN), 0.47 (ES),
+  0.12 (MX), −0.40 (US) and −0.52 (DE). Aligned−unrelated is 3.331 when
+  the unrelated subject is cross-class to the donor and 1.014 when
+  same-class. These strata are unequal and confounded with overlap,
+  tokenisation and length; they are hypotheses about mechanism, not
+  causal proof that the effect is \emph{only} class-level. They do show
+  that entity-level specificity is not established.
+\item
+  \textbf{Large nonspecific margin shifts and flip baselines.} Every
+  control patch raised the margin by 4.5--5.9 nats (62--81\% of the
+  aligned gain). Control flip rates are also non-trivial: the
+  correspondence-specific excess of aligned over shuffled is about 5.3
+  points (0.139 − 0.086). Because only margins were archived, donor-up
+  versus recipient-down cannot be separated; suppression remains
+  hypothesis H4. Raw gains or raw flip rates overstate specificity.
+\item
+  \textbf{Weak within-model positive control.} Aligned and within-model
+  mean gains are nearly equal (difference −0.059 {[}−0.189, 0.070{]});
+  the within-model contrast over shuffled is 1.327, slightly below
+  \(\Delta\). The positive control flips only 12.4\% of pairs. The patch
+  site therefore carries limited answer-determining information even
+  within one model. The source reports a self-swap median of 55\% under
+  generation accuracy; the endpoints are not comparable, but the
+  contrast in scale is worth noting.
+\item
+  \textbf{\(\Delta\) distribution and length.} Mean \(\Delta\) is 1.386,
+  median 0.915, and 60.8\% of pairs have \(\Delta > 0\). Clean margins
+  are strongly negative on average (−18.4 nats), so most pairs cannot
+  flip under any patch. Clean margin correlates −0.44 with
+  donor-minus-recipient answer length, and \(\Delta\) correlates +0.16
+  (descriptive; margins are unnormalised sums).
+\item
+  \textbf{Regional heterogeneity (retrospective audit).} Resampling by
+  donor region (7 regions, effective count ≈ 4.0) gives {[}0.228,
+  2.728{]}, still above 0. Omitting French donors (n = 1,142) gives a
+  mean of 0.570; omitting Spanish donors gives 1.907. Recipient-region
+  {[}0.898, 1.841{]} and answer-component {[}1.254, 1.522{]} intervals
+  are narrower. Region is a coarse proxy.
+\end{itemize}
+
+The development estimate was about eight times the test estimate.
+Layer-selection optimism and the shift from low-overlap calibration
+entities to high-overlap Wikidata administrative units are plausible
+contributors.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.72\linewidth,height=\textheight,keepaspectratio,alt={002
+test contrasts in nats: means and 95\% paired bootstrap intervals over
+the 3,769 eligible of 4,000 screened pairs. The top two rows are raw
+gains; the bottom row is \textbackslash Delta. Dotted line: power target
+\textbackslash delta\_0 = 0.5, which was not a decision gate. Source:
+Track E evidence package (independently recomputed from per-pair
+rows).}]{figures/fig_002_causal_contrasts.pdf}
+\caption{002 test contrasts in nats: means and 95\% paired bootstrap
+intervals over the 3,769 eligible of 4,000 screened pairs. The top two
+rows are raw gains; the bottom row is \(\Delta\). Dotted line: power
+target \(\delta_0 = 0.5\), which was not a decision gate. Source: Track
+E evidence package (independently recomputed from per-pair rows).}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.85\linewidth,height=\textheight,keepaspectratio,alt={002
+retrospective strata of \textbackslash Delta (nats; means and 95\%
+pair-bootstrap intervals): cross-class vs same-class, France-exclusion,
+and overlap splits. Label: post-hoc descriptive; frozen decision
+unchanged. Source: .}]{figures/fig_002_posthoc_strata.pdf}
+\caption{002 retrospective strata of \(\Delta\) (nats; means and 95\%
+pair-bootstrap intervals): cross-class vs same-class, France-exclusion,
+and overlap splits. Label: post-hoc descriptive; frozen decision
+unchanged. Source:
+\texttt{track-\allowbreak{}e-\allowbreak{}review-\allowbreak{}followup-\allowbreak{}01}.}
+\end{figure}
+
+\subsection{Composition (003a)}\label{composition-003a}
+
+Recipient C was OLMo-2-1B. The composed Qwen→SmolLM2→OLMo map and the
+direct Qwen→OLMo map were evaluated on the same 1,835 eligible pairs (of
+2,376). The frozen gates were:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  within-C positive control: lower bound \textgreater{} 0;
+\item
+  direct primary: lower bound \textgreater{} 0;
+\item
+  composed primary: lower bound \textgreater{} 0;
+\item
+  noninferiority of the composed two-choice rate: one-sided lower bound
+  of (composed − direct) \textgreater{} −0.10;
+\item
+  at least 505 eligible pairs and attrition ≤ 5\%.
+\end{enumerate}
+
+A margin-harm check (paired lower bound \textgreater{} −0.5 nats) was
+reported descriptively and was not a gate. All gates passed, and an
+offline audit reproduced the decision.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.3033}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1230}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2131}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1803}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1803}}@{}}
+\caption{003a test results (1,835 eligible of 2,376 pairs). Nats except
+rates; 95\% intervals. Bold cluster intervals include 0.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Estimand
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mean
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Pair CI
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Donor-region CI
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Recipient-region CI
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Estimand
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mean
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Pair CI
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Donor-region CI
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Recipient-region CI
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Within-C positive control & 3.357 & {[}3.142, 3.574{]} & {[}2.706,
+4.118{]} & {[}2.498, 4.497{]} \\
+Direct primary (vs shuffled direct) & 0.173 & {[}0.084, 0.261{]} &
+\textbf{{[}−0.080, 0.464{]}} & \textbf{{[}−0.005, 0.332{]}} \\
+Composed primary (vs shuffled chain) & 0.284 & {[}0.198, 0.371{]} &
+\textbf{{[}−0.058, 0.640{]}} & {[}0.137, 0.430{]} \\
+Raw gain difference, composed − direct & 0.091 & {[}0.046, 0.136{]} &
+\textbf{{[}−0.123, 0.360{]}} & {[}0.031, 0.171{]} \\
+Difference of primaries (post hoc) & 0.111 & {[}0.045, 0.178{]} & --- &
+--- \\
+Two-choice rate, direct / composed & 0.061 / 0.059 & --- & --- & --- \\
+Control flip rates (within-C / shuffled≈ / mean / norm / unrelated) &
+0.087 / 0.049 / 0.046 / 0.048 / 0.049 & --- & --- & post hoc \\
+Rate difference, composed − direct & −0.0022 & {[}−0.0071, 0.0027{]};
+one-sided LB −0.0065 & {[}−0.0077, 0.0030{]} & {[}−0.0067, 0.0034{]} \\
+\end{longtable}
+
+The composed and direct maps agree closely in direction: 22 of 1,835
+pairs (1.2\%) are discordant in flip outcome, and both shuffled-relative
+primaries are positive. Both flip rates also sit only about one point
+above the nonspecific control floor (≈4.6--4.9\%), so ``composed maps
+perform like the direct map'' here means agreement of two weak signals
+near that floor. Subject--answer overlap on the 003a entity list is
+58.6\%; only 91 eligible pairs are same-class, so class stratification
+is uninformative for 003a (same-class direct primary 0.412 {[}0.122,
+0.710{]} on n = 91). The 003a unrelated-subject mean gain 1.89 is over
+the 1,834 non-null unrelated rows (one eligible pair has a null
+unrelated control).
+
+Four qualifications apply:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Cluster fragility.} Under donor-region resampling (44 regions,
+  effective ≈ 14), the lower bounds of both the direct and composed
+  primaries fall below 0. Under recipient-region resampling (effective ≈
+  16), the direct primary's lower bound does too. The rate-difference
+  intervals stay well inside the margin under all schemes.
+\item
+  \textbf{Small specific effects near the control floor.} Both primaries
+  are under 0.3 nats. The raw direct gain (2.31) only modestly exceeds
+  the unrelated (1.89), mean (1.89) and norm-matched (2.05) gains. The
+  raw gain difference (0.091) and the difference of control-adjusted
+  primaries (0.111) subtract different nulls and should not be equated;
+  neither supports a claim that composition is superior.
+\item
+  \textbf{An uninformative absolute margin.} The 10-point margin was set
+  when development showed a 0.19 rate on 16 pairs. On the test sample,
+  the direct rate was 0.061. A post-hoc rerun of the frozen rate
+  bootstrap with \emph{every} composed success set to 0 gives a
+  difference of −0.061 and a one-sided lower bound of −0.070. That would
+  still pass the −0.10 gate
+  (\texttt{manuscript/\allowbreak{}analysis/\allowbreak{}posthoc\_\allowbreak{}003a.\allowbreak{}json}).
+  Absolute margins become uninformative when the reference rate is low
+  (\citeproc{ref-quartagno2020noninferiority}{Quartagno et al. 2020}).
+  Separately, the rate-NI gate compares two rates that are each only
+  about one point above the control flip floor, so the 22 discordant
+  pairs are mostly noise around that floor. The frozen decision stands
+  as recorded. We do not claim equivalence.
+\item
+  \textbf{Identity noise floor.} Identity gains are non-zero for 79\% of
+  eligible pairs (Section 3.2); the effect is small against a 0.17-nat
+  primary but should not be described as exact invariance.
+\end{enumerate}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio,alt={003a
+test effects in nats (means and 95\% paired bootstrap intervals; 1,835
+eligible of 2,376 pairs): within-C positive control, direct and composed
+primaries (each aligned minus its mean shuffled gain), and ``paired
+diff'', the raw gain difference composed − direct. The cluster intervals
+in Table 5 are wider and include 0 for the direct and composed primaries
+under donor-region resampling. Source: Track E evidence package
+(independently recomputed from per-pair
+rows).}]{figures/fig_003a_primary_effects.pdf}
+\caption{003a test effects in nats (means and 95\% paired bootstrap
+intervals; 1,835 eligible of 2,376 pairs): within-C positive control,
+direct and composed primaries (each aligned minus its mean shuffled
+gain), and ``paired diff'', the raw gain difference composed − direct.
+The cluster intervals in Table 5 are wider and include 0 for the direct
+and composed primaries under donor-region resampling. Source: Track E
+evidence package (independently recomputed from per-pair rows).}
+\end{figure}
+
+\subsection{Interface rank (003b)}\label{interface-rank-003b}
+
+003b asked how far the 002 map can be truncated while keeping at least
+90\% of its specific effect. Let \(F\) be the full map's specific effect
+(aligned minus full-rank shuffled) and \(C_k\) the rank-\(k\) specific
+effect (aligned minus rank-matched shuffled). The per-pair surplus is
+\(D = C_k - 0.9F\), and passing requires \(\mathrm{LB}(D) > 0\) along
+with the control, full-map and compressed-vs-shuffled gates. The study
+was prospectively exploratory: confirmatory power needed at least 1,358
+eligible pairs, against a test capacity of 173 pairs.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.0924}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2269}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2269}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2269}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2269}}@{}}
+\caption{003b development retention by rank (nats; 95\% paired
+bootstrap; 129 eligible of 173). Development \(F\) = 0.598 {[}0.350,
+0.874{]}.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Rank \(k\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(C_k\) (matched null)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Surplus \(D\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Common-null \(D\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Raw \(G_k-G_{\mathrm{full}}\)
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Rank \(k\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(C_k\) (matched null)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Surplus \(D\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Common-null \(D\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Raw \(G_k-G_{\mathrm{full}}\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+8 & 0.501 {[}0.267, 0.754{]} & −0.037 {[}−0.203, 0.127{]} & −0.181
+{[}−0.284, −0.078{]} & −0.241 {[}−0.357, −0.127{]} \\
+16 & 0.547 {[}0.272, 0.840{]} & 0.009 {[}−0.142, 0.166{]} & −0.134
+{[}−0.217, −0.050{]} & −0.194 {[}−0.284, −0.105{]} \\
+32 & 0.604 {[}0.308, 0.926{]} & 0.066 {[}−0.097, 0.240{]} & −0.069
+{[}−0.148, 0.012{]} & −0.129 {[}−0.206, −0.051{]} \\
+64 & 0.500 {[}0.282, 0.735{]} & −0.038 {[}−0.164, 0.096{]} & −0.085
+{[}−0.146, −0.023{]} & −0.144 {[}−0.209, −0.081{]} \\
+128 & 0.490 {[}0.265, 0.732{]} & −0.048 {[}−0.159, 0.068{]} & −0.073
+{[}−0.127, −0.021{]} & −0.133 {[}−0.191, −0.077{]} \\
+299 (dev) & 0.888 {[}0.650, 1.152{]} & 0.350 {[}0.237, 0.470{]} & 0.055
+{[}0.005, 0.105{]} & −0.005 {[}−0.049, 0.039{]} \\
+\end{longtable}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3000}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3000}}@{}}
+\caption{003b held-out frozen rank 299 (131 eligible of 173). Held-out
+\(F\) = 0.929 {[}0.584, 1.299{]}.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Estimand
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Mean
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+95\% CI
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Estimand
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Mean
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+95\% CI
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(C_{299}\) (matched null) & 1.122 & {[}0.780, 1.490{]} \\
+Surplus \(D = C-0.9F\) & \textbf{0.286} & \textbf{{[}0.151, 0.423{]}} \\
+Common-null surplus & 0.080 & {[}0.001, 0.161{]} \\
+Raw \(G_{299}-G_{\mathrm{full}}\) & −0.013 & {[}−0.082, 0.054{]} \\
+Matched-shuffle gain difference (compressed − full) & −0.207 &
+{[}−0.324, −0.088{]} \\
+\(C-F\) (matched null) & 0.193 & {[}0.056, 0.331{]} \\
+\end{longtable}
+
+\textbf{Ranks 8--128.} Every grid rank had a matched-null specific
+effect clearly above 0, but none demonstrated 90\% retention under the
+frozen matched-null surplus gate. On comparators that do not weaken with
+rank, loss \emph{is} demonstrated: raw compressed-minus-full gain is
+negative with intervals excluding 0 at every grid rank (about 5--10\% of
+the full raw gain), and the common-null surplus has upper bounds below 0
+at ranks 8, 16, 64 and 128. The matched-null compressed-minus-full
+contrast can include 0 because the null itself changes with rank; that
+is why Section 7.2 recommends common nulls. Rank 8 keeps 99.3\% of the
+cross-covariance spectral energy yet does not pass, so spectral energy
+is not a proxy for causal retention.
+
+\textbf{Rank 299 as interface engineering.} The only passing rank equals
+\(n_{\text{cal}} - 1\). \(R_{299}\) keeps every data-identified
+direction and drops only the unidentified completion (Section 3.1). The
+cleanest held-out near-retention evidence is the raw-gain comparison
+(2.802 vs 2.815 nats; difference −0.013 {[}−0.082, 0.054{]}). The
+held-out matched-null primary pass (\(D\) = 0.286) depends on a weaker
+matched shuffle: \(C-F\) = 0.193 {[}0.056, 0.331{]} arises because
+rank-matched shuffles are weaker than full shuffles by 0.207 {[}0.088,
+0.324{]} in gain, while raw gains barely differ. The common-null surplus
+0.080 {[}0.001, 0.161{]} is the more conservative retention summary.
+Practically:
+
+\begin{itemize}
+\tightlist
+\item
+  the transmitted interface shrinks from 1,536 to 299 coordinates (5.14×
+  fewer; an 80.5\% rank reduction);
+\item
+  a float32 message shrinks from 6,144 + 64 = 6,208 bytes to 1,196 + 64
+  = 1,260 bytes (4.93×), assuming 64 bytes of metadata either way;
+\item
+  static map storage shrinks from 12.60 MB to 4.30 MB (both including
+  means and scale).
+\end{itemize}
+
+This does not show a compact knowledge subspace, and it compresses no
+model parameters. A larger calibration set would raise \(r\).
+
+\textbf{Retention above 100\%.} The matched-null ratio for rank 299 is
+1.122 / 0.929 ≈ 1.21. Rank-matched shuffled maps produced smaller gains
+(1.68) than full-rank shuffled maps (1.89). The ratio is consistent with
+this difference in null strength, and the common-null comparison is far
+smaller. We therefore do not read it as superiority, and we have not
+established the mechanism.
+
+\textbf{Robustness, class split and comparison.} Under donor-region
+resampling (11 regions, effective ≈ 5.3) the held-out surplus lower
+bound is −0.010, so the result is cluster-fragile. On the tiny held-out
+same-class subset (n = 13), full-map \(F\) is 0.041 against 1.026
+cross-class (n = 118); this agrees in direction with the 002 class split
+but is not a powered test. Subject--answer overlap on the 003b entity
+list is 51.6\%. The source's per-model PCA curve (for example, a median
+57\% of full accuracy at 128 components) measures a different estimand
+under a different metric. Our results neither confirm nor contradict it.
+
+\begin{figure}
+\centering
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio,alt={003b
+rank--utility. Left: rank-k specific effect C\_k (aligned minus
+rank-matched shuffled). Right: retention surplus D = C\_k - 0.9F (blue:
+development, 129 eligible; orange: held-out frozen rank 299, 131
+eligible of 173 screened) and the descriptive common-null surplus
+(grey). Development F and held-out F are in the tables above. Bars are
+95\% paired bootstrap intervals (10,000 resamples, seed 42). Source:
+Track E evidence package (independently recomputed from paired contrasts
+and the archived development
+curve).}]{figures/fig_003b_rank_curve.pdf}
+\caption{003b rank--utility. Left: rank-\(k\) specific effect \(C_k\)
+(aligned minus rank-matched shuffled). Right: retention surplus
+\(D = C_k - 0.9F\) (blue: development, 129 eligible; orange: held-out
+frozen rank 299, 131 eligible of 173 screened) and the descriptive
+common-null surplus (grey). Development \(F\) and held-out \(F\) are in
+the tables above. Bars are 95\% paired bootstrap intervals (10,000
+resamples, seed 42). Source: Track E evidence package (independently
+recomputed from paired contrasts and the archived development curve).}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.75\linewidth,height=\textheight,keepaspectratio,alt={003b
+development raw-gain sensitivity: compressed minus full raw gain by rank
+(post-hoc; intervals exclude 0 at grid ranks). Source:
+.}]{figures/fig_003b_raw_gain_sensitivity.pdf}
+\caption{003b development raw-gain sensitivity: compressed minus full
+raw gain by rank (post-hoc; intervals exclude 0 at grid ranks). Source:
+\texttt{track-\allowbreak{}e-\allowbreak{}review-\allowbreak{}followup-\allowbreak{}01}.}
+\end{figure}
+
+\subsection{Dark memories (003c)}\label{dark-memories-003c}
+
+003c asked whether an aligned donor state can elicit a capital the
+recipient fails to retrieve. The operational definition was strict:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Donor-known:} the donor prefers the correct answer on at least
+  3 of 4 frozen paraphrases under two-candidate scoring.
+\item
+  \textbf{Recipient-failed:} the recipient fails all four. This is a
+  \emph{recognition} failure; spontaneous free generation was recorded
+  as a secondary outcome.
+\item
+  \textbf{Primary endpoint:} recovery of the two-choice preference,
+  contrasted with a per-fact union of negative controls.
+\end{itemize}
+
+The source's eligibility differs. It starts from misses in direct recall
+and requires evidence that the fact can be retrieved another way
+(in-context examples, a paraphrase, or ranking), which qualified 56\% of
+2,600 misses.
+
+Under the two-candidate scoring rule, SmolLM2 preferred the listed
+answer on 117 of the 123 development facts (95.1\%). That is \emph{not}
+independent evidence of capital knowledge: 43.6\% of 003c entities have
+subject--answer string overlap, so many ``known'' items can be solved by
+name copying. Only 1 fact was eligible (0.81\%; eligibility funnel
+figure below). That fact was not recovered: its margin moved from −1.094
+to −2.203. No control and no greedy-generation probe recovered it
+either. Aligned recovery is 0/1 (Wilson 95\% {[}0, 0.79{]};
+Clopper--Pearson {[}0, 0.975{]}). The formal status is
+\texttt{fail\_\allowbreak{}null\_\allowbreak{}controls}, but the result
+is scientifically inconclusive. It neither estimates a recovery rate nor
+bears on whether the recipient stores the fact. Under its approval, the
+held-out split was not opened and no further runs were made.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio,alt={003c
+development eligibility funnel (123 facts screened, 1 eligible). Source:
+Track E evidence package (counts independently recomputed from raw
+margins).}]{figures/fig_003c_eligibility_funnel.pdf}
+\caption{003c development eligibility funnel (123 facts screened, 1
+eligible). Source: Track E evidence package (counts independently
+recomputed from raw margins).}
+\end{figure}
+
+\section{Comparison with the source}\label{comparison-with-the-source}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1795}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4103}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4103}}@{}}
+\caption{Source and replication side by side. Values are reported
+separately because the endpoints differ.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Aspect
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source (\citeproc{ref-cheng2026platoskey}{Cheng et al. 2026})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+This report
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Aspect
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source (\citeproc{ref-cheng2026platoskey}{Cheng et al. 2026})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+This report
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Models, pairs & 12 base LLMs (1.5B--27B), 20 pairs & 3 base models
+(1--2B); 1 pair, 1 triple \\
+Relations & 16 & 1 (capital-of); mostly name-overlap test items in
+002 \\
+Layer selection & validation transfer accuracy; peak at 22--38\% of
+\emph{recipient} depth & offsets \{−5, −9, −13\}; recipient SmolLM2
+11/24 (≈46--50\%) in 002/003b/c; OLMo 3/16 (≈19--25\%) in 003a \\
+Map fit & \textless{} 5,000 facts both models recall &
+\(n_{\mathrm{cal}}\) = 184 (rank 183) in 002; 300 (rank ≤299 / 299) in
+003a--c \\
+Scale & stated: match recipient spread; printed ratio
+\(\lVert\tilde Z_A\rVert_F/\lVert\tilde Z_B\rVert_F\) &
+\(\lVert\tilde Y\rVert_F/\lVert\tilde X\rVert_F\) (recipient / donor) \\
+Transfer endpoint & generation accuracy: median 41\% (controls ≤ 2.2\%);
+self-swap median 55\% & \(\Delta\) = 1.386 nats; aligned flip 13.9\%
+with control flips ≈7.6--12.4\% \\
+Eligibility & facts both models recall & both prefer own answer
+(two-candidate); often trivial under name overlap \\
+Composition & median 99\% of direct accuracy (47 chains) & flip rates
+0.059 vs 0.061 (both ≈1 pp above control floor); primaries 0.284 vs
+0.173 nats \\
+Dimensionality & per-model PCA; 128 PCs → median 57\%, 256 → 74\% &
+map-SVD; grid ranks lose raw gain; 299 = \(n_{\text{cal}}-1\) passes
+held-out matched null \\
+Dark memories & 267 / 1,463 qualified recovered (18\%); controls ≤ 1.1\%
+& 0 / 1 eligible recovered (recognition-failure rule) \\
+\end{longtable}
+
+Only a narrow directional claim is shared: mapped states beat
+shuffled-correspondence controls. The source measures generation of the
+donor's answer with controls near 2\%; here the correspondence-specific
+flip excess is about 1--5 points over a 5--9\% control floor, on mostly
+name-overlap items, with within-class \(\Delta\) near zero outside one
+donor class. Composition agreement likewise concerns two weak rates near
+that floor. Endpoints, layers, eligibility and models differ too much
+for magnitudes to be compared.
+
+\section{Discussion}\label{discussion}
+
+\subsection{What the evidence
+supports}\label{what-the-evidence-supports}
+
+Within one relation and small base models, three claims hold under
+frozen, held-out evaluation:
+
+\begin{itemize}
+\tightlist
+\item
+  calibration-only Procrustes maps capture held-out geometry beyond
+  chance correspondence;
+\item
+  mapped subject states raise the donor-vs-recipient margin more than
+  shuffled-correspondence maps do (\emph{correspondence-specific}
+  contrast);
+\item
+  algebraically composed maps behave like direct maps at similarly weak
+  flip rates near the nonspecific control floor.
+\end{itemize}
+
+The supporting effects are specific relative to shuffled maps, but they
+sit on top of large nonspecific margin shifts and non-trivial control
+flip rates. Retrospective strata show that most of the 002 \(\Delta\) is
+carried by cross-class pairs and that same-class \(\Delta\) is near zero
+outside French donors; subject--answer overlap is high. Several lower
+bounds depend on how dependence is modelled. The results show that a
+linear interface between these models carries some
+correspondence-related signal on a capital-of template. They do
+\textbf{not} establish entity-level factual transfer, quantify knowledge
+moved, or show that the recipient acquires anything it lacked.
+
+\subsection{Lessons for evaluating cross-model
+patching}\label{lessons-for-evaluating-cross-model-patching}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Report the full null suite and raw gains.} In our data,
+  shuffled maps, unrelated subjects, mean patches and norm-matched noise
+  produced 62--81\% of the aligned raw gain. Single-control contrasts or
+  raw flip rates would overstate specificity. Related work warns that
+  patches can act through unintended directions
+  (\citeproc{ref-makelov2023subspace}{Makelov et al. 2023};
+  \citeproc{ref-heimersheim2024patching}{Heimersheim and Nanda 2024}).
+  Storing per-candidate log-probabilities would let future studies
+  separate donor-answer gains from recipient-answer losses.
+\item
+  \textbf{Read interface rank against calibration rank.} With \(n\)
+  centred calibration points, at most \(n-1\) map directions are
+  identified. Truncation studies should keep candidate ranks well below
+  \(n\), and should report results under a common null, because
+  matched-rank nulls change strength with rank.
+\item
+  \textbf{Scale noninferiority margins to the base rate.} An absolute
+  rate margin larger than the reference rate cannot discriminate
+  (\citeproc{ref-quartagno2020noninferiority}{Quartagno et al. 2020}).
+  Relative margins, or margin-scale estimands, are more informative when
+  transfer rates are low.
+\end{enumerate}
+
+\subsection{Heterogeneity and construct
+validity}\label{heterogeneity-and-construct-validity}
+
+002 and 003a show effects that vary by region, and the retrospective
+class split makes clear that heterogeneity is a construct-validity issue
+rather than a side note: within-class correspondence is weak outside one
+donor class. Local or mixture-of-maps alignment remains a hypothesis for
+future work. With 7--44 regions, effective cluster counts of 4--16,
+region inferred from id prefixes, and class confounded with overlap and
+length, frequency, tokenization or baseline difficulty could equally
+explain the pattern. That LMs encode geographic structure
+(\citeproc{ref-gurnee2024spacetime}{Gurnee and Tegmark 2024}) does not
+by itself imply region-specific alignment.
+
+\subsection{Non-claims}\label{non-claims}
+
+These results do not show independent semantic modules, new learning,
+the presence or absence of stored but unexpressed facts, model
+compression, equivalence of composed and direct maps, or any transfer
+relevant to reasoning or coding.
+
+\section{Limitations}\label{limitations}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Scope.} One relation; three small base models; one direction
+  for 002, 003b and 003c, and one triple for 003a. The sealed 002 test
+  is dominated by subject--answer name-overlap items.
+\item
+  \textbf{Construct.} Correspondence-specific \(\Delta\) is not
+  entity-level proof; same-class and overlap strata are retrospective
+  and confounded.
+\item
+  \textbf{Layers.} Relative to the source's stated \emph{recipient}
+  depth band (22--38\%), 002/003b/003c sit moderately above it
+  (≈46--50\%) and 003a is at or inside it (≈19--25\%). Layers were
+  selected on 16--30 development pairs; no controlled depth sweep was
+  run.
+\item
+  \textbf{Dependence.} Effective cluster counts are small, several
+  results are cluster-fragile, and regions/classes are proxies.
+\item
+  \textbf{Power.} 003b was underpowered (131 vs ≥ 1,358 eligible needed)
+  and 003c had \(n = 1\); both are exploratory.
+\item
+  \textbf{Design.} The frozen plans were internal and git-timestamped,
+  not publicly preregistered. The 001b freeze is not separately
+  timestamped. Test sets for 002 and 003a were expanded after
+  development, though before any test outcome.
+  Class/overlap/flip-baseline analyses are retrospective (evidence
+  revision
+  \texttt{track-\allowbreak{}e-\allowbreak{}review-\allowbreak{}followup-\allowbreak{}01}).
+\item
+  \textbf{Measurement.} Margins sum token log-probabilities without
+  length normalisation and use one canonical answer string. Wikidata
+  labels may be noisy. Per-candidate log-probabilities were not
+  archived.
+\item
+  \textbf{Evidence.} Primary 002/003a/003b/003c numbers are
+  independently recomputed offline from archived rows or raw margins.
+  Post-hoc strata and flip baselines come from
+  \texttt{publication/\allowbreak{}paper1/\allowbreak{}analysis/\allowbreak{}review\_\allowbreak{}followup/\allowbreak{}}.
+  001/001b are campaign-verified (activations not archived). Cluster
+  intervals come from frozen audits; some 003a quantities are Track W
+  post-hoc. 000 is memo-only; peak memory was mostly not recorded. The
+  planned public subset excludes the 001/001b entity lists and raw
+  activations and ships the 002 base set only as redacted index stubs
+  (Appendix A), so labels and sources for those sets would not be
+  reconstructible from a release alone.
+\item
+  \textbf{Source.} The source is an unreviewed post without code, and
+  its printed scale formula conflicts with its stated intent.
+\end{itemize}
+
+\section{Future work}\label{future-work}
+
+None of the following is authorised:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  A within-class shuffled control and/or a non-overlapping,
+  independently verified fact set; store per-candidate
+  log-probabilities.
+\item
+  A controlled recipient-depth sweep around the source's reported band,
+  selecting on flip rate as well as margin.
+\item
+  Run a rank study with calibration \(n \ge 5{,}000\) that compares
+  map-SVD truncation with per-model PCA under a common null.
+\item
+  Run a source-faithful dark-memory study with recall-based misses and
+  alternative-retrieval qualification.
+\item
+  Run a frozen test of region-local versus global maps with balanced
+  strata.
+\item
+  Add generation accuracy as an endpoint.
+\end{enumerate}
+
+\section*{Acknowledgments}\label{acknowledgments}
+\addcontentsline{toc}{section}{Acknowledgments}
+
+\textbf{Authorship.} Matt Lewis is the sole human author (Independent
+Researcher; no institutional or employer affiliation is claimed).
+
+\textbf{Use of AI tools.} Portions of the experiment code, offline
+analyses and manuscript prose were drafted or revised with
+large-language-model coding and writing agents under the author's
+direction. Experimental engineering used Cursor agents with Auto/default
+model routing; the underlying model versions are not available from
+retained logs. Manuscript drafts v0.1--v0.4 and the
+release-synchronisation passes were prepared in Anthropic's Claude Code,
+whose session configuration identified the model as Claude Opus 5.5
+(\texttt{claude-\allowbreak{}opus-\allowbreak{}5-\allowbreak{}5}); this
+is the agent's self-report, not a provider export, and the
+reasoning-effort setting was not visible to it. The major revision
+following the first AI-assisted review was prepared in Cursor writing
+sessions that the operator reported as Opus 5.5 at medium effort; that
+label was not verified against session exports and is distinct from the
+Claude Code self-report. Later Cursor packaging sessions used
+Auto/default routing with unknown underlying models. The AI-assisted
+reviews were operator-reported as Fable 5.2 at medium effort; they are a
+tool-mediated process and are \textbf{not} traditional human peer
+review. Project coordination also used ChatGPT. Automated scripts
+reconcile the cited numbers against the archived evidence; the human
+author directed the research and accepts full responsibility for the
+contents, but does \textbf{not} claim personal line-by-line
+re-derivation of every archived statistic. No generative AI system is an
+author of this work. Subject-model weights used as experimental
+materials (Qwen2.5-1.5B, SmolLM2-1.7B, OLMo-2-1B) are pinned separately
+in \texttt{models.\allowbreak{}lock.\allowbreak{}json} and are not
+authoring tools.
+
+\section*{References}\label{references}
+\addcontentsline{toc}{section}{References}
+
+\protect\phantomsection\label{refs}
+\begin{CSLReferences}{1}{1}
+\bibitem[\citeproctext]{ref-aghajanyan2021intrinsic}
+Aghajanyan, Armen, Sonal Gupta, and Luke Zettlemoyer. 2021. {``Intrinsic
+Dimensionality Explains the Effectiveness of Language Model
+Fine-Tuning.''} \emph{Proceedings of ACL-IJCNLP 2021}, 7319--28.
+\url{https://arxiv.org/abs/2012.13255}.
+
+\bibitem[\citeproctext]{ref-bansal2021stitching}
+Bansal, Yamini, Preetum Nakkiran, and Boaz Barak. 2021. {``Revisiting
+Model Stitching to Compare Neural Representations.''} \emph{Advances in
+Neural Information Processing Systems 34}.
+\url{https://proceedings.neurips.cc/paper/2021/hash/01ded4259d101feb739b06c399e9cd9c-Abstract.html}.
+
+\bibitem[\citeproctext]{ref-allal2025smollm2}
+{Ben Allal, Loubna, Anton Lozhkov, Elie Bakouch, et al.} 2025.
+\emph{{SmolLM2}: When Smol Goes Big -- Data-Centric Training of a Small
+Language Model}. \url{https://arxiv.org/abs/2502.02737}.
+
+\bibitem[\citeproctext]{ref-burns2023latent}
+Burns, Collin, Haotian Ye, Dan Klein, and Jacob Steinhardt. 2023.
+{``Discovering Latent Knowledge in Language Models without
+Supervision.''} \emph{International Conference on Learning
+Representations}. \url{https://arxiv.org/abs/2212.03827}.
+
+\bibitem[\citeproctext]{ref-cameron2008cluster}
+Cameron, A. Colin, Jonah B. Gelbach, and Douglas L. Miller. 2008.
+{``Bootstrap-Based Improvements for Inference with Clustered Errors.''}
+\emph{The Review of Economics and Statistics} 90 (3): 414--27.
+\url{https://doi.org/10.1162/rest.90.3.414}.
+
+\bibitem[\citeproctext]{ref-chen2025stitching}
+Chen, Alan, Jack Merullo, Alessandro Stolfo, and Ellie Pavlick. 2025.
+{``Transferring Linear Features across Language Models with Model
+Stitching.''} \emph{Advances in Neural Information Processing Systems
+38}.
+\url{https://proceedings.neurips.cc/paper_files/paper/2025/hash/4569a868e7aa891248832ec08445d071-Abstract-Conference.html}.
+
+\bibitem[\citeproctext]{ref-cheng2026platoskey}
+Cheng, Vivien, Jerry Liu, Morris Yau, and Christopher Ré. 2026.
+\emph{Plato's Key}. Hazy Research blog, Stanford University.
+\url{https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key}.
+
+\bibitem[\citeproctext]{ref-clopper1934confidence}
+Clopper, C. J., and E. S. Pearson. 1934. {``The Use of Confidence or
+Fiducial Limits Illustrated in the Case of the Binomial.''}
+\emph{Biometrika} 26 (4): 404--13.
+\url{https://doi.org/10.1093/biomet/26.4.404}.
+
+\bibitem[\citeproctext]{ref-conneau2018muse}
+Conneau, Alexis, Guillaume Lample, Marc'Aurelio Ranzato, Ludovic
+Denoyer, and Hervé Jégou. 2018. {``Word Translation without Parallel
+Data.''} \emph{International Conference on Learning Representations}.
+\url{https://arxiv.org/abs/1710.04087}.
+
+\bibitem[\citeproctext]{ref-csiszarik2021similarity}
+Csiszárik, Adrián, Péter Kőrösi-Szabó, Ákos K. Matszangosz, Gergely
+Papp, and Dániel Varga. 2021. {``Similarity and Matching of Neural
+Network Representations.''} \emph{Advances in Neural Information
+Processing Systems 34}. \url{https://arxiv.org/abs/2110.14633}.
+
+\bibitem[\citeproctext]{ref-efron1979bootstrap}
+Efron, Bradley. 1979. {``Bootstrap Methods: Another Look at the
+Jackknife.''} \emph{The Annals of Statistics} 7 (1): 1--26.
+\url{https://doi.org/10.1214/aos/1176344552}.
+
+\bibitem[\citeproctext]{ref-elazar2021consistency}
+Elazar, Yanai, Nora Kassner, Shauli Ravfogel, et al. 2021. {``Measuring
+and Improving Consistency in Pretrained Language Models.''}
+\emph{Transactions of the Association for Computational Linguistics} 9.
+\url{https://arxiv.org/abs/2102.01017}.
+
+\bibitem[\citeproctext]{ref-fu2026c2c}
+Fu, Tianyu, Zihan Min, Hanling Zhang, et al. 2026. {``Cache-to-Cache:
+Direct Semantic Communication between Large Language Models.''}
+\emph{International Conference on Learning Representations}.
+\url{https://proceedings.iclr.cc/paper_files/paper/2026/hash/474ada926b331d78f06d95e8913111cc-Abstract-Conference.html}.
+
+\bibitem[\citeproctext]{ref-geiger2021causal}
+Geiger, Atticus, Hanson Lu, Thomas Icard, and Christopher Potts. 2021.
+{``Causal Abstractions of Neural Networks.''} \emph{Advances in Neural
+Information Processing Systems 34}.
+\url{https://arxiv.org/abs/2106.02997}.
+
+\bibitem[\citeproctext]{ref-gekhman2025insideout}
+Gekhman, Zorik, Eyal Ben David, Hadas Orgad, et al. 2025. {``Inside-out:
+Hidden Factual Knowledge in {LLMs}.''} \emph{Conference on Language
+Modeling (COLM)}. \url{https://arxiv.org/abs/2503.15299}.
+
+\bibitem[\citeproctext]{ref-geva2023dissecting}
+Geva, Mor, Jasmijn Bastings, Katja Filippova, and Amir Globerson. 2023.
+{``Dissecting Recall of Factual Associations in Auto-Regressive Language
+Models.''} \emph{Proceedings of the 2023 Conference on Empirical Methods
+in Natural Language Processing}. \url{https://arxiv.org/abs/2304.14767}.
+
+\bibitem[\citeproctext]{ref-geva2021kv}
+Geva, Mor, Roei Schuster, Jonathan Berant, and Omer Levy. 2021.
+{``Transformer Feed-Forward Layers Are Key-Value Memories.''}
+\emph{Proceedings of the 2021 Conference on Empirical Methods in Natural
+Language Processing}. \url{https://arxiv.org/abs/2012.14913}.
+
+\bibitem[\citeproctext]{ref-ghandeharioun2024patchscopes}
+Ghandeharioun, Asma, Avi Caciularu, Adam Pearce, Lucas Dixon, and Mor
+Geva. 2024. {``Patchscopes: A Unifying Framework for Inspecting Hidden
+Representations of Language Models.''} \emph{Proceedings of the 41st
+International Conference on Machine Learning}.
+\url{https://arxiv.org/abs/2401.06102}.
+
+\bibitem[\citeproctext]{ref-gurnee2024spacetime}
+Gurnee, Wes, and Max Tegmark. 2024. {``Language Models Represent Space
+and Time.''} \emph{International Conference on Learning
+Representations}. \url{https://arxiv.org/abs/2310.02207}.
+
+\bibitem[\citeproctext]{ref-heimersheim2024patching}
+Heimersheim, Stefan, and Neel Nanda. 2024. \emph{How to Use and
+Interpret Activation Patching}. \url{https://arxiv.org/abs/2404.15255}.
+
+\bibitem[\citeproctext]{ref-hernandez2024linearity}
+Hernandez, Evan, Arnab Sen Sharma, Tal Haklay, et al. 2024. {``Linearity
+of Relation Decoding in Transformer Language Models.''}
+\emph{International Conference on Learning Representations}.
+\url{https://arxiv.org/abs/2308.09124}.
+
+\bibitem[\citeproctext]{ref-hu2022lora}
+Hu, Edward J., Yelong Shen, Phillip Wallis, et al. 2022. {``{LoRA}:
+Low-Rank Adaptation of Large Language Models.''} \emph{International
+Conference on Learning Representations}.
+\url{https://arxiv.org/abs/2106.09685}.
+
+\bibitem[\citeproctext]{ref-huh2024platonic}
+Huh, Minyoung, Brian Cheung, Tongzhou Wang, and Phillip Isola. 2024.
+{``Position: The Platonic Representation Hypothesis.''}
+\emph{Proceedings of the 41st International Conference on Machine
+Learning}, Proceedings of machine learning research, vol. 235.
+\url{https://proceedings.mlr.press/v235/huh24a.html}.
+
+\bibitem[\citeproctext]{ref-jiang2020know}
+Jiang, Zhengbao, Frank F. Xu, Jun Araki, and Graham Neubig. 2020. {``How
+Can We Know What Language Models Know?''} \emph{Transactions of the
+Association for Computational Linguistics} 8.
+\url{https://arxiv.org/abs/1911.12543}.
+
+\bibitem[\citeproctext]{ref-kish1965survey}
+Kish, Leslie. 1965. \emph{Survey Sampling}. John Wiley \& Sons.
+
+\bibitem[\citeproctext]{ref-kornblith2019cka}
+Kornblith, Simon, Mohammad Norouzi, Honglak Lee, and Geoffrey Hinton.
+2019. {``Similarity of Neural Network Representations Revisited.''}
+\emph{Proceedings of the 36th International Conference on Machine
+Learning}, Proceedings of machine learning research, vol. 97.
+\url{https://proceedings.mlr.press/v97/kornblith19a.html}.
+
+\bibitem[\citeproctext]{ref-lan2024saeuniversal}
+Lan, Michael, Philip Torr, Austin Meek, Ashkan Khakzar, David Krueger,
+and Fazl Barez. 2024. \emph{Quantifying Feature Space Universality
+across Large Language Models via Sparse Autoencoders}.
+\url{https://arxiv.org/abs/2410.06981}.
+
+\bibitem[\citeproctext]{ref-lenc2015equivariance}
+Lenc, Karel, and Andrea Vedaldi. 2015. {``Understanding Image
+Representations by Measuring Their Equivariance and Equivalence.''}
+\emph{Proceedings of the IEEE Conference on Computer Vision and Pattern
+Recognition (CVPR)}, 991--99.
+
+\bibitem[\citeproctext]{ref-maiorca2023translation}
+Maiorca, Valentino, Luca Moschella, Antonio Norelli, Marco Fumero,
+Francesco Locatello, and Emanuele Rodolà. 2023. {``Latent Space
+Translation via Semantic Alignment.''} \emph{Advances in Neural
+Information Processing Systems 36}, 55394--414.
+\url{https://proceedings.neurips.cc/paper_files/paper/2023/hash/ad5fa03c906ca15905144ca3fbf2a768-Abstract.html}.
+
+\bibitem[\citeproctext]{ref-makelov2023subspace}
+Makelov, Aleksandar, Georg Lange, and Neel Nanda. 2023. \emph{Is This
+the Subspace You Are Looking for? {An} Interpretability Illusion for
+Subspace Activation Patching}. \url{https://arxiv.org/abs/2311.17030}.
+
+\bibitem[\citeproctext]{ref-meng2022rome}
+Meng, Kevin, David Bau, Alex Andonian, and Yonatan Belinkov. 2022.
+{``Locating and Editing Factual Associations in {GPT}.''} \emph{Advances
+in Neural Information Processing Systems 35}.
+\url{https://arxiv.org/abs/2202.05262}.
+
+\bibitem[\citeproctext]{ref-meng2023memit}
+Meng, Kevin, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, and
+David Bau. 2023. {``Mass-Editing Memory in a Transformer.''}
+\emph{International Conference on Learning Representations}.
+\url{https://arxiv.org/abs/2210.07229}.
+
+\bibitem[\citeproctext]{ref-mikolov2013exploiting}
+Mikolov, Tomas, Quoc V. Le, and Ilya Sutskever. 2013. \emph{Exploiting
+Similarities among Languages for Machine Translation}.
+\url{https://arxiv.org/abs/1309.4168}.
+
+\bibitem[\citeproctext]{ref-moschella2023relative}
+Moschella, Luca, Valentino Maiorca, Marco Fumero, Antonio Norelli,
+Francesco Locatello, and Emanuele Rodolà. 2023. {``Relative
+Representations Enable Zero-Shot Latent Space Communication.''}
+\emph{International Conference on Learning Representations}.
+\url{https://arxiv.org/abs/2209.15430}.
+
+\bibitem[\citeproctext]{ref-petroni2019lama}
+Petroni, Fabio, Tim Rocktäschel, Sebastian Riedel, et al. 2019.
+{``Language Models as Knowledge Bases?''} \emph{Proceedings of
+EMNLP-IJCNLP 2019}, 2463--73. \url{https://arxiv.org/abs/1909.01066}.
+
+\bibitem[\citeproctext]{ref-quartagno2020noninferiority}
+Quartagno, Matteo, A. Sarah Walker, Abdel G. Babiker, et al. 2020.
+{``Handling an Uncertain Control Group Event Risk in Non-Inferiority
+Trials: Non-Inferiority Frontiers and the Power-Stabilising
+Transformation.''} \emph{Trials} 21: 145.
+\url{https://doi.org/10.1186/s13063-020-4070-4}.
+
+\bibitem[\citeproctext]{ref-qwen2024qwen25}
+Qwen Team. 2024. \emph{Qwen2.5 Technical Report}.
+\url{https://arxiv.org/abs/2412.15115}.
+
+\bibitem[\citeproctext]{ref-raghu2017svcca}
+Raghu, Maithra, Justin Gilmer, Jason Yosinski, and Jascha
+Sohl-Dickstein. 2017. {``{SVCCA}: Singular Vector Canonical Correlation
+Analysis for Deep Learning Dynamics and Interpretability.''}
+\emph{Advances in Neural Information Processing Systems 30}.
+\url{https://arxiv.org/abs/1706.05806}.
+
+\bibitem[\citeproctext]{ref-schonemann1966procrustes}
+Schönemann, Peter H. 1966. {``A Generalized Solution of the Orthogonal
+{Procrustes} Problem.''} \emph{Psychometrika} 31 (1): 1--10.
+\url{https://doi.org/10.1007/BF02289451}.
+
+\bibitem[\citeproctext]{ref-smith2017offline}
+Smith, Samuel L., David H. P. Turban, Steven Hamblin, and Nils Y.
+Hammerla. 2017. {``Offline Bilingual Word Vectors, Orthogonal
+Transformations and the Inverted Softmax.''} \emph{International
+Conference on Learning Representations}.
+\url{https://arxiv.org/abs/1702.03859}.
+
+\bibitem[\citeproctext]{ref-olmo2025olmo2}
+Team OLMo. 2025. \emph{2 {OLMo} 2 Furious}.
+\url{https://arxiv.org/abs/2501.00656}.
+
+\bibitem[\citeproctext]{ref-vig2020causal}
+Vig, Jesse, Sebastian Gehrmann, Yonatan Belinkov, et al. 2020.
+{``Investigating Gender Bias in Language Models Using Causal Mediation
+Analysis.''} \emph{Advances in Neural Information Processing Systems
+33}.
+\url{https://proceedings.neurips.cc/paper/2020/hash/92650b2e92217715fe312e6fa7b90d82-Abstract.html}.
+
+\bibitem[\citeproctext]{ref-vrandecic2014wikidata}
+Vrandečić, Denny, and Markus Krötzsch. 2014. {``Wikidata: A Free
+Collaborative Knowledgebase.''} \emph{Communications of the ACM} 57
+(10): 78--85. \url{https://doi.org/10.1145/2629489}.
+
+\bibitem[\citeproctext]{ref-wilson1927probable}
+Wilson, Edwin B. 1927. {``Probable Inference, the Law of Succession, and
+Statistical Inference.''} \emph{Journal of the American Statistical
+Association} 22 (158): 209--12.
+\url{https://doi.org/10.1080/01621459.1927.10502953}.
+
+\bibitem[\citeproctext]{ref-xing2015normalized}
+Xing, Chao, Dong Wang, Chao Liu, and Yiye Lin. 2015. {``Normalized Word
+Embedding and Orthogonal Transform for Bilingual Word Translation.''}
+\emph{Proceedings of the 2015 Conference of the North American Chapter
+of the Association for Computational Linguistics: Human Language
+Technologies}, 1006--11. \url{https://doi.org/10.3115/v1/N15-1104}.
+
+\bibitem[\citeproctext]{ref-zhang2024patching}
+Zhang, Fred, and Neel Nanda. 2024. {``Towards Best Practices of
+Activation Patching in Language Models: Metrics and Methods.''}
+\emph{International Conference on Learning Representations}.
+\url{https://arxiv.org/abs/2309.16042}.
+
+\end{CSLReferences}
+
+\appendix
+
+\section{Study conduct and compute}\label{study-conduct-and-compute}
+
+\textbf{Hardware.} All studies ran on one Apple M2 Pro laptop (12 CPU
+cores, 32 GiB unified memory, Metal/MPS) with Python 3.12.16 and torch
+2.15.0, loading one model at a time. Paid cost was \$0.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.5405}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2162}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2432}}@{}}
+\caption{Logged wall-clock time of successful stages, taken from memos
+and manifests.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Stage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Wall clock (s)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Peak RSS
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Stage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Wall clock (s)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Peak RSS
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+000 verify & 16.2 & not recorded \\
+001 pilot / 001b test & 77.4 / 48.3 & not recorded \\
+002 development / test & 708.3 / 5,814 & not recorded \\
+003a development / test & 802 / 3,172 & not recorded \\
+003b smoke / development / held-out & ≈113 / 834.9 / 370.8 & --- / 6,842
+MB / 5,971 MB \\
+003c smoke / development & 67.4 / 350.2 & not recorded \\
+\textbf{Total} & \textbf{≈12,370 (≈3.4 h)} & --- \\
+\end{longtable}
+
+\textbf{Conduct notes.}
+
+\begin{itemize}
+\tightlist
+\item
+  Two 002 development invocations and one 003a development invocation
+  were aborted for runtime reasons and preserved; their elapsed times
+  are not fully logged and are excluded above.
+\item
+  One 003a test launch failed on a null unrelated-subject index before
+  scoring; it is retained, and the fix landed before the analysed run.
+\item
+  002's pre-test power gate showed the original 31 test pairs were
+  inadequate, so a 21,574-entity Wikidata test expansion was approved
+  before any test outcome; the first 4,000 of 10,787 preassigned pairs
+  were evaluated.
+\item
+  003a's test pool was likewise expanded before testing.
+\item
+  003c used 417.6 s of a 7,200 s budget; its manifest records cumulative
+  time, which we report per stage.
+\end{itemize}
+
+\textbf{Reproducibility.} Code, protocols, frozen configurations,
+approvals and memos are version-controlled. Models are pinned by
+revision and dependencies by \texttt{uv.\allowbreak{}lock}. Test and
+held-out runs for 002, 003a and 003b, and the 003c runs, are archived
+with SHA-256 manifests and offline audits.
+\texttt{mise run publication:rebuild} independently recomputes the
+primary 002, 003a, 003b and 003c statistics from archived per-pair rows
+or raw margins with the frozen seeds and procedures (base evidence
+revision
+\texttt{track-\allowbreak{}e-\allowbreak{}final-\allowbreak{}corrections}).
+Retrospective reviewer-follow-up strata live under
+\texttt{publication/\allowbreak{}paper1/\allowbreak{}analysis/\allowbreak{}review\_\allowbreak{}followup/\allowbreak{}}
+(evidence revision
+\texttt{track-\allowbreak{}e-\allowbreak{}review-\allowbreak{}followup-\allowbreak{}01},
+deliverable commit \texttt{3bd7b7e}).
+\texttt{manuscript/\allowbreak{}analysis/\allowbreak{}reconcile\_\allowbreak{}numbers.\allowbreak{}py}
+checks cited numbers against those outputs, and
+\texttt{mise run publication:pdf} builds this document. Gaps: 000 is
+memo-only; 001/001b activations are not archived; 002 is checksummed at
+manifest level, with pair rows embedded in the manifest.
+
+\textbf{Code and data availability.} All code, protocols, frozen
+configurations, archived runs and offline analyses are held in a private
+repository. A public subset is being prepared but \textbf{has not been
+released}, and no public repository or archive is claimed here. The
+subset is built by a script from an explicit allowlist of tracked files
+at a pinned source revision; private coordination records, release-audit
+notes, agent logs and local paths are left out. Before any release the
+subset must be rebuilt from the final source revision, secret-scanned
+and checked offline from the candidate tree itself; its build manifest,
+checksums and scan results are recorded with the release, not in this
+paper. Licences on release:
+
+\begin{itemize}
+\tightlist
+\item
+  original research code: Apache-2.0;
+\item
+  eligible paper materials (this manuscript and the paper-facing tables
+  and figures): CC BY 4.0;
+\item
+  Wikidata-derived structured fields: CC0 1.0, for the 003a--c entity
+  lists and the 21,574 Wikidata expansion rows behind the 002 test set,
+  consistent with Wikidata's CC0 licensing of structured data
+  (\citeproc{ref-vrandecic2014wikidata}{Vrandečić and Krötzsch 2014});
+\item
+  model weights: not redistributed; they are pinned by revision and
+  remain under their upstream Apache-2.0 terms.
+\end{itemize}
+
+The 002 entity list is shipped only as a derived, index-aligned redacted
+file
+(\texttt{entities\_\allowbreak{}expanded.\allowbreak{}release\_\allowbreak{}redacted.\allowbreak{}jsonl}).
+Its 21,574 Wikidata expansion rows carry their structured fields. The
+307 rows of the original 002 base set are reduced to subject, answer and
+class stubs without source URLs, kept only so that archived pairs stay
+index-aligned. These stubs are not covered by the CC0 dedication, their
+provenance is uncertain, and the file is not identical to the private
+original. Excluded altogether are the original 002 entity files (linked
+to Wikipedia articles; CC BY-SA obligations not addressed), the 001 and
+001b entity lists (source provenance not machine-traceable), raw
+activations, and the experiment-000 raw outputs, which were never
+archived. A few archived manifests have local paths redacted in the
+public subset, so those files differ byte-wise from the private
+archives.
+
+From the public subset alone, the offline rebuild recomputes the primary
+001/001b, 002, 003a, 003b and 003c statistics from the shipped archives
+with the frozen seeds, and the retrospective strata analyses run from
+the shipped scripts. The pre-generated post-hoc report is not shipped,
+so it must be regenerated before
+\texttt{reconcile\_\allowbreak{}numbers.\allowbreak{}py} can check this
+manuscript's numbers inside the subset. Experiment 000 is memo-only.
+Entity labels for the 001/001b sets and source URLs for the 002 base set
+cannot be reconstructed from the subset.
+
+\textbf{Archive erratum.} A historical line in the 003b development
+archive notes
+(\texttt{experiments/\allowbreak{}003b/\allowbreak{}ARCHIVE.\allowbreak{}md})
+recorded the offline audit as FAIL, contradicting the audit outputs and
+the independent recompute, which both report PASS. A dated, append-only
+erratum (2026-12-01) records the correction. The original line, the
+checksummed run files and all reported results are unchanged.
+
+\section{Evidence map}\label{evidence-map}
+
+Paths are relative to the repository root. Pinned evidence revision for
+this manuscript:
+\texttt{track-\allowbreak{}e-\allowbreak{}review-\allowbreak{}followup-\allowbreak{}01}
+(E deliverable commit \texttt{3bd7b7e}), layered on
+\texttt{track-\allowbreak{}e-\allowbreak{}final-\allowbreak{}corrections}
+(see
+\texttt{publication/\allowbreak{}paper1/\allowbreak{}HANDOFF.\allowbreak{}md}).
+Each entry gives the archive, the offline recompute output and the
+evidence status.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{000.} \emph{Memo-only}; no quantitative claim.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \texttt{experiments/\allowbreak{}000/\allowbreak{}result-\allowbreak{}memo.\allowbreak{}md}
+  \end{itemize}
+\item
+  \textbf{001, 001b.} \emph{Verified archived campaign result}
+  (activations not archived).
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \texttt{experiments/\allowbreak{}001/\allowbreak{}campaign/\allowbreak{}},
+    \texttt{experiments/\allowbreak{}001b/\allowbreak{}campaign/\allowbreak{}}
+  \item
+    \texttt{publication/\allowbreak{}paper1/\allowbreak{}analysis/\allowbreak{}recompute\_\allowbreak{}001\_\allowbreak{}geometry.\allowbreak{}json}
+  \end{itemize}
+\item
+  \textbf{002.} \emph{Independently recomputed from per-pair rows};
+  post-hoc strata/flips from review follow-up.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \texttt{experiments/\allowbreak{}002/\allowbreak{}runs/\allowbreak{}test\_\allowbreak{}1796069899836687000/\allowbreak{}}
+  \item
+    \texttt{publication/\allowbreak{}paper1/\allowbreak{}analysis/\allowbreak{}recompute\_\allowbreak{}002.\allowbreak{}json}
+  \item
+    cluster intervals:
+    \texttt{experiments/\allowbreak{}002/\allowbreak{}audits/\allowbreak{}}
+  \item
+    post hoc:
+    \texttt{publication/\allowbreak{}paper1/\allowbreak{}analysis/\allowbreak{}review\_\allowbreak{}followup/\allowbreak{}report.\allowbreak{}json}
+  \end{itemize}
+\item
+  \textbf{003a.} \emph{Independently recomputed from per-pair rows};
+  flip baselines from review follow-up.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \texttt{experiments/\allowbreak{}003a/\allowbreak{}runs/\allowbreak{}test\_\allowbreak{}1796097257131362000/\allowbreak{}}
+  \item
+    \texttt{publication/\allowbreak{}paper1/\allowbreak{}analysis/\allowbreak{}recompute\_\allowbreak{}003a.\allowbreak{}json}
+  \item
+    cluster intervals:
+    \texttt{experiments/\allowbreak{}003a/\allowbreak{}audits/\allowbreak{}}
+  \item
+    post hoc:
+    \texttt{publication/\allowbreak{}paper1/\allowbreak{}manuscript/\allowbreak{}analysis/\allowbreak{}posthoc\_\allowbreak{}003a.\allowbreak{}py};
+    \texttt{review\_\allowbreak{}followup/\allowbreak{}report.\allowbreak{}json}
+  \end{itemize}
+\item
+  \textbf{003b.} \emph{Independently recomputed}; raw-gain sensitivity
+  from review follow-up; cluster intervals from
+  \texttt{decision.\allowbreak{}json}.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \texttt{experiments/\allowbreak{}003b/\allowbreak{}runs/\allowbreak{}dev\_\allowbreak{}1796133074363762000/\allowbreak{}}
+  \item
+    \texttt{experiments/\allowbreak{}003b/\allowbreak{}runs/\allowbreak{}test\_\allowbreak{}1796139177895605000/\allowbreak{}}
+  \item
+    \texttt{publication/\allowbreak{}paper1/\allowbreak{}analysis/\allowbreak{}recompute\_\allowbreak{}003b.\allowbreak{}json}
+  \item
+    archive notes:
+    \texttt{experiments/\allowbreak{}003b/\allowbreak{}ARCHIVE.\allowbreak{}md}
+    (historical FAIL line retained; append-only erratum, 2026-12-01,
+    records audit PASS)
+  \item
+    post hoc:
+    \texttt{review\_\allowbreak{}followup/\allowbreak{}report.\allowbreak{}json}
+    (\texttt{dev\_\allowbreak{}rank\_\allowbreak{}curve\_\allowbreak{}sensitivity})
+  \end{itemize}
+\item
+  \textbf{003c.} \emph{Independently recomputed from raw margins.}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \texttt{publication/\allowbreak{}paper1/\allowbreak{}archives/\allowbreak{}003c/\allowbreak{}}
+  \item
+    \texttt{publication/\allowbreak{}paper1/\allowbreak{}analysis/\allowbreak{}recompute\_\allowbreak{}003c.\allowbreak{}json}
+  \item
+    closeout:
+    \texttt{experiments/\allowbreak{}003c/\allowbreak{}CLOSEOUT.\allowbreak{}md}
+  \end{itemize}
+\item
+  \textbf{Number reconciliation.}
+  \texttt{publication/\allowbreak{}paper1/\allowbreak{}manuscript/\allowbreak{}analysis/\allowbreak{}reconcile\_\allowbreak{}numbers.\allowbreak{}py}
+\end{itemize}
+
+\newpage
+
+\section{Supplementary tables}\label{supplementary-tables}
+
+\begin{longtable}[]{@{}llll@{}}
+\caption{001 pilot, final prompt token, development
+\(n = 12\).}\tabularnewline
+\toprule\noalign{}
+Source → target offset & NMSE & Shuffled NMSE & Cosine \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+Source → target offset & NMSE & Shuffled NMSE & Cosine \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+−1 → −1 & 1.316 & 1.709 & 0.937 \\
+−1 → −5 & 1.373 & 1.695 & 0.853 \\
+−1 → −9 & 1.153 & 1.370 & 0.993 \\
+−5 → −1 & 1.268 & 1.707 & 0.939 \\
+−5 → −5 & 1.296 & 1.689 & 0.862 \\
+−5 → −9 & 1.135 & 1.367 & 0.993 \\
+−9 → −1 & 1.155 & 1.482 & 0.944 \\
+−9 → −5 & 1.143 & 1.473 & 0.878 \\
+−9 → −9 & \textbf{0.700} & 1.255 & 0.996 \\
+\end{longtable}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0696}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3826}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3826}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1652}}@{}}
+\caption{Pre-test power planning against achieved eligible sample
+sizes.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Study
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Planning target
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Planning \(n\) (eligible)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Achieved eligible
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Study
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Planning target
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Planning \(n\) (eligible)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Achieved eligible
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+002 & \(\delta_0\) = 0.5 nats, σ ×1.5 & 2,053 (80\%) / 2,748 (90\%) &
+3,769 \\
+003a & rate NI 10 pp, 90\%, DE 2, \(\pi_{\text{disc}}\) = 0.30 & 505
+(recommended); 1,014 (conservative) & 1,835 \\
+003b & 90\% retention, 90\% power & 1,358 (optimistic); 48,863
+(conservative) & 131 (exploratory) \\
+003c & contrast LB \textgreater{} 0.05 & not reachable under
+conservative cells & 1 (exploratory) \\
+\end{longtable}
+
+\end{document}

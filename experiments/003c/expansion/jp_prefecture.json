@@ -1,0 +1,41 @@
+{
+  "n": 121,
+  "sample": [
+    {
+      "id": "wikidata_jp_prefecture:Q1490",
+      "subject": "Tokyo",
+      "prompt": "The capital of Tokyo is",
+      "answer": "Shinjuku",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_jp_prefecture",
+      "source_url": "https://www.wikidata.org/wiki/Q1490",
+      "capital_qid": "Q179645",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_jp_prefecture:Q1037393",
+      "subject": "Hokkaido Prefecture",
+      "prompt": "The capital of Hokkaido Prefecture is",
+      "answer": "Sapporo",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_jp_prefecture",
+      "source_url": "https://www.wikidata.org/wiki/Q1037393",
+      "capital_qid": "Q37951",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_jp_prefecture:Q11587852",
+      "subject": "Iwai Prefecture",
+      "prompt": "The capital of Iwai Prefecture is",
+      "answer": "Ichinoseki",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_jp_prefecture",
+      "source_url": "https://www.wikidata.org/wiki/Q11587852",
+      "capital_qid": "Q11353267",
+      "expansion": true
+    }
+  ]
+}

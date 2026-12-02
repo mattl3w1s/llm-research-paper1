@@ -1,0 +1,41 @@
+{
+  "n": 713,
+  "sample": [
+    {
+      "id": "wikidata_no_muni:Q1825",
+      "subject": "Karasjok Municipality",
+      "prompt": "The capital of Karasjok Municipality is",
+      "answer": "Karasjok",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_no_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q1825",
+      "capital_qid": "Q5377085",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_no_muni:Q1881",
+      "subject": "Fyresdal Municipality",
+      "prompt": "The capital of Fyresdal Municipality is",
+      "answer": "Moland",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_no_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q1881",
+      "capital_qid": "Q11989798",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_no_muni:Q2229",
+      "subject": "Nissedal",
+      "prompt": "The capital of Nissedal is",
+      "answer": "Treungen",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_no_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q2229",
+      "capital_qid": "Q3355214",
+      "expansion": true
+    }
+  ]
+}

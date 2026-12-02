@@ -1,0 +1,1114 @@
+{
+  "estimand": "paired rate difference (composed - direct)",
+  "noninferiority_margin": 0.1,
+  "alpha": 0.05,
+  "one_sided": true,
+  "assumptions": [
+    "Normal approximation to paired Bernoulli difference",
+    "Under equal rates, \u03c3\u00b2 \u2248 \u03c0_discordant (McNemar-style discordance)",
+    "Development n=16 too small to estimate \u03c0_discordant; sensitivity over 0.15\u20130.50",
+    "Design effect inflates eligible-n for geographic/answer clustering",
+    "Eligibility independent of treatment contrast for sizing (optimistic)",
+    "Does not include multiplicity or joint margin+rate gates"
+  ],
+  "recommended_planning": {
+    "power": 0.9,
+    "pi_discordant": 0.3,
+    "design_effect": 2.0,
+    "eligibility_rate": 0.53,
+    "n_eligible": 505,
+    "n_total_pairs": 952,
+    "approx_test_entities": 2114
+  },
+  "conservative_planning": {
+    "power": 0.9,
+    "pi_discordant": 0.4,
+    "design_effect": 3.0,
+    "eligibility_rate": 0.4,
+    "n_eligible": 1014,
+    "n_total_pairs": 2533,
+    "approx_test_entities": 5629
+  },
+  "scenarios": [
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 89,
+      "n_total_pairs": 222,
+      "approx_test_entities": 493
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 89,
+      "n_total_pairs": 168,
+      "approx_test_entities": 372
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 89,
+      "n_total_pairs": 127,
+      "approx_test_entities": 282
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.4,
+      "n_eligible": 133,
+      "n_total_pairs": 333,
+      "approx_test_entities": 739
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.53,
+      "n_eligible": 133,
+      "n_total_pairs": 251,
+      "approx_test_entities": 558
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.7,
+      "n_eligible": 133,
+      "n_total_pairs": 190,
+      "approx_test_entities": 423
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 178,
+      "n_total_pairs": 444,
+      "approx_test_entities": 985
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 178,
+      "n_total_pairs": 335,
+      "approx_test_entities": 744
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 178,
+      "n_total_pairs": 254,
+      "approx_test_entities": 563
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 266,
+      "n_total_pairs": 665,
+      "approx_test_entities": 1478
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 266,
+      "n_total_pairs": 502,
+      "approx_test_entities": 1115
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.15,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 266,
+      "n_total_pairs": 380,
+      "approx_test_entities": 845
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 120,
+      "n_total_pairs": 299,
+      "approx_test_entities": 665
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 120,
+      "n_total_pairs": 226,
+      "approx_test_entities": 502
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 120,
+      "n_total_pairs": 171,
+      "approx_test_entities": 380
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.4,
+      "n_eligible": 180,
+      "n_total_pairs": 449,
+      "approx_test_entities": 997
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.53,
+      "n_eligible": 180,
+      "n_total_pairs": 339,
+      "approx_test_entities": 752
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.7,
+      "n_eligible": 180,
+      "n_total_pairs": 257,
+      "approx_test_entities": 570
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 240,
+      "n_total_pairs": 598,
+      "approx_test_entities": 1329
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 240,
+      "n_total_pairs": 452,
+      "approx_test_entities": 1003
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 240,
+      "n_total_pairs": 342,
+      "approx_test_entities": 760
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 359,
+      "n_total_pairs": 897,
+      "approx_test_entities": 1993
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 359,
+      "n_total_pairs": 677,
+      "approx_test_entities": 1504
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.2,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 359,
+      "n_total_pairs": 513,
+      "approx_test_entities": 1139
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 182,
+      "n_total_pairs": 454,
+      "approx_test_entities": 1008
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 182,
+      "n_total_pairs": 343,
+      "approx_test_entities": 761
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 182,
+      "n_total_pairs": 260,
+      "approx_test_entities": 576
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.4,
+      "n_eligible": 273,
+      "n_total_pairs": 681,
+      "approx_test_entities": 1512
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.53,
+      "n_eligible": 273,
+      "n_total_pairs": 514,
+      "approx_test_entities": 1141
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.7,
+      "n_eligible": 273,
+      "n_total_pairs": 389,
+      "approx_test_entities": 864
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 363,
+      "n_total_pairs": 907,
+      "approx_test_entities": 2016
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 363,
+      "n_total_pairs": 685,
+      "approx_test_entities": 1521
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 363,
+      "n_total_pairs": 519,
+      "approx_test_entities": 1152
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 545,
+      "n_total_pairs": 1361,
+      "approx_test_entities": 3023
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 545,
+      "n_total_pairs": 1027,
+      "approx_test_entities": 2282
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.3,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 545,
+      "n_total_pairs": 778,
+      "approx_test_entities": 1728
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 244,
+      "n_total_pairs": 609,
+      "approx_test_entities": 1352
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 244,
+      "n_total_pairs": 459,
+      "approx_test_entities": 1020
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 244,
+      "n_total_pairs": 348,
+      "approx_test_entities": 773
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.4,
+      "n_eligible": 365,
+      "n_total_pairs": 913,
+      "approx_test_entities": 2027
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.53,
+      "n_eligible": 365,
+      "n_total_pairs": 689,
+      "approx_test_entities": 1530
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.7,
+      "n_eligible": 365,
+      "n_total_pairs": 522,
+      "approx_test_entities": 1159
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 487,
+      "n_total_pairs": 1217,
+      "approx_test_entities": 2703
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 487,
+      "n_total_pairs": 918,
+      "approx_test_entities": 2040
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 487,
+      "n_total_pairs": 695,
+      "approx_test_entities": 1545
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 730,
+      "n_total_pairs": 1825,
+      "approx_test_entities": 4054
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 730,
+      "n_total_pairs": 1377,
+      "approx_test_entities": 3060
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.4,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 730,
+      "n_total_pairs": 1043,
+      "approx_test_entities": 2317
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 306,
+      "n_total_pairs": 763,
+      "approx_test_entities": 1695
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 306,
+      "n_total_pairs": 576,
+      "approx_test_entities": 1279
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 306,
+      "n_total_pairs": 436,
+      "approx_test_entities": 969
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.4,
+      "n_eligible": 458,
+      "n_total_pairs": 1144,
+      "approx_test_entities": 2542
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.53,
+      "n_eligible": 458,
+      "n_total_pairs": 864,
+      "approx_test_entities": 1919
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.7,
+      "n_eligible": 458,
+      "n_total_pairs": 654,
+      "approx_test_entities": 1453
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 611,
+      "n_total_pairs": 1526,
+      "approx_test_entities": 3390
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 611,
+      "n_total_pairs": 1152,
+      "approx_test_entities": 2558
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 611,
+      "n_total_pairs": 872,
+      "approx_test_entities": 1937
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 916,
+      "n_total_pairs": 2288,
+      "approx_test_entities": 5084
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 916,
+      "n_total_pairs": 1727,
+      "approx_test_entities": 3837
+    },
+    {
+      "power": 0.8,
+      "pi_discordant": 0.5,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 916,
+      "n_total_pairs": 1308,
+      "approx_test_entities": 2906
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 124,
+      "n_total_pairs": 310,
+      "approx_test_entities": 687
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 124,
+      "n_total_pairs": 234,
+      "approx_test_entities": 519
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 124,
+      "n_total_pairs": 177,
+      "approx_test_entities": 393
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.4,
+      "n_eligible": 186,
+      "n_total_pairs": 464,
+      "approx_test_entities": 1031
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.53,
+      "n_eligible": 186,
+      "n_total_pairs": 350,
+      "approx_test_entities": 778
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.7,
+      "n_eligible": 186,
+      "n_total_pairs": 265,
+      "approx_test_entities": 589
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 248,
+      "n_total_pairs": 619,
+      "approx_test_entities": 1374
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 248,
+      "n_total_pairs": 467,
+      "approx_test_entities": 1037
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 248,
+      "n_total_pairs": 354,
+      "approx_test_entities": 785
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 371,
+      "n_total_pairs": 928,
+      "approx_test_entities": 2061
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 371,
+      "n_total_pairs": 700,
+      "approx_test_entities": 1555
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.15,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 371,
+      "n_total_pairs": 530,
+      "approx_test_entities": 1178
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 167,
+      "n_total_pairs": 417,
+      "approx_test_entities": 925
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 167,
+      "n_total_pairs": 315,
+      "approx_test_entities": 698
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 167,
+      "n_total_pairs": 238,
+      "approx_test_entities": 529
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.4,
+      "n_eligible": 250,
+      "n_total_pairs": 625,
+      "approx_test_entities": 1387
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.53,
+      "n_eligible": 250,
+      "n_total_pairs": 472,
+      "approx_test_entities": 1047
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.7,
+      "n_eligible": 250,
+      "n_total_pairs": 357,
+      "approx_test_entities": 793
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 333,
+      "n_total_pairs": 833,
+      "approx_test_entities": 1850
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 333,
+      "n_total_pairs": 629,
+      "approx_test_entities": 1396
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 333,
+      "n_total_pairs": 476,
+      "approx_test_entities": 1057
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 500,
+      "n_total_pairs": 1249,
+      "approx_test_entities": 2774
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 500,
+      "n_total_pairs": 943,
+      "approx_test_entities": 2094
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.2,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 500,
+      "n_total_pairs": 714,
+      "approx_test_entities": 1586
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 253,
+      "n_total_pairs": 631,
+      "approx_test_entities": 1401
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 253,
+      "n_total_pairs": 476,
+      "approx_test_entities": 1057
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 253,
+      "n_total_pairs": 361,
+      "approx_test_entities": 801
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.4,
+      "n_eligible": 379,
+      "n_total_pairs": 946,
+      "approx_test_entities": 2101
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.53,
+      "n_eligible": 379,
+      "n_total_pairs": 714,
+      "approx_test_entities": 1586
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.7,
+      "n_eligible": 379,
+      "n_total_pairs": 541,
+      "approx_test_entities": 1201
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 505,
+      "n_total_pairs": 1261,
+      "approx_test_entities": 2801
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 505,
+      "n_total_pairs": 952,
+      "approx_test_entities": 2114
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 505,
+      "n_total_pairs": 721,
+      "approx_test_entities": 1601
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 757,
+      "n_total_pairs": 1891,
+      "approx_test_entities": 4202
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 757,
+      "n_total_pairs": 1427,
+      "approx_test_entities": 3171
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.3,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 757,
+      "n_total_pairs": 1081,
+      "approx_test_entities": 2401
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 338,
+      "n_total_pairs": 845,
+      "approx_test_entities": 1877
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 338,
+      "n_total_pairs": 638,
+      "approx_test_entities": 1417
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 338,
+      "n_total_pairs": 483,
+      "approx_test_entities": 1073
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.4,
+      "n_eligible": 507,
+      "n_total_pairs": 1267,
+      "approx_test_entities": 2815
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.53,
+      "n_eligible": 507,
+      "n_total_pairs": 956,
+      "approx_test_entities": 2125
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.7,
+      "n_eligible": 507,
+      "n_total_pairs": 724,
+      "approx_test_entities": 1609
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 676,
+      "n_total_pairs": 1689,
+      "approx_test_entities": 3753
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 676,
+      "n_total_pairs": 1275,
+      "approx_test_entities": 2833
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 676,
+      "n_total_pairs": 965,
+      "approx_test_entities": 2145
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 1014,
+      "n_total_pairs": 2533,
+      "approx_test_entities": 5629
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 1014,
+      "n_total_pairs": 1912,
+      "approx_test_entities": 4249
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.4,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 1014,
+      "n_total_pairs": 1448,
+      "approx_test_entities": 3217
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 424,
+      "n_total_pairs": 1059,
+      "approx_test_entities": 2353
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 424,
+      "n_total_pairs": 799,
+      "approx_test_entities": 1776
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 1.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 424,
+      "n_total_pairs": 605,
+      "approx_test_entities": 1345
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.4,
+      "n_eligible": 636,
+      "n_total_pairs": 1588,
+      "approx_test_entities": 3529
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.53,
+      "n_eligible": 636,
+      "n_total_pairs": 1199,
+      "approx_test_entities": 2663
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 1.5,
+      "eligibility_rate": 0.7,
+      "n_eligible": 636,
+      "n_total_pairs": 908,
+      "approx_test_entities": 2017
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 847,
+      "n_total_pairs": 2117,
+      "approx_test_entities": 4705
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 847,
+      "n_total_pairs": 1598,
+      "approx_test_entities": 3551
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 2.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 847,
+      "n_total_pairs": 1210,
+      "approx_test_entities": 2689
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.4,
+      "n_eligible": 1271,
+      "n_total_pairs": 3176,
+      "approx_test_entities": 7057
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.53,
+      "n_eligible": 1271,
+      "n_total_pairs": 2397,
+      "approx_test_entities": 5326
+    },
+    {
+      "power": 0.9,
+      "pi_discordant": 0.5,
+      "design_effect": 3.0,
+      "eligibility_rate": 0.7,
+      "n_eligible": 1271,
+      "n_total_pairs": 1815,
+      "approx_test_entities": 4033
+    }
+  ]
+}

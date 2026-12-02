@@ -1,0 +1,49 @@
+{
+  "built_at_utc": "2026-12-02T01:02:23Z",
+  "pinned_source_commit": "1ff6ef707f2975fe52c5887ee302f1eb080a8d0e",
+  "copied_tracked_files": 524,
+  "file_count_excluding_git": 526,
+  "entities_002_redacted": {
+    "path": "experiments/002/entities_expanded.release_redacted.jsonl",
+    "rows_total": 21881,
+    "wikidata_expansion_rows": 21574,
+    "redacted_index_stubs": 307,
+    "identity_claim": "derived_redacted_index_aligned_not_identical_to_excluded_originals"
+  },
+  "skipped_symlinks_or_nonregular": [],
+  "missing_tracked_on_disk": [],
+  "abs_path_sanitized_files": [
+    "experiments/001/campaign/manifest.json",
+    "experiments/001b/campaign/manifest.json",
+    "experiments/002/audits/test_1796069899836687000_20261130T230627Z/audit_results.json",
+    "experiments/003c/exclusion_digest.json",
+    "publication/paper1/analysis/review_followup.py"
+  ],
+  "content_scan": {
+    "wikipedia_in_data_files": {
+      "count": 0,
+      "samples": []
+    },
+    "wikipedia_in_prose_files": {
+      "count": 1,
+      "samples": [
+        "scripts/build_private_release_candidate.py"
+      ]
+    },
+    "absolute_local_path_files": {
+      "count": 0,
+      "samples": []
+    },
+    "session_id_files_outside_manuscript": {
+      "count": 0,
+      "samples": []
+    },
+    "symlink_files": {
+      "count": 0,
+      "samples": []
+    }
+  },
+  "fresh_git": true,
+  "remotes": [],
+  "force_empty_used": false
+}

@@ -1,0 +1,196 @@
+{
+  "verdict": "PASS",
+  "checks": [
+    {
+      "check": "file:manifest.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "file:eligibility.jsonl",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "file:pairs.jsonl",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "file:decision.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "file:report.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "file:checkpoint_identity.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "checksum_exact_coverage",
+      "ok": true,
+      "detail": {
+        "listed_only": [],
+        "disk_only": []
+      }
+    },
+    {
+      "check": "checksum:checkpoint_identity.json",
+      "ok": true,
+      "detail": "checkpoint_identity.json"
+    },
+    {
+      "check": "checksum:decision.json",
+      "ok": true,
+      "detail": "decision.json"
+    },
+    {
+      "check": "checksum:eligibility.jsonl",
+      "ok": true,
+      "detail": "eligibility.jsonl"
+    },
+    {
+      "check": "checksum:manifest.json",
+      "ok": true,
+      "detail": "manifest.json"
+    },
+    {
+      "check": "checksum:pairs.jsonl",
+      "ok": true,
+      "detail": "pairs.jsonl"
+    },
+    {
+      "check": "checksum:report.md",
+      "ok": true,
+      "detail": "report.md"
+    },
+    {
+      "check": "manifest_final_status",
+      "ok": true,
+      "detail": "complete"
+    },
+    {
+      "check": "complete_has_elapsed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "decision_has_status",
+      "ok": true,
+      "detail": "complete"
+    },
+    {
+      "check": "decision_has_retention_gates",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "claim_mode_ok",
+      "ok": true,
+      "detail": "exploratory"
+    },
+    {
+      "check": "exploratory_cannot_claim_confirmatory",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "top_level_confirmatory_false",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "eligibility_present",
+      "ok": true,
+      "detail": 173
+    },
+    {
+      "check": "pairs_present",
+      "ok": true,
+      "detail": 774
+    },
+    {
+      "check": "pairs_no_duplicate_keys",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "essential_controls",
+      "ok": true,
+      "detail": 774
+    },
+    {
+      "check": "eligible_pair_rank_coverage",
+      "ok": true,
+      "detail": {
+        "missing": [],
+        "n_expected": 774,
+        "n_observed": 774
+      }
+    },
+    {
+      "check": "recompute_status_rank_8",
+      "ok": true,
+      "detail": {
+        "stored": "fail",
+        "recomputed": "fail"
+      }
+    },
+    {
+      "check": "recompute_status_rank_16",
+      "ok": true,
+      "detail": {
+        "stored": "fail",
+        "recomputed": "fail"
+      }
+    },
+    {
+      "check": "recompute_status_rank_32",
+      "ok": true,
+      "detail": {
+        "stored": "fail",
+        "recomputed": "fail"
+      }
+    },
+    {
+      "check": "recompute_status_rank_64",
+      "ok": true,
+      "detail": {
+        "stored": "fail",
+        "recomputed": "fail"
+      }
+    },
+    {
+      "check": "recompute_status_rank_128",
+      "ok": true,
+      "detail": {
+        "stored": "fail",
+        "recomputed": "fail"
+      }
+    },
+    {
+      "check": "recompute_status_rank_299",
+      "ok": true,
+      "detail": {
+        "stored": "pass",
+        "recomputed": "pass"
+      }
+    },
+    {
+      "check": "recompute_rank_selection",
+      "ok": true,
+      "detail": {
+        "stored": 299,
+        "recomputed": 299
+      }
+    }
+  ],
+  "run_dir": "artifacts/dimreduce/dev_1796133074363762000",
+  "mutated_inputs": false,
+  "archive_kind": "complete"
+}

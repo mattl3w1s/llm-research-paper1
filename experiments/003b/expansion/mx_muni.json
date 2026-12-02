@@ -1,0 +1,41 @@
+{
+  "n": 2421,
+  "sample": [
+    {
+      "id": "wikidata_mx_muni:Q931018",
+      "subject": "Tekant\u00f3 Municipality",
+      "prompt": "The capital of Tekant\u00f3 Municipality is",
+      "answer": "Tekant\u00f3",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_mx_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q931018",
+      "capital_qid": "Q6140337",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_mx_muni:Q931879",
+      "subject": "Jes\u00fas Mar\u00eda Municipality",
+      "prompt": "The capital of Jes\u00fas Mar\u00eda Municipality is",
+      "answer": "Jes\u00fas Mar\u00eda",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_mx_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q931879",
+      "capital_qid": "Q1150239",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_mx_muni:Q935728",
+      "subject": "Villa Purificaci\u00f3n Municipality",
+      "prompt": "The capital of Villa Purificaci\u00f3n Municipality is",
+      "answer": "Villa Purificaci\u00f3n",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_mx_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q935728",
+      "capital_qid": "Q20247924",
+      "expansion": true
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "experiment": "003b",
+  "approved": false,
+  "development_approved": true,
+  "sealed_test_approved": true,
+  "confirmatory_claim_authorized": false,
+  "claim_mode": "exploratory",
+  "dataset_sha256": "8b5d921ac0ade441be168471480001660fdbf806d160f216f80896b18398c817",
+  "freeze_sha256": "667e449a871d084240d2be1f2876c4960eba0a0f492b73c9ed54f489f22856c5",
+  "source_offset": -5,
+  "target_offset": -13,
+  "scale_convention": "frobenius",
+  "rank_convention": "map_svd",
+  "retention_fraction": 0.9,
+  "frozen_compressed_rank": 299,
+  "operator_rank_full": 1536,
+  "operator_rank_supported": 299,
+  "map_calibration_n": 300,
+  "control_seeds": {
+    "campaign_seed": 42,
+    "shuffle_full_seeds": [
+      200,
+      201,
+      202
+    ]
+  },
+  "model_pins": {
+    "qwen": {
+      "repo": "Qwen/Qwen2.5-1.5B",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+    },
+    "smol": {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B",
+      "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+    }
+  },
+  "models_lock_sha256": "247539d3827a297eaa4520ba13755477e58b4db0ca9167797c67bbfc623a4b5b",
+  "code_identity": {
+    "git_head_at_approval": "12dc598d27c3df80fab19343b4f274572e5d3b6e"
+  },
+  "local_time_cap_seconds": 259200,
+  "development_run": "experiments/003b/runs/dev_1796133074363762000",
+  "authorization": {
+    "kind": "local_exploratory_held_out",
+    "authorized_by": "human_via_todo_12dc598",
+    "commit": "12dc598d27c3df80fab19343b4f274572e5d3b6e",
+    "note": "Authorize one local exploratory held-out campaign on existing 173 frozen test pairs. No expansion, rank search, paid compute, or 003c. claim_mode=exploratory; confirmatory_success=false.",
+    "authorized_at_america_chicago": "2026-12-01T09:16:54-06:00"
+  },
+  "notes": "sealed_test_approved=true for exploratory held-out only; confirmatory_claim_authorized=false.",
+  "prior_held_out_inspection": {
+    "patched_test_inference_found": false,
+    "note": "Prior artifacts/dimreduce/test_* dirs are fail-closed stubs (manifest only; no pairs.jsonl)."
+  }
+}

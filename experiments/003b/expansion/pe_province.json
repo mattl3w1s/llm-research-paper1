@@ -1,0 +1,41 @@
+{
+  "n": 194,
+  "sample": [
+    {
+      "id": "wikidata_pe_province:Q1779714",
+      "subject": "Sihuas Province",
+      "prompt": "The capital of Sihuas Province is",
+      "answer": "Sihuas",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pe_province",
+      "source_url": "https://www.wikidata.org/wiki/Q1779714",
+      "capital_qid": "Q3055947",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_pe_province:Q1779720",
+      "subject": "Recuay Province",
+      "prompt": "The capital of Recuay Province is",
+      "answer": "Recuay",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pe_province",
+      "source_url": "https://www.wikidata.org/wiki/Q1779720",
+      "capital_qid": "Q1701738",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_pe_province:Q1779727",
+      "subject": "Caravel\u00ed Province",
+      "prompt": "The capital of Caravel\u00ed Province is",
+      "answer": "Caravel\u00ed",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pe_province",
+      "source_url": "https://www.wikidata.org/wiki/Q1779727",
+      "capital_qid": "Q968765",
+      "expansion": true
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "splits": {
+    "development": {
+      "n_pairs": 173,
+      "donor_region_counts": {
+        "pl": 31,
+        "tr": 5,
+        "nz": 9,
+        "ro": 15,
+        "cn": 41,
+        "bo": 3,
+        "pe": 19,
+        "dk": 39,
+        "de": 1,
+        "vn": 8,
+        "ie": 2
+      },
+      "recipient_region_counts": {
+        "pe": 21,
+        "dk": 35,
+        "cn": 46,
+        "pl": 21,
+        "bo": 3,
+        "ro": 23,
+        "nz": 10,
+        "vn": 9,
+        "tr": 2,
+        "bg": 1,
+        "ie": 2
+      },
+      "n_donor_regions": 11,
+      "n_recipient_regions": 11,
+      "n_interaction_cells": 54,
+      "donor_n_eff": 6.067099128319481,
+      "recipient_n_eff": 6.045041405776611,
+      "n_shared_answer_components": 164,
+      "answer_component_n_eff": 153.4820512820513,
+      "largest_answer_component": 3,
+      "entity_class_counts": {
+        "wikidata_bg_muni": 1,
+        "wikidata_bo_province": 6,
+        "wikidata_cn_county": 88,
+        "wikidata_de_district": 1,
+        "wikidata_dk_muni": 74,
+        "wikidata_ie_county": 4,
+        "wikidata_nz_ta": 19,
+        "wikidata_pe_province": 40,
+        "wikidata_pl_county": 52,
+        "wikidata_ro_commune": 38,
+        "wikidata_tr_district": 7,
+        "wikidata_vn_province": 17
+      }
+    },
+    "test": {
+      "n_pairs": 173,
+      "donor_region_counts": {
+        "pl": 37,
+        "cn": 48,
+        "dk": 36,
+        "pe": 20,
+        "vn": 5,
+        "ie": 3,
+        "bo": 3,
+        "nz": 2,
+        "ro": 14,
+        "de": 2,
+        "tr": 2,
+        "bg": 1
+      },
+      "recipient_region_counts": {
+        "pe": 20,
+        "pl": 35,
+        "ro": 19,
+        "dk": 31,
+        "de": 2,
+        "cn": 35,
+        "vn": 9,
+        "tr": 4,
+        "nz": 5,
+        "ie": 3,
+        "bo": 7,
+        "fr": 3
+      },
+      "n_donor_regions": 12,
+      "n_recipient_regions": 12,
+      "n_interaction_cells": 58,
+      "donor_n_eff": 5.324497420387831,
+      "recipient_n_eff": 6.856586483390607,
+      "n_shared_answer_components": 167,
+      "answer_component_n_eff": 160.048128342246,
+      "largest_answer_component": 3,
+      "entity_class_counts": {
+        "wikidata_bg_muni": 1,
+        "wikidata_bo_province": 10,
+        "wikidata_cn_county": 84,
+        "wikidata_de_district": 4,
+        "wikidata_dk_muni": 67,
+        "wikidata_fr_dept": 3,
+        "wikidata_ie_county": 6,
+        "wikidata_nz_ta": 7,
+        "wikidata_pe_province": 40,
+        "wikidata_pl_county": 72,
+        "wikidata_ro_commune": 33,
+        "wikidata_tr_district": 6,
+        "wikidata_vn_province": 14
+      }
+    }
+  },
+  "notes": [
+    "Crossed donor\u00d7recipient interaction cells are not independent units; primary analysis remains pair-level bootstrap with cluster robustness.",
+    "Eligibility not yet computed (requires unpatched model scores at development)."
+  ]
+}

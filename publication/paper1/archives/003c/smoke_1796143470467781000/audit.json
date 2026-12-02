@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "findings": [
+    {
+      "check": "checksums",
+      "ok": true,
+      "files": [
+        {
+          "file": "checkpoint_identity.json",
+          "ok": true,
+          "expected": "77bf5d2619d6da8770bedd09e5df809b47d65a2c90f364b858be22dd6e1c61e9",
+          "actual": "77bf5d2619d6da8770bedd09e5df809b47d65a2c90f364b858be22dd6e1c61e9"
+        },
+        {
+          "file": "decision.json",
+          "ok": true,
+          "expected": "32ec8da21eb0e33b53192eee2138f41f2200ed6b692d19e186fdf99ff86c240b",
+          "actual": "32ec8da21eb0e33b53192eee2138f41f2200ed6b692d19e186fdf99ff86c240b"
+        },
+        {
+          "file": "eligibility.jsonl",
+          "ok": true,
+          "expected": "e37c3a52c5f56b3f6b6cb99c71cf7bc322ba293fb2461c1f84d4044c380e5657",
+          "actual": "e37c3a52c5f56b3f6b6cb99c71cf7bc322ba293fb2461c1f84d4044c380e5657"
+        },
+        {
+          "file": "facts.jsonl",
+          "ok": true,
+          "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "file": "manifest.json",
+          "ok": true,
+          "expected": "ef61a6c04076ef74da9eb9bb382d62bba7bac295fa174437a8b41cc04bb4eccf",
+          "actual": "ef61a6c04076ef74da9eb9bb382d62bba7bac295fa174437a8b41cc04bb4eccf"
+        },
+        {
+          "file": "map_provenance.json",
+          "ok": true,
+          "expected": "730504369b902dd8265dd74e1bb8a63c6433abda0e66d0ae5bbeb8101ffcec6c",
+          "actual": "730504369b902dd8265dd74e1bb8a63c6433abda0e66d0ae5bbeb8101ffcec6c"
+        },
+        {
+          "file": "report.md",
+          "ok": true,
+          "expected": "792cb0e1e8e9b5230c841ec1fe3fe3a7106ccf89de9c2055449f1368d2310d7a",
+          "actual": "792cb0e1e8e9b5230c841ec1fe3fe3a7106ccf89de9c2055449f1368d2310d7a"
+        }
+      ],
+      "extras": [],
+      "allow_unlisted": [
+        "audit.json",
+        "cli_result.json",
+        "diagnostic_patches.jsonl",
+        "recipient_known_controls.jsonl"
+      ]
+    },
+    {
+      "check": "required_files",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "check": "essential_fact_fields",
+      "ok": true,
+      "n_facts": 0
+    },
+    {
+      "check": "decision_recompute",
+      "ok": true,
+      "error": null,
+      "n_facts": 0
+    }
+  ],
+  "n_eligibility": 4,
+  "n_facts": 0,
+  "recompute": null,
+  "claim_mode": "exploratory"
+}

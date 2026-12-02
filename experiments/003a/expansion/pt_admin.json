@@ -1,0 +1,41 @@
+{
+  "n": 312,
+  "sample": [
+    {
+      "id": "wikidata_pt_admin:Q551639",
+      "subject": "Terras de Bouro",
+      "prompt": "The capital of Terras de Bouro is",
+      "answer": "Vila de Terras de Bouro",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pt_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q551639",
+      "capital_qid": "Q132236698",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_pt_admin:Q551649",
+      "subject": "Vimioso",
+      "prompt": "The capital of Vimioso is",
+      "answer": "Vimioso",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pt_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q551649",
+      "capital_qid": "Q132179059",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_pt_admin:Q551653",
+      "subject": "Celorico de Basto",
+      "prompt": "The capital of Celorico de Basto is",
+      "answer": "Celorico de Basto",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pt_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q551653",
+      "capital_qid": "Q134570100",
+      "expansion": true
+    }
+  ]
+}

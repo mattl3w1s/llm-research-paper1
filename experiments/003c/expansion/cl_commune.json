@@ -1,0 +1,41 @@
+{
+  "n": 37,
+  "sample": [
+    {
+      "id": "wikidata_cl_commune:Q14471",
+      "subject": "Lago Verde",
+      "prompt": "The capital of Lago Verde is",
+      "answer": "La Tapera",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_cl_commune",
+      "source_url": "https://www.wikidata.org/wiki/Q14471",
+      "capital_qid": "Q2842280",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_cl_commune:Q14474",
+      "subject": "Laguna Blanca",
+      "prompt": "The capital of Laguna Blanca is",
+      "answer": "Villa Tehuelches",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_cl_commune",
+      "source_url": "https://www.wikidata.org/wiki/Q14474",
+      "capital_qid": "Q7930511",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_cl_commune:Q14475",
+      "subject": "Laja",
+      "prompt": "The capital of Laja is",
+      "answer": "La Laja",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_cl_commune",
+      "source_url": "https://www.wikidata.org/wiki/Q14475",
+      "capital_qid": "Q23640016",
+      "expansion": true
+    }
+  ]
+}

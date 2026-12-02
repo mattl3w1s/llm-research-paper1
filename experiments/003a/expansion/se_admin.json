@@ -1,0 +1,41 @@
+{
+  "n": 302,
+  "sample": [
+    {
+      "id": "wikidata_se_admin:Q499435",
+      "subject": "Karlsborg Municipality",
+      "prompt": "The capital of Karlsborg Municipality is",
+      "answer": "Karlsborg",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_se_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q499435",
+      "capital_qid": "Q760222",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_se_admin:Q499441",
+      "subject": "F\u00e4rgelanda Municipality",
+      "prompt": "The capital of F\u00e4rgelanda Municipality is",
+      "answer": "F\u00e4rgelanda",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_se_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q499441",
+      "capital_qid": "Q1478884",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_se_admin:Q499460",
+      "subject": "Nykvarn Municipality",
+      "prompt": "The capital of Nykvarn Municipality is",
+      "answer": "Nykvarn",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_se_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q499460",
+      "capital_qid": "Q610146",
+      "expansion": true
+    }
+  ]
+}

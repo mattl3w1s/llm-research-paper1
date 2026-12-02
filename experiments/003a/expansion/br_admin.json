@@ -1,0 +1,41 @@
+{
+  "n": 10,
+  "sample": [
+    {
+      "id": "wikidata_br_admin:Q283581",
+      "subject": "Manga",
+      "prompt": "The capital of Manga is",
+      "answer": "Manga",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_br_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q283581",
+      "capital_qid": "Q22040659",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_br_admin:Q1808922",
+      "subject": "S\u00e3o Sim\u00e3o",
+      "prompt": "The capital of S\u00e3o Sim\u00e3o is",
+      "answer": "S\u00e3o Sim\u00e3o",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_br_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q1808922",
+      "capital_qid": "Q22064431",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_br_admin:Q2021203",
+      "subject": "Capistrano",
+      "prompt": "The capital of Capistrano is",
+      "answer": "Capistrano",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_br_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q2021203",
+      "capital_qid": "Q30023641",
+      "expansion": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "n": 225,
+  "sample": [
+    {
+      "id": "wikidata_bo_muni:Q4393602",
+      "subject": "Republic of the North Solomons",
+      "prompt": "The capital of Republic of the North Solomons is",
+      "answer": "Arawa",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bo_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q4393602",
+      "capital_qid": "Q626729",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_bo_muni:Q4393602",
+      "subject": "Republic of the North Solomons",
+      "prompt": "The capital of Republic of the North Solomons is",
+      "answer": "Buka",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bo_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q4393602",
+      "capital_qid": "Q2482800",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_bo_muni:Q7242857",
+      "subject": "Pridnestrovian Moldavian Soviet Socialist Republic",
+      "prompt": "The capital of Pridnestrovian Moldavian Soviet Socialist Republic is",
+      "answer": "Tiraspol",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bo_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q7242857",
+      "capital_qid": "Q132572",
+      "expansion": true
+    }
+  ]
+}

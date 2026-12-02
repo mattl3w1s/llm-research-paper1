@@ -1,0 +1,41 @@
+{
+  "n": 3242,
+  "sample": [
+    {
+      "id": "wikidata_mx_state:Q368526",
+      "subject": "Yauco",
+      "prompt": "The capital of Yauco is",
+      "answer": "Yauco barrio-pueblo",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_mx_state",
+      "source_url": "https://www.wikidata.org/wiki/Q368526",
+      "capital_qid": "Q6169836",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_mx_state:Q542833",
+      "subject": "Fajardo",
+      "prompt": "The capital of Fajardo is",
+      "answer": "Fajardo barrio-pueblo",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_mx_state",
+      "source_url": "https://www.wikidata.org/wiki/Q542833",
+      "capital_qid": "Q5855410",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_mx_state:Q632727",
+      "subject": "Mayag\u00fcez",
+      "prompt": "The capital of Mayag\u00fcez is",
+      "answer": "Mayag\u00fcez barrio-pueblo",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_mx_state",
+      "source_url": "https://www.wikidata.org/wiki/Q632727",
+      "capital_qid": "Q1917191",
+      "expansion": true
+    }
+  ]
+}

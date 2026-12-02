@@ -1,0 +1,41 @@
+{
+  "n": 130,
+  "sample": [
+    {
+      "id": "wikidata_it_province:Q16183",
+      "subject": "Province of Genoa",
+      "prompt": "The capital of Province of Genoa is",
+      "answer": "Genoa",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_it_province",
+      "source_url": "https://www.wikidata.org/wiki/Q16183",
+      "capital_qid": "Q1449",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_it_province:Q16184",
+      "subject": "Province of Gorizia",
+      "prompt": "The capital of Province of Gorizia is",
+      "answer": "Gorizia",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_it_province",
+      "source_url": "https://www.wikidata.org/wiki/Q16184",
+      "capital_qid": "Q6596",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_it_province:Q16207",
+      "subject": "Province of Medio Campidano",
+      "prompt": "The capital of Province of Medio Campidano is",
+      "answer": "Villacidro",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_it_province",
+      "source_url": "https://www.wikidata.org/wiki/Q16207",
+      "capital_qid": "Q13654",
+      "expansion": true
+    }
+  ]
+}

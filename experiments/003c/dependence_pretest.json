@@ -1,0 +1,72 @@
+{
+  "splits": {
+    "calibration": {
+      "n_facts": 369,
+      "n_regions": 11,
+      "region_counts": {
+        "at": 47,
+        "au": 48,
+        "bg": 22,
+        "bo": 48,
+        "cl": 36,
+        "gr": 48,
+        "hr": 9,
+        "it": 13,
+        "jp": 47,
+        "mx": 48,
+        "pe": 3
+      },
+      "n_unique_answers": 369,
+      "answer_max_dup": 1,
+      "n_eff_regions": 8.687615644739362
+    },
+    "development": {
+      "n_facts": 123,
+      "n_regions": 6,
+      "region_counts": {
+        "at": 9,
+        "au": 14,
+        "bo": 28,
+        "gr": 29,
+        "jp": 15,
+        "mx": 28
+      },
+      "n_unique_answers": 123,
+      "answer_max_dup": 1,
+      "n_eff_regions": 5.197183098591549
+    },
+    "test": {
+      "n_facts": 123,
+      "n_regions": 3,
+      "region_counts": {
+        "bo": 22,
+        "gr": 79,
+        "mx": 22
+      },
+      "n_unique_answers": 123,
+      "answer_max_dup": 1,
+      "n_eff_regions": 2.0986267166042447
+    }
+  },
+  "global": {
+    "n_entities": 615,
+    "n_regions": 11,
+    "region_counts": {
+      "at": 56,
+      "au": 62,
+      "bg": 22,
+      "bo": 98,
+      "cl": 36,
+      "gr": 156,
+      "hr": 9,
+      "it": 13,
+      "jp": 62,
+      "mx": 98,
+      "pe": 3
+    },
+    "n_unique_answers": 615,
+    "answer_max_dup": 1,
+    "n_eff_regions": 6.705284805077384,
+    "limitation": "Answer-disjoint vs prior experiments; within-pool geography still induces dependence. Fact-level primary retained; cluster sensitivity required."
+  }
+}

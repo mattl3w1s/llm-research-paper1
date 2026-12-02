@@ -1,0 +1,41 @@
+{
+  "n": 59,
+  "sample": [
+    {
+      "id": "wikidata_at_district:Q694421",
+      "subject": "Gm\u00fcnd District",
+      "prompt": "The capital of Gm\u00fcnd District is",
+      "answer": "Gm\u00fcnd",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_at_district",
+      "source_url": "https://www.wikidata.org/wiki/Q694421",
+      "capital_qid": "Q671293",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_at_district:Q694428",
+      "subject": "Tulln District",
+      "prompt": "The capital of Tulln District is",
+      "answer": "Tulln an der Donau",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_at_district",
+      "source_url": "https://www.wikidata.org/wiki/Q694428",
+      "capital_qid": "Q489810",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_at_district:Q694442",
+      "subject": "G\u00e4nserndorf District",
+      "prompt": "The capital of G\u00e4nserndorf District is",
+      "answer": "G\u00e4nserndorf",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_at_district",
+      "source_url": "https://www.wikidata.org/wiki/Q694442",
+      "capital_qid": "Q259579",
+      "expansion": true
+    }
+  ]
+}

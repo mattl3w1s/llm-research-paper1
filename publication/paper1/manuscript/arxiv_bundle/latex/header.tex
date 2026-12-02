@@ -1,0 +1,34 @@
+% Publication I manuscript: LaTeX preamble additions (included by pandoc.yaml).
+\usepackage{amssymb}
+\usepackage{etoolbox}
+\usepackage{newunicodechar}
+
+% Map Unicode symbols used in running text and tables onto math glyphs so the
+% document compiles cleanly with the default Latin Modern text font.
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{✓}{\ensuremath{\checkmark}}
+\newunicodechar{δ}{\ensuremath{\delta}}
+\newunicodechar{Δ}{\ensuremath{\Delta}}
+\newunicodechar{π}{\ensuremath{\pi}}
+\newunicodechar{σ}{\ensuremath{\sigma}}
+\newunicodechar{μ}{\ensuremath{\mu}}
+
+% Compact tables (pandoc emits longtable).
+\AtBeginEnvironment{longtable}{\small\setlength{\tabcolsep}{4pt}}
+
+% Page style: page numbers only. The draft watermark was removed for the
+% private submission candidate (PUB1-W-RELEASE-SYNC-01); release status is
+% recorded in FINAL_PACKAGE.md, not on the page.
+\pagestyle{plain}
+
+% Byline: pandoc escapes \\ inside YAML author metadata, so set the
+% title-page author here (Independent Researcher is descriptive, not an institution).
+\AtBeginDocument{%
+  \author{Matt Lewis\\Independent Researcher}%
+  \hypersetup{pdfauthor={Matt Lewis, Independent Researcher}}%
+}

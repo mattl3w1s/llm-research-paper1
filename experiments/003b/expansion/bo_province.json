@@ -1,0 +1,41 @@
+{
+  "n": 55,
+  "sample": [
+    {
+      "id": "wikidata_bo_province:Q1427714",
+      "subject": "Saucar\u00ed Province",
+      "prompt": "The capital of Saucar\u00ed Province is",
+      "answer": "Toledo",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bo_province",
+      "source_url": "https://www.wikidata.org/wiki/Q1427714",
+      "capital_qid": "Q1001999",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_bo_province:Q1427724",
+      "subject": "Nor Carangas Province",
+      "prompt": "The capital of Nor Carangas Province is",
+      "answer": "Huayllamarca",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bo_province",
+      "source_url": "https://www.wikidata.org/wiki/Q1427724",
+      "capital_qid": "Q2006663",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_bo_province:Q1427732",
+      "subject": "Eduardo Abaroa Province",
+      "prompt": "The capital of Eduardo Abaroa Province is",
+      "answer": "Challapata",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bo_province",
+      "source_url": "https://www.wikidata.org/wiki/Q1427732",
+      "capital_qid": "Q2307361",
+      "expansion": true
+    }
+  ]
+}

@@ -1,0 +1,1002 @@
+{
+  "experiment": "003b",
+  "phase": "corrected_primary_surplus_power",
+  "frozen_rank": 299,
+  "development_run": "experiments/003b/runs/dev_1796133074363762000",
+  "empirical": {
+    "estimand": "D_i=(G_299-S_299)-0.9*(G_full-S_full) matched-null primary surplus",
+    "n": 129,
+    "mean_D": 0.35003608486757104,
+    "sd_D": 0.6794274666426808,
+    "mean_full_primary": 0.5978000847868217,
+    "sd_full_primary": 1.5343609029266134,
+    "mean_compressed_primary": 0.8880561611757106,
+    "sd_compressed_primary": 1.4625024465791716,
+    "mean_within": 3.4821342054263567,
+    "sd_within": 4.914599325112716,
+    "cov_D_full": -0.12758978573696877,
+    "corr_D_full": -0.12238981678868979,
+    "mean_D_common_null": 0.05491612160852712,
+    "sd_D_common_null": 0.29670059700809315,
+    "mean_raw_full_gain_NOT_primary": 2.4700482982073644,
+    "sd_raw_full_gain_NOT_primary": 3.3172137051957127,
+    "note_raw_vs_primary": "Do not use raw intervention gains for primary power; previous refresh erred."
+  },
+  "dependence": {
+    "n_eligible_dev": 129,
+    "donor_region_counts": {
+      "pl": 27,
+      "tr": 5,
+      "nz": 7,
+      "bo": 3,
+      "pe": 16,
+      "cn": 27,
+      "dk": 31,
+      "ro": 7,
+      "de": 1,
+      "vn": 3,
+      "ie": 2
+    },
+    "recipient_region_counts": {
+      "pe": 17,
+      "dk": 30,
+      "cn": 29,
+      "pl": 18,
+      "bo": 2,
+      "nz": 8,
+      "ro": 14,
+      "vn": 7,
+      "tr": 2,
+      "ie": 2
+    },
+    "n_donor_regions": 11,
+    "n_recipient_regions": 10,
+    "shared_answer_components": 125,
+    "shared_answer_n_eff": 121.46715328467154,
+    "shared_answer_max_component": 2,
+    "donor_region_n_eff": 5.898971995746189,
+    "recipient_region_n_eff": 6.220934579439253
+  },
+  "observed_retention_ratio_compressed_over_full_primary": 1.4855403734049246,
+  "selection_optimism": "Development selected the only passing rank after looking at the curve; do not treat observed >100% adjusted retention as a planning truth.",
+  "common_null_vs_primary": {
+    "primary_D_mean": 0.35003608486757104,
+    "common_null_D_mean": 0.05491612160852712,
+    "note": "Common-null uses S_full for both terms; primary uses matched S_299 and S_full. Power the primary."
+  },
+  "gate_convention": "two-sided 95% percentile LB (2.5th) > 0; target 90% power",
+  "scenarios": [
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.05978000847868215,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 1358,
+      "n_eligible_80": 1014
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.05978000847868215,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 3054,
+      "n_eligible_80": 2282
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.05978000847868215,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 5430,
+      "n_eligible_80": 4056
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.05978000847868215,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 1358,
+      "n_eligible_80": 1014
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.029890004239341045,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 5430,
+      "n_eligible_80": 4056
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.029890004239341045,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 12216,
+      "n_eligible_80": 9125
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.029890004239341045,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 21717,
+      "n_eligible_80": 16222
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.029890004239341045,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 5430,
+      "n_eligible_80": 4056
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.011956001695736443,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 33933,
+      "n_eligible_80": 25347
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.011956001695736443,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 76348,
+      "n_eligible_80": 57031
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.011956001695736443,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 135729,
+      "n_eligible_80": 101387
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.011956001695736443,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 33933,
+      "n_eligible_80": 25347
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.005978000847868222,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 135729,
+      "n_eligible_80": 101387
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.005978000847868222,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 305389,
+      "n_eligible_80": 228121
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.005978000847868222,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 542914,
+      "n_eligible_80": 405548
+    },
+    {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.005978000847868222,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 135729,
+      "n_eligible_80": 101387
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.029890004239341076,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 5430,
+      "n_eligible_80": 4056
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.029890004239341076,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 12216,
+      "n_eligible_80": 9125
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.029890004239341076,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 21717,
+      "n_eligible_80": 16222
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.029890004239341076,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 5430,
+      "n_eligible_80": 4056
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.014945002119670522,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 21717,
+      "n_eligible_80": 16222
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.014945002119670522,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 48863,
+      "n_eligible_80": 36500
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.014945002119670522,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 86867,
+      "n_eligible_80": 64888
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.014945002119670522,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 21717,
+      "n_eligible_80": 16222
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.005978000847868222,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 135729,
+      "n_eligible_80": 101387
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.005978000847868222,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 305389,
+      "n_eligible_80": 228121
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.005978000847868222,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 542914,
+      "n_eligible_80": 405548
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.005978000847868222,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 135729,
+      "n_eligible_80": 101387
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.002989000423934111,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 542914,
+      "n_eligible_80": 405548
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.002989000423934111,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 1221555,
+      "n_eligible_80": 912483
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.002989000423934111,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 2171654,
+      "n_eligible_80": 1622191
+    },
+    {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.002989000423934111,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 542914,
+      "n_eligible_80": 405548
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.014945002119670538,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 21717,
+      "n_eligible_80": 16222
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.014945002119670538,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 48863,
+      "n_eligible_80": 36500
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.014945002119670538,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 86867,
+      "n_eligible_80": 64888
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.014945002119670538,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 21717,
+      "n_eligible_80": 16222
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.007472501059835261,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 86867,
+      "n_eligible_80": 64888
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.007472501059835261,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 195449,
+      "n_eligible_80": 145998
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.007472501059835261,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 347465,
+      "n_eligible_80": 259551
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.007472501059835261,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 86867,
+      "n_eligible_80": 64888
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.002989000423934111,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 542914,
+      "n_eligible_80": 405548
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.002989000423934111,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 1221555,
+      "n_eligible_80": 912483
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.002989000423934111,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 2171654,
+      "n_eligible_80": 1622191
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.002989000423934111,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 542914,
+      "n_eligible_80": 405548
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.0014945002119670554,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 2171654,
+      "n_eligible_80": 1622191
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.0014945002119670554,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 4886220,
+      "n_eligible_80": 3649930
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.0014945002119670554,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 8686613,
+      "n_eligible_80": 6488763
+    },
+    {
+      "full_primary_mean": 0.14945002119670542,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.0014945002119670554,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 2171654,
+      "n_eligible_80": 1622191
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.029999999999999992,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 5390,
+      "n_eligible_80": 4026
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.029999999999999992,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 12127,
+      "n_eligible_80": 9059
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.029999999999999992,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 21558,
+      "n_eligible_80": 16104
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.029999999999999992,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 5390,
+      "n_eligible_80": 4026
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.014999999999999979,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 21558,
+      "n_eligible_80": 16104
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.014999999999999979,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 48505,
+      "n_eligible_80": 36233
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.014999999999999979,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 86231,
+      "n_eligible_80": 64413
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.014999999999999979,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 21558,
+      "n_eligible_80": 16104
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.006000000000000005,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 134735,
+      "n_eligible_80": 100645
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.006000000000000005,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 303154,
+      "n_eligible_80": 226451
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.006000000000000005,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 538940,
+      "n_eligible_80": 402580
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.006000000000000005,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 134735,
+      "n_eligible_80": 100645
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.0030000000000000027,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 538940,
+      "n_eligible_80": 402580
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.0030000000000000027,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 1212614,
+      "n_eligible_80": 905804
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.0030000000000000027,
+      "sd_D": 1.3588549332853617,
+      "n_eligible_90": 2155758,
+      "n_eligible_80": 1610317
+    },
+    {
+      "full_primary_mean": 0.3,
+      "true_retention": 0.91,
+      "surplus_mean_D": 0.0030000000000000027,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 538940,
+      "n_eligible_80": 402580
+    }
+  ],
+  "focal_cells": {
+    "recommended_optimistic": {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 1.0,
+      "surplus_mean_D": 0.05978000847868215,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 1358,
+      "n_eligible_80": 1014
+    },
+    "conservative": {
+      "full_primary_mean": 0.29890004239341084,
+      "true_retention": 0.95,
+      "surplus_mean_D": 0.014945002119670522,
+      "sd_D": 1.0191411999640212,
+      "n_eligible_90": 48863,
+      "n_eligible_80": 36500
+    },
+    "near_threshold": {
+      "full_primary_mean": 0.5978000847868217,
+      "true_retention": 0.92,
+      "surplus_mean_D": 0.011956001695736443,
+      "sd_D": 0.6794274666426808,
+      "n_eligible_90": 33933,
+      "n_eligible_80": 25347
+    }
+  },
+  "translations": [
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.75,
+      "design_effect": 1.0,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 1811,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 1638
+    },
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.75,
+      "design_effect": 1.0620155038759689,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 1923,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 1750
+    },
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.75,
+      "design_effect": 2.0,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 3622,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 3449
+    },
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.75,
+      "design_effect": 3.0,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 5432,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 5259
+    },
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.7,
+      "design_effect": 1.0,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 1941,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 1768
+    },
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.7,
+      "design_effect": 1.0620155038759689,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 2061,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 1888
+    },
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.7,
+      "design_effect": 2.0,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 3881,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 3708
+    },
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.7,
+      "design_effect": 3.0,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 5820,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 5647
+    },
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.6,
+      "design_effect": 1.0,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 2264,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 2091
+    },
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.6,
+      "design_effect": 1.0620155038759689,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 2404,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 2231
+    },
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.6,
+      "design_effect": 2.0,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 4527,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 4354
+    },
+    {
+      "label": "recommended_r1.0_empSD",
+      "eligibility_rate": 0.6,
+      "design_effect": 3.0,
+      "n_eligible_90": 1358,
+      "n_total_pairs_needed": 6790,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 6617
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.75,
+      "design_effect": 1.0,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 65151,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 64978
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.75,
+      "design_effect": 1.0620155038759689,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 69192,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 69019
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.75,
+      "design_effect": 2.0,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 130302,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 130129
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.75,
+      "design_effect": 3.0,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 195452,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 195279
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.7,
+      "design_effect": 1.0,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 69805,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 69632
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.7,
+      "design_effect": 1.0620155038759689,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 74134,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 73961
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.7,
+      "design_effect": 2.0,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 139609,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 139436
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.7,
+      "design_effect": 3.0,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 209413,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 209240
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.6,
+      "design_effect": 1.0,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 81439,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 81266
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.6,
+      "design_effect": 1.0620155038759689,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 86489,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 86316
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.6,
+      "design_effect": 2.0,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 162877,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 162704
+    },
+    {
+      "label": "conservative_r0.95_halfFull_1.5sd",
+      "eligibility_rate": 0.6,
+      "design_effect": 3.0,
+      "n_eligible_90": 48863,
+      "n_total_pairs_needed": 244315,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 244142
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.75,
+      "design_effect": 1.0,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 45244,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 45071
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.75,
+      "design_effect": 1.0620155038759689,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 48050,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 47877
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.75,
+      "design_effect": 2.0,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 90488,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 90315
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.75,
+      "design_effect": 3.0,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 135732,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 135559
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.7,
+      "design_effect": 1.0,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 48476,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 48303
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.7,
+      "design_effect": 1.0620155038759689,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 51482,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 51309
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.7,
+      "design_effect": 2.0,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 96952,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 96779
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.7,
+      "design_effect": 3.0,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 145428,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 145255
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.6,
+      "design_effect": 1.0,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 56555,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 56382
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.6,
+      "design_effect": 1.0620155038759689,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 60063,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 59890
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.6,
+      "design_effect": 2.0,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 113110,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 112937
+    },
+    {
+      "label": "near_threshold_r0.92_empSD",
+      "eligibility_rate": 0.6,
+      "design_effect": 3.0,
+      "n_eligible_90": 33933,
+      "n_total_pairs_needed": 169665,
+      "current_test_pairs": 173,
+      "capacity_gap_pairs": 169492
+    }
+  ],
+  "essential_gate_power": [
+    {
+      "gate": "within",
+      "empirical_mean": 3.4821342054263567,
+      "empirical_sd": 4.914599325112716,
+      "n90_if_true_mean_equals_development": 21,
+      "selection_optimism_warning": true,
+      "conservative_n90_half_mean": 84,
+      "conservative_n90_half_mean_1.5sd": 189
+    },
+    {
+      "gate": "full_primary",
+      "empirical_mean": 0.5978000847868217,
+      "empirical_sd": 1.5343609029266134,
+      "n90_if_true_mean_equals_development": 70,
+      "selection_optimism_warning": true,
+      "conservative_n90_half_mean": 277,
+      "conservative_n90_half_mean_1.5sd": 623
+    },
+    {
+      "gate": "compressed_primary",
+      "empirical_mean": 0.8880561611757106,
+      "empirical_sd": 1.4625024465791716,
+      "n90_if_true_mean_equals_development": 29,
+      "selection_optimism_warning": true,
+      "conservative_n90_half_mean": 114,
+      "conservative_n90_half_mean_1.5sd": 257
+    },
+    {
+      "gate": "retention_D",
+      "empirical_mean": 0.35003608486757104,
+      "empirical_sd": 0.6794274666426808,
+      "n90_if_true_mean_equals_development": 40,
+      "selection_optimism_warning": true,
+      "conservative_n90_half_mean": 159,
+      "conservative_n90_half_mean_1.5sd": 357
+    }
+  ],
+  "capacity": {
+    "current_test_pairs": 173,
+    "current_dev_eligible": 129,
+    "observed_eligibility_rate_dev": 0.7456647398843931,
+    "observed_design_effect_proxy_shared_answer": 1.0620155038759689,
+    "powered_confirmatory_feasible_under_recommended_optimistic": false,
+    "recommendation": "prospective_exploratory_held_out",
+    "rationale": "Test capacity is 173 pairs. Corrected primary surplus SD\u22480.679 with E[full_primary]\u22480.598. Even optimistic r=1.0 often needs more eligible pairs after design effect; conservative r=0.95 with reduced full effect is far above capacity. Do not expand frozen test pool without review. Prefer prospectively exploratory held-out with same 90% gate and confirmatory_success=false if expansion is not approved."
+  },
+  "expansion_proposal": {
+    "execute_expansion_now": false,
+    "preserve_existing_splits": true,
+    "target_additional_test_pairs_if_confirmatory": 244142,
+    "suggested_sources": [
+      "Wikidata admin-capital entities geographically diverse, disjoint from 001/001b/002/003a/003b pools",
+      "Canonical IDs + aliases; answer-identity dedup; region balance"
+    ],
+    "leakage_checks_required": [
+      "overlap vs experiments/001*,002*,003a*,003b entities/subjects/answers",
+      "no reuse of calibration/development indices or pair endpoints"
+    ],
+    "compute_estimate_seconds_per_pair_proxy": 5.134793815686721,
+    "compute_estimate_note": "Based on development pair_eval_seconds/n_eligible; sealed single-rank should be cheaper than 6-rank development.",
+    "if_infeasible": {
+      "claim_mode": "exploratory",
+      "retention_gate": 0.9,
+      "confirmatory_success": false,
+      "message": "Run held-out evaluation as prospective exploratory with identical 90% gate; do not relax thresholds."
+    }
+  }
+}

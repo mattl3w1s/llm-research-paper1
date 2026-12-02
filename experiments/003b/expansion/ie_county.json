@@ -1,0 +1,41 @@
+{
+  "n": 31,
+  "sample": [
+    {
+      "id": "wikidata_ie_county:Q55299",
+      "subject": "County Laois",
+      "prompt": "The capital of County Laois is",
+      "answer": "Port Laoise",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ie_county",
+      "source_url": "https://www.wikidata.org/wiki/Q55299",
+      "capital_qid": "Q822871",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_ie_county:Q107397",
+      "subject": "County Leitrim",
+      "prompt": "The capital of County Leitrim is",
+      "answer": "Carrick-on-Shannon",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ie_county",
+      "source_url": "https://www.wikidata.org/wiki/Q107397",
+      "capital_qid": "Q589390",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_ie_county:Q162475",
+      "subject": "County Cork",
+      "prompt": "The capital of County Cork is",
+      "answer": "Cork",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ie_county",
+      "source_url": "https://www.wikidata.org/wiki/Q162475",
+      "capital_qid": "Q36647",
+      "expansion": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "n": 10,
+  "sample": [
+    {
+      "id": "wikidata_hr_muni:Q1269925",
+      "subject": "Malinska \u2013 Duba\u0161nica",
+      "prompt": "The capital of Malinska \u2013 Duba\u0161nica is",
+      "answer": "Malinska",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_hr_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q1269925",
+      "capital_qid": "Q2626084",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_hr_muni:Q1275429",
+      "subject": "Mljet",
+      "prompt": "The capital of Mljet is",
+      "answer": "Babino Polje",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_hr_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q1275429",
+      "capital_qid": "Q3442639",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_hr_muni:Q4550",
+      "subject": "Gvozd",
+      "prompt": "The capital of Gvozd is",
+      "answer": "Vrginmost",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_hr_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q4550",
+      "capital_qid": "Q30303187",
+      "expansion": true
+    }
+  ]
+}

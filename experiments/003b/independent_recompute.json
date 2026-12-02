@@ -1,0 +1,112 @@
+{
+  "ok": true,
+  "integrity": {
+    "run_dir": "experiments/003b/runs/dev_1796133074363762000",
+    "files": {
+      "manifest.json": {
+        "exists": true,
+        "bytes": 407,
+        "sha256": "0a626dae2f836bbc3a9e5f260edf7666f428d44f80541fde8857770a55c93f43"
+      },
+      "eligibility.jsonl": {
+        "exists": true,
+        "bytes": 88211,
+        "sha256": "2c076b85b2aac8fad9a073a3bec75ebc863e1049ff4eb97b716b9eab0541fac1"
+      },
+      "pairs.jsonl": {
+        "exists": true,
+        "bytes": 1007100,
+        "sha256": "e0f981ac19efebcfcce276fdf15b2dc3fb384ac224ba5e9e60c466f0e8e134d9"
+      },
+      "decision.json": {
+        "exists": true,
+        "bytes": 1051047,
+        "sha256": "58377d112ba473f42bd0f87b243ea3d97a8eaac25095a1a2e86853d80f410c1d"
+      },
+      "report.md": {
+        "exists": true,
+        "bytes": 114,
+        "sha256": "64d5f4bbb255b9755d04169ccf263f02e4c19b5a7e4a0c85bbf10c5ba71e6577"
+      },
+      "checkpoint_identity.json": {
+        "exists": true,
+        "bytes": 1588,
+        "sha256": "0dbc116267644fc1d3ddd270c86836780d4854ba8b50be682921e660bad2a644"
+      },
+      "SHA256SUMS": {
+        "exists": true,
+        "bytes": 489,
+        "sha256": "c393ed040ac255bd743b9170291b0c47121eb6a4ea49c3719298d770312eeee3"
+      }
+    },
+    "ok": true,
+    "notes": [],
+    "checksum_verify": {
+      "ok": true,
+      "files": [
+        {
+          "file": "manifest.json",
+          "ok": true,
+          "expected": "0a626dae2f836bbc3a9e5f260edf7666f428d44f80541fde8857770a55c93f43",
+          "actual": "0a626dae2f836bbc3a9e5f260edf7666f428d44f80541fde8857770a55c93f43"
+        },
+        {
+          "file": "checkpoint_identity.json",
+          "ok": true,
+          "expected": "0dbc116267644fc1d3ddd270c86836780d4854ba8b50be682921e660bad2a644",
+          "actual": "0dbc116267644fc1d3ddd270c86836780d4854ba8b50be682921e660bad2a644"
+        },
+        {
+          "file": "eligibility.jsonl",
+          "ok": true,
+          "expected": "2c076b85b2aac8fad9a073a3bec75ebc863e1049ff4eb97b716b9eab0541fac1",
+          "actual": "2c076b85b2aac8fad9a073a3bec75ebc863e1049ff4eb97b716b9eab0541fac1"
+        },
+        {
+          "file": "decision.json",
+          "ok": true,
+          "expected": "58377d112ba473f42bd0f87b243ea3d97a8eaac25095a1a2e86853d80f410c1d",
+          "actual": "58377d112ba473f42bd0f87b243ea3d97a8eaac25095a1a2e86853d80f410c1d"
+        },
+        {
+          "file": "report.md",
+          "ok": true,
+          "expected": "64d5f4bbb255b9755d04169ccf263f02e4c19b5a7e4a0c85bbf10c5ba71e6577",
+          "actual": "64d5f4bbb255b9755d04169ccf263f02e4c19b5a7e4a0c85bbf10c5ba71e6577"
+        },
+        {
+          "file": "pairs.jsonl",
+          "ok": true,
+          "expected": "e0f981ac19efebcfcce276fdf15b2dc3fb384ac224ba5e9e60c466f0e8e134d9",
+          "actual": "e0f981ac19efebcfcce276fdf15b2dc3fb384ac224ba5e9e60c466f0e8e134d9"
+        }
+      ],
+      "extras": [],
+      "allow_unlisted": [
+        "audit.json",
+        "cli_result.json",
+        "paired_contrasts_rank299.jsonl",
+        "rank_curve_summary.json"
+      ]
+    },
+    "artifact_byte_identity": {
+      "manifest.json": true,
+      "eligibility.jsonl": true,
+      "pairs.jsonl": true,
+      "decision.json": true,
+      "report.md": true,
+      "checkpoint_identity.json": true
+    }
+  },
+  "audit_verdict": "PASS",
+  "audit_checks_failed": [],
+  "discrepancies": [],
+  "selected_rank_recomputed": 299,
+  "selected_rank_stored": 299,
+  "paired_gain_contrasts_note": "Primary D_i=(G_299-S_299)-0.9*(G_full-S_full) with matched shuffle means; see runs/.../paired_contrasts_rank299.jsonl",
+  "rank299_primary_surplus_mean": 0.35003608486757104,
+  "rank299_primary_surplus_sd": 0.6794274666426808,
+  "rank299_full_primary_mean": 0.5978000847868217,
+  "rank299_full_primary_sd": 1.5343609029266134,
+  "rank299_common_null_surplus_mean": 0.05491612160852712
+}

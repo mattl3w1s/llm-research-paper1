@@ -1,0 +1,17 @@
+{
+  "n": 1,
+  "sample": [
+    {
+      "id": "wikidata_ro_admin:Q193890",
+      "subject": "Drobeta-Turnu Severin",
+      "prompt": "The capital of Drobeta-Turnu Severin is",
+      "answer": "Drobeta Turnu-  Severin",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ro_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q193890",
+      "expansion": true,
+      "test_only_expansion": true
+    }
+  ]
+}

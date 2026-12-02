@@ -1,0 +1,41 @@
+{
+  "n": 3033,
+  "sample": [
+    {
+      "id": "wikidata_us_county:Q27025",
+      "subject": "Lee County",
+      "prompt": "The capital of Lee County is",
+      "answer": "Giddings",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_us_county",
+      "source_url": "https://www.wikidata.org/wiki/Q27025",
+      "capital_qid": "Q732349",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_us_county:Q27031",
+      "subject": "Kenedy County",
+      "prompt": "The capital of Kenedy County is",
+      "answer": "Sarita",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_us_county",
+      "source_url": "https://www.wikidata.org/wiki/Q27031",
+      "capital_qid": "Q975090",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_us_county:Q27034",
+      "subject": "Brazoria County",
+      "prompt": "The capital of Brazoria County is",
+      "answer": "Angleton",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_us_county",
+      "source_url": "https://www.wikidata.org/wiki/Q27034",
+      "capital_qid": "Q162489",
+      "expansion": true
+    }
+  ]
+}

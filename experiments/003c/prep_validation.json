@@ -1,0 +1,36 @@
+{
+  "real_model_inference": false,
+  "real_patched_held_out_inference": false,
+  "preflight": {
+    "resume_supported": false,
+    "combined_cap_seconds": 7200,
+    "budget_ledger": "artifacts/darkmem/COMBINED_BUDGET.json",
+    "real_smoke_path": "python -m platonic_swarm.darkmem --stage smoke --confirm-real-run",
+    "unit_smoke_path": "mise run research:darkmem-smoke"
+  },
+  "commands": [
+    "uv run pytest -q tests/test_darkmem.py tests/test_darkmem_numerical.py tests/test_darkmem_budget.py",
+    "uv run pytest -q",
+    "mise run research:darkmem-smoke",
+    "mise run research:darkmem-validate",
+    "uv run ruff check src/platonic_swarm/darkmem tests/test_darkmem.py tests/test_darkmem_numerical.py tests/test_darkmem_budget.py"
+  ],
+  "pytest_full": {"passed": 95},
+  "pytest_darkmem": {"passed": 22},
+  "smoke_ok": true,
+  "validate_ok": true,
+  "ruff_darkmem_ok": true,
+  "dataset_sha256": "ee91d929ac2a1ebcf393837370cfeecefdb955fd157fc946d26a8a00bd218d7b",
+  "freeze_sha256": "df20188fd3dd7f1f09f78ac6995ea32e44ba5c619407cf1dc024f0a488ba6a22",
+  "models_lock_sha256": "247539d3827a297eaa4520ba13755477e58b4db0ca9167797c67bbfc623a4b5b",
+  "n_entities": 615,
+  "claim_mode": "exploratory",
+  "development_approved": true,
+  "sealed_test_approved": false,
+  "campaign_executed": true,
+  "scientific_recovery_success": false,
+  "n_eligible_development": 1,
+  "combined_budget_consumed_seconds": 417.57,
+  "result_memo": "experiments/003c/result-memo-dev.md",
+  "notes": "Bounded smoke+dev executed on MPS. Smoke PASS with diagnostic patch. Dev: 123 screened, 1 eligible, no recovery (fail_null_controls). Sealed remains false."
+}

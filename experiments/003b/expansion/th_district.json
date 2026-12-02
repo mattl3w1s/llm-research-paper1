@@ -1,0 +1,41 @@
+{
+  "n": 4,
+  "sample": [
+    {
+      "id": "wikidata_th_district:Q119158",
+      "subject": "Federal District",
+      "prompt": "The capital of Federal District is",
+      "answer": "Bras\u00edlia",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_th_district",
+      "source_url": "https://www.wikidata.org/wiki/Q119158",
+      "capital_qid": "Q2844",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_th_district:Q214504",
+      "subject": "Labuan",
+      "prompt": "The capital of Labuan is",
+      "answer": "Victoria",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_th_district",
+      "source_url": "https://www.wikidata.org/wiki/Q214504",
+      "capital_qid": "Q2363616",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_th_district:Q3551781",
+      "subject": "District of Columbia",
+      "prompt": "The capital of District of Columbia is",
+      "answer": "Washington, D.C.",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_th_district",
+      "source_url": "https://www.wikidata.org/wiki/Q3551781",
+      "capital_qid": "Q61",
+      "expansion": true
+    }
+  ]
+}

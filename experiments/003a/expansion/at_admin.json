@@ -1,0 +1,41 @@
+{
+  "n": 77,
+  "sample": [
+    {
+      "id": "wikidata_at_admin:Q1737",
+      "subject": "Bregenz",
+      "prompt": "The capital of Bregenz is",
+      "answer": "Bregenz",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_at_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q1737",
+      "capital_qid": "Q21882134",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_at_admin:Q26340",
+      "subject": "Vils",
+      "prompt": "The capital of Vils is",
+      "answer": "Vils",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_at_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q26340",
+      "capital_qid": "Q130754263",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_at_admin:Q114790",
+      "subject": "Tux",
+      "prompt": "The capital of Tux is",
+      "answer": "Lanersbach",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_at_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q114790",
+      "capital_qid": "Q3217149",
+      "expansion": true
+    }
+  ]
+}

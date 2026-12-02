@@ -1,0 +1,41 @@
+{
+  "n": 78,
+  "sample": [
+    {
+      "id": "wikidata_gh_district:Q3374315",
+      "subject": "Ellembelle District",
+      "prompt": "The capital of Ellembelle District is",
+      "answer": "Nkroful",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_gh_district",
+      "source_url": "https://www.wikidata.org/wiki/Q3374315",
+      "capital_qid": "Q1994408",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_gh_district:Q3460648",
+      "subject": "Saboba District",
+      "prompt": "The capital of Saboba District is",
+      "answer": "Saboba",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_gh_district",
+      "source_url": "https://www.wikidata.org/wiki/Q3460648",
+      "capital_qid": "Q7396274",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_gh_district:Q3531554",
+      "subject": "North Tongu District",
+      "prompt": "The capital of North Tongu District is",
+      "answer": "Juapong",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_gh_district",
+      "source_url": "https://www.wikidata.org/wiki/Q3531554",
+      "capital_qid": "Q19975538",
+      "expansion": true
+    }
+  ]
+}

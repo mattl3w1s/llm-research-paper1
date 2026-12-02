@@ -1,0 +1,41 @@
+{
+  "n": 61,
+  "sample": [
+    {
+      "id": "wikidata_bd_district:Q46043",
+      "subject": "Chapai Nawabganj",
+      "prompt": "The capital of Chapai Nawabganj is",
+      "answer": "Nawabganj",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bd_district",
+      "source_url": "https://www.wikidata.org/wiki/Q46043",
+      "capital_qid": "Q7223092",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_bd_district:Q68585",
+      "subject": "Noakhali District",
+      "prompt": "The capital of Noakhali District is",
+      "answer": "Maijdee",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bd_district",
+      "source_url": "https://www.wikidata.org/wiki/Q68585",
+      "capital_qid": "Q4321798",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_bd_district:Q253007",
+      "subject": "Shariatpur District",
+      "prompt": "The capital of Shariatpur District is",
+      "answer": "Shariatpur",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bd_district",
+      "source_url": "https://www.wikidata.org/wiki/Q253007",
+      "capital_qid": "Q4520507",
+      "expansion": true
+    }
+  ]
+}

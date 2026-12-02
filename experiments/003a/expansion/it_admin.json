@@ -1,0 +1,41 @@
+{
+  "n": 6875,
+  "sample": [
+    {
+      "id": "wikidata_it_admin:Q10355",
+      "subject": "Villar Focchiardo",
+      "prompt": "The capital of Villar Focchiardo is",
+      "answer": "Villar Focchiardo",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_it_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q10355",
+      "capital_qid": "Q30031859",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_it_admin:Q10356",
+      "subject": "Villar Pellice",
+      "prompt": "The capital of Villar Pellice is",
+      "answer": "Villar Pellice",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_it_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q10356",
+      "capital_qid": "Q30031860",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_it_admin:Q10357",
+      "subject": "Villar Perosa",
+      "prompt": "The capital of Villar Perosa is",
+      "answer": "Villar Perosa",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_it_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q10357",
+      "capital_qid": "Q30031861",
+      "expansion": true
+    }
+  ]
+}

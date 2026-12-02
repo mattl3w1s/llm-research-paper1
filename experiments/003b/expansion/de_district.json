@@ -1,0 +1,41 @@
+{
+  "n": 425,
+  "sample": [
+    {
+      "id": "wikidata_de_district:Q1787563",
+      "subject": "Warburg District",
+      "prompt": "The capital of Warburg District is",
+      "answer": "Warburg",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_de_district",
+      "source_url": "https://www.wikidata.org/wiki/Q1787563",
+      "capital_qid": "Q968",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_de_district:Q1787565",
+      "subject": "Kreis Weimar-Land",
+      "prompt": "The capital of Kreis Weimar-Land is",
+      "answer": "Weimar",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_de_district",
+      "source_url": "https://www.wikidata.org/wiki/Q1787565",
+      "capital_qid": "Q3955",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_de_district:Q1787568",
+      "subject": "Kreis Wei\u00dfenfels",
+      "prompt": "The capital of Kreis Wei\u00dfenfels is",
+      "answer": "Wei\u00dfenfels",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_de_district",
+      "source_url": "https://www.wikidata.org/wiki/Q1787568",
+      "capital_qid": "Q14815",
+      "expansion": true
+    }
+  ]
+}

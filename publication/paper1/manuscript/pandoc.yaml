@@ -1,0 +1,20 @@
+# Pandoc defaults for the Publication I manuscript.
+# Build: `mise run publication:pdf` (from the repo root).
+# Paths use ${.} (this file's directory), so the build works from any cwd.
+from: markdown
+to: pdf
+input-files:
+  - ${.}/paper.md
+output-file: ${.}/paper.pdf
+standalone: true
+pdf-engine: tectonic
+citeproc: true
+bibliography:
+  - ${.}/references.bib
+resource-path:
+  - ${.}
+  - ${.}/../figures
+include-in-header:
+  - ${.}/latex/header.tex
+filters:
+  - ${.}/latex/breakable-code.lua

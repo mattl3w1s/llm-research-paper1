@@ -1,0 +1,294 @@
+{"id": "us_state:Alabama", "prompt": "The capital of Alabama is"}
+{"id": "us_state:Alaska", "prompt": "The capital of Alaska is"}
+{"id": "us_state:Arizona", "prompt": "The capital of Arizona is"}
+{"id": "us_state:Arkansas", "prompt": "The capital of Arkansas is"}
+{"id": "us_state:California", "prompt": "The capital of California is"}
+{"id": "us_state:Colorado", "prompt": "The capital of Colorado is"}
+{"id": "us_state:Connecticut", "prompt": "The capital of Connecticut is"}
+{"id": "us_state:Delaware", "prompt": "The capital of Delaware is"}
+{"id": "us_state:Florida", "prompt": "The capital of Florida is"}
+{"id": "us_state:Georgia", "prompt": "The capital of Georgia is"}
+{"id": "us_state:Hawaii", "prompt": "The capital of Hawaii is"}
+{"id": "us_state:Idaho", "prompt": "The capital of Idaho is"}
+{"id": "us_state:Illinois", "prompt": "The capital of Illinois is"}
+{"id": "us_state:Indiana", "prompt": "The capital of Indiana is"}
+{"id": "us_state:Iowa", "prompt": "The capital of Iowa is"}
+{"id": "us_state:Kansas", "prompt": "The capital of Kansas is"}
+{"id": "us_state:Kentucky", "prompt": "The capital of Kentucky is"}
+{"id": "us_state:Louisiana", "prompt": "The capital of Louisiana is"}
+{"id": "us_state:Maine", "prompt": "The capital of Maine is"}
+{"id": "us_state:Maryland", "prompt": "The capital of Maryland is"}
+{"id": "us_state:Massachusetts", "prompt": "The capital of Massachusetts is"}
+{"id": "us_state:Michigan", "prompt": "The capital of Michigan is"}
+{"id": "us_state:Minnesota", "prompt": "The capital of Minnesota is"}
+{"id": "us_state:Mississippi", "prompt": "The capital of Mississippi is"}
+{"id": "us_state:Missouri", "prompt": "The capital of Missouri is"}
+{"id": "us_state:Montana", "prompt": "The capital of Montana is"}
+{"id": "us_state:Nebraska", "prompt": "The capital of Nebraska is"}
+{"id": "us_state:Nevada", "prompt": "The capital of Nevada is"}
+{"id": "us_state:New Hampshire", "prompt": "The capital of New Hampshire is"}
+{"id": "us_state:New Jersey", "prompt": "The capital of New Jersey is"}
+{"id": "us_state:New Mexico", "prompt": "The capital of New Mexico is"}
+{"id": "us_state:New York", "prompt": "The capital of New York is"}
+{"id": "us_state:North Carolina", "prompt": "The capital of North Carolina is"}
+{"id": "us_state:North Dakota", "prompt": "The capital of North Dakota is"}
+{"id": "us_state:Ohio", "prompt": "The capital of Ohio is"}
+{"id": "us_state:Oklahoma", "prompt": "The capital of Oklahoma is"}
+{"id": "us_state:Oregon", "prompt": "The capital of Oregon is"}
+{"id": "us_state:Pennsylvania", "prompt": "The capital of Pennsylvania is"}
+{"id": "us_state:Rhode Island", "prompt": "The capital of Rhode Island is"}
+{"id": "us_state:South Carolina", "prompt": "The capital of South Carolina is"}
+{"id": "us_state:South Dakota", "prompt": "The capital of South Dakota is"}
+{"id": "us_state:Tennessee", "prompt": "The capital of Tennessee is"}
+{"id": "us_state:Texas", "prompt": "The capital of Texas is"}
+{"id": "us_state:Utah", "prompt": "The capital of Utah is"}
+{"id": "us_state:Vermont", "prompt": "The capital of Vermont is"}
+{"id": "us_state:Virginia", "prompt": "The capital of Virginia is"}
+{"id": "us_state:Washington", "prompt": "The capital of Washington is"}
+{"id": "us_state:West Virginia", "prompt": "The capital of West Virginia is"}
+{"id": "us_state:Wisconsin", "prompt": "The capital of Wisconsin is"}
+{"id": "us_state:Wyoming", "prompt": "The capital of Wyoming is"}
+{"id": "ca_province:Alberta", "prompt": "The capital of Alberta is"}
+{"id": "ca_province:British Columbia", "prompt": "The capital of British Columbia is"}
+{"id": "ca_province:Manitoba", "prompt": "The capital of Manitoba is"}
+{"id": "ca_province:New Brunswick", "prompt": "The capital of New Brunswick is"}
+{"id": "ca_province:Newfoundland and Labrador", "prompt": "The capital of Newfoundland and Labrador is"}
+{"id": "ca_province:Nova Scotia", "prompt": "The capital of Nova Scotia is"}
+{"id": "ca_province:Ontario", "prompt": "The capital of Ontario is"}
+{"id": "ca_province:Prince Edward Island", "prompt": "The capital of Prince Edward Island is"}
+{"id": "ca_province:Quebec", "prompt": "The capital of Quebec is"}
+{"id": "ca_province:Saskatchewan", "prompt": "The capital of Saskatchewan is"}
+{"id": "ca_province:Northwest Territories", "prompt": "The capital of Northwest Territories is"}
+{"id": "ca_province:Nunavut", "prompt": "The capital of Nunavut is"}
+{"id": "ca_province:Yukon", "prompt": "The capital of Yukon is"}
+{"id": "au_state:New South Wales", "prompt": "The capital of New South Wales is"}
+{"id": "au_state:Victoria", "prompt": "The capital of Victoria is"}
+{"id": "au_state:Queensland", "prompt": "The capital of Queensland is"}
+{"id": "au_state:Western Australia", "prompt": "The capital of Western Australia is"}
+{"id": "au_state:South Australia", "prompt": "The capital of South Australia is"}
+{"id": "au_state:Tasmania", "prompt": "The capital of Tasmania is"}
+{"id": "au_state:Australian Capital Territory", "prompt": "The capital of Australian Capital Territory is"}
+{"id": "au_state:Northern Territory", "prompt": "The capital of Northern Territory is"}
+{"id": "de_land:Baden-Württemberg", "prompt": "The capital of Baden-Württemberg is"}
+{"id": "de_land:Bavaria", "prompt": "The capital of Bavaria is"}
+{"id": "de_land:Berlin", "prompt": "The capital of Berlin is"}
+{"id": "de_land:Brandenburg", "prompt": "The capital of Brandenburg is"}
+{"id": "de_land:Bremen", "prompt": "The capital of Bremen is"}
+{"id": "de_land:Hamburg", "prompt": "The capital of Hamburg is"}
+{"id": "de_land:Hesse", "prompt": "The capital of Hesse is"}
+{"id": "de_land:Lower Saxony", "prompt": "The capital of Lower Saxony is"}
+{"id": "de_land:Mecklenburg-Vorpommern", "prompt": "The capital of Mecklenburg-Vorpommern is"}
+{"id": "de_land:North Rhine-Westphalia", "prompt": "The capital of North Rhine-Westphalia is"}
+{"id": "de_land:Rhineland-Palatinate", "prompt": "The capital of Rhineland-Palatinate is"}
+{"id": "de_land:Saarland", "prompt": "The capital of Saarland is"}
+{"id": "de_land:Saxony", "prompt": "The capital of Saxony is"}
+{"id": "de_land:Saxony-Anhalt", "prompt": "The capital of Saxony-Anhalt is"}
+{"id": "de_land:Schleswig-Holstein", "prompt": "The capital of Schleswig-Holstein is"}
+{"id": "de_land:Thuringia", "prompt": "The capital of Thuringia is"}
+{"id": "ch_canton:Aargau", "prompt": "The capital of Aargau is"}
+{"id": "ch_canton:Appenzell Ausserrhoden", "prompt": "The capital of Appenzell Ausserrhoden is"}
+{"id": "ch_canton:Appenzell Innerrhoden", "prompt": "The capital of Appenzell Innerrhoden is"}
+{"id": "ch_canton:Basel-Landschaft", "prompt": "The capital of Basel-Landschaft is"}
+{"id": "ch_canton:Basel-Stadt", "prompt": "The capital of Basel-Stadt is"}
+{"id": "ch_canton:Bern", "prompt": "The capital of Bern is"}
+{"id": "ch_canton:Fribourg", "prompt": "The capital of Fribourg is"}
+{"id": "ch_canton:Geneva", "prompt": "The capital of Geneva is"}
+{"id": "ch_canton:Glarus", "prompt": "The capital of Glarus is"}
+{"id": "ch_canton:Graubünden", "prompt": "The capital of Graubünden is"}
+{"id": "ch_canton:Jura", "prompt": "The capital of Jura is"}
+{"id": "ch_canton:Lucerne", "prompt": "The capital of Lucerne is"}
+{"id": "ch_canton:Neuchâtel", "prompt": "The capital of Neuchâtel is"}
+{"id": "ch_canton:Nidwalden", "prompt": "The capital of Nidwalden is"}
+{"id": "ch_canton:Obwalden", "prompt": "The capital of Obwalden is"}
+{"id": "ch_canton:Schaffhausen", "prompt": "The capital of Schaffhausen is"}
+{"id": "ch_canton:Schwyz", "prompt": "The capital of Schwyz is"}
+{"id": "ch_canton:Solothurn", "prompt": "The capital of Solothurn is"}
+{"id": "ch_canton:St. Gallen", "prompt": "The capital of St. Gallen is"}
+{"id": "ch_canton:Thurgau", "prompt": "The capital of Thurgau is"}
+{"id": "ch_canton:Ticino", "prompt": "The capital of Ticino is"}
+{"id": "ch_canton:Uri", "prompt": "The capital of Uri is"}
+{"id": "ch_canton:Valais", "prompt": "The capital of Valais is"}
+{"id": "ch_canton:Vaud", "prompt": "The capital of Vaud is"}
+{"id": "ch_canton:Zug", "prompt": "The capital of Zug is"}
+{"id": "ch_canton:Zurich", "prompt": "The capital of Zurich is"}
+{"id": "it_region:Abruzzo", "prompt": "The capital of Abruzzo is"}
+{"id": "it_region:Aosta Valley", "prompt": "The capital of Aosta Valley is"}
+{"id": "it_region:Apulia", "prompt": "The capital of Apulia is"}
+{"id": "it_region:Basilicata", "prompt": "The capital of Basilicata is"}
+{"id": "it_region:Calabria", "prompt": "The capital of Calabria is"}
+{"id": "it_region:Campania", "prompt": "The capital of Campania is"}
+{"id": "it_region:Emilia-Romagna", "prompt": "The capital of Emilia-Romagna is"}
+{"id": "it_region:Friuli-Venezia Giulia", "prompt": "The capital of Friuli-Venezia Giulia is"}
+{"id": "it_region:Lazio", "prompt": "The capital of Lazio is"}
+{"id": "it_region:Liguria", "prompt": "The capital of Liguria is"}
+{"id": "it_region:Lombardy", "prompt": "The capital of Lombardy is"}
+{"id": "it_region:Marche", "prompt": "The capital of Marche is"}
+{"id": "it_region:Molise", "prompt": "The capital of Molise is"}
+{"id": "it_region:Piedmont", "prompt": "The capital of Piedmont is"}
+{"id": "it_region:Sardinia", "prompt": "The capital of Sardinia is"}
+{"id": "it_region:Sicily", "prompt": "The capital of Sicily is"}
+{"id": "it_region:Trentino-Alto Adige", "prompt": "The capital of Trentino-Alto Adige is"}
+{"id": "it_region:Tuscany", "prompt": "The capital of Tuscany is"}
+{"id": "it_region:Umbria", "prompt": "The capital of Umbria is"}
+{"id": "it_region:Veneto", "prompt": "The capital of Veneto is"}
+{"id": "es_community:Andalusia", "prompt": "The capital of Andalusia is"}
+{"id": "es_community:Aragon", "prompt": "The capital of Aragon is"}
+{"id": "es_community:Asturias", "prompt": "The capital of Asturias is"}
+{"id": "es_community:Balearic Islands", "prompt": "The capital of Balearic Islands is"}
+{"id": "es_community:Basque Country", "prompt": "The capital of Basque Country is"}
+{"id": "es_community:Canary Islands", "prompt": "The capital of Canary Islands is"}
+{"id": "es_community:Cantabria", "prompt": "The capital of Cantabria is"}
+{"id": "es_community:Castile and León", "prompt": "The capital of Castile and León is"}
+{"id": "es_community:Castilla-La Mancha", "prompt": "The capital of Castilla-La Mancha is"}
+{"id": "es_community:Catalonia", "prompt": "The capital of Catalonia is"}
+{"id": "es_community:Extremadura", "prompt": "The capital of Extremadura is"}
+{"id": "es_community:Galicia", "prompt": "The capital of Galicia is"}
+{"id": "es_community:La Rioja", "prompt": "The capital of La Rioja is"}
+{"id": "es_community:Community of Madrid", "prompt": "The capital of Community of Madrid is"}
+{"id": "es_community:Region of Murcia", "prompt": "The capital of Region of Murcia is"}
+{"id": "es_community:Navarre", "prompt": "The capital of Navarre is"}
+{"id": "es_community:Valencian Community", "prompt": "The capital of Valencian Community is"}
+{"id": "es_community:Ceuta", "prompt": "The capital of Ceuta is"}
+{"id": "es_community:Melilla", "prompt": "The capital of Melilla is"}
+{"id": "br_state:Acre", "prompt": "The capital of Acre is"}
+{"id": "br_state:Alagoas", "prompt": "The capital of Alagoas is"}
+{"id": "br_state:Amapá", "prompt": "The capital of Amapá is"}
+{"id": "br_state:Amazonas", "prompt": "The capital of Amazonas is"}
+{"id": "br_state:Bahia", "prompt": "The capital of Bahia is"}
+{"id": "br_state:Ceará", "prompt": "The capital of Ceará is"}
+{"id": "br_state:Espírito Santo", "prompt": "The capital of Espírito Santo is"}
+{"id": "br_state:Goiás", "prompt": "The capital of Goiás is"}
+{"id": "br_state:Maranhão", "prompt": "The capital of Maranhão is"}
+{"id": "br_state:Mato Grosso", "prompt": "The capital of Mato Grosso is"}
+{"id": "br_state:Mato Grosso do Sul", "prompt": "The capital of Mato Grosso do Sul is"}
+{"id": "br_state:Minas Gerais", "prompt": "The capital of Minas Gerais is"}
+{"id": "br_state:Pará", "prompt": "The capital of Pará is"}
+{"id": "br_state:Paraíba", "prompt": "The capital of Paraíba is"}
+{"id": "br_state:Paraná", "prompt": "The capital of Paraná is"}
+{"id": "br_state:Pernambuco", "prompt": "The capital of Pernambuco is"}
+{"id": "br_state:Piauí", "prompt": "The capital of Piauí is"}
+{"id": "br_state:Rio de Janeiro", "prompt": "The capital of Rio de Janeiro is"}
+{"id": "br_state:Rio Grande do Norte", "prompt": "The capital of Rio Grande do Norte is"}
+{"id": "br_state:Rio Grande do Sul", "prompt": "The capital of Rio Grande do Sul is"}
+{"id": "br_state:Rondônia", "prompt": "The capital of Rondônia is"}
+{"id": "br_state:Roraima", "prompt": "The capital of Roraima is"}
+{"id": "br_state:Santa Catarina", "prompt": "The capital of Santa Catarina is"}
+{"id": "br_state:São Paulo", "prompt": "The capital of São Paulo is"}
+{"id": "br_state:Sergipe", "prompt": "The capital of Sergipe is"}
+{"id": "br_state:Tocantins", "prompt": "The capital of Tocantins is"}
+{"id": "br_state:Federal District", "prompt": "The capital of Federal District is"}
+{"id": "mx_state:Aguascalientes", "prompt": "The capital of Aguascalientes is"}
+{"id": "mx_state:Baja California", "prompt": "The capital of Baja California is"}
+{"id": "mx_state:Baja California Sur", "prompt": "The capital of Baja California Sur is"}
+{"id": "mx_state:Campeche", "prompt": "The capital of Campeche is"}
+{"id": "mx_state:Chiapas", "prompt": "The capital of Chiapas is"}
+{"id": "mx_state:Chihuahua", "prompt": "The capital of Chihuahua is"}
+{"id": "mx_state:Coahuila", "prompt": "The capital of Coahuila is"}
+{"id": "mx_state:Colima", "prompt": "The capital of Colima is"}
+{"id": "mx_state:Durango", "prompt": "The capital of Durango is"}
+{"id": "mx_state:Guanajuato", "prompt": "The capital of Guanajuato is"}
+{"id": "mx_state:Guerrero", "prompt": "The capital of Guerrero is"}
+{"id": "mx_state:Hidalgo", "prompt": "The capital of Hidalgo is"}
+{"id": "mx_state:Jalisco", "prompt": "The capital of Jalisco is"}
+{"id": "mx_state:Mexico State", "prompt": "The capital of Mexico State is"}
+{"id": "mx_state:Michoacán", "prompt": "The capital of Michoacán is"}
+{"id": "mx_state:Morelos", "prompt": "The capital of Morelos is"}
+{"id": "mx_state:Nayarit", "prompt": "The capital of Nayarit is"}
+{"id": "mx_state:Nuevo León", "prompt": "The capital of Nuevo León is"}
+{"id": "mx_state:Oaxaca", "prompt": "The capital of Oaxaca is"}
+{"id": "mx_state:Puebla", "prompt": "The capital of Puebla is"}
+{"id": "mx_state:Querétaro", "prompt": "The capital of Querétaro is"}
+{"id": "mx_state:Quintana Roo", "prompt": "The capital of Quintana Roo is"}
+{"id": "mx_state:San Luis Potosí", "prompt": "The capital of San Luis Potosí is"}
+{"id": "mx_state:Sinaloa", "prompt": "The capital of Sinaloa is"}
+{"id": "mx_state:Sonora", "prompt": "The capital of Sonora is"}
+{"id": "mx_state:Tabasco", "prompt": "The capital of Tabasco is"}
+{"id": "mx_state:Tamaulipas", "prompt": "The capital of Tamaulipas is"}
+{"id": "mx_state:Tlaxcala", "prompt": "The capital of Tlaxcala is"}
+{"id": "mx_state:Veracruz", "prompt": "The capital of Veracruz is"}
+{"id": "mx_state:Yucatán", "prompt": "The capital of Yucatán is"}
+{"id": "mx_state:Zacatecas", "prompt": "The capital of Zacatecas is"}
+{"id": "mx_state:Mexico City", "prompt": "The capital of Mexico City is"}
+{"id": "in_state:Andhra Pradesh", "prompt": "The capital of Andhra Pradesh is"}
+{"id": "in_state:Arunachal Pradesh", "prompt": "The capital of Arunachal Pradesh is"}
+{"id": "in_state:Assam", "prompt": "The capital of Assam is"}
+{"id": "in_state:Bihar", "prompt": "The capital of Bihar is"}
+{"id": "in_state:Chhattisgarh", "prompt": "The capital of Chhattisgarh is"}
+{"id": "in_state:Goa", "prompt": "The capital of Goa is"}
+{"id": "in_state:Gujarat", "prompt": "The capital of Gujarat is"}
+{"id": "in_state:Haryana", "prompt": "The capital of Haryana is"}
+{"id": "in_state:Himachal Pradesh", "prompt": "The capital of Himachal Pradesh is"}
+{"id": "in_state:Jharkhand", "prompt": "The capital of Jharkhand is"}
+{"id": "in_state:Karnataka", "prompt": "The capital of Karnataka is"}
+{"id": "in_state:Kerala", "prompt": "The capital of Kerala is"}
+{"id": "in_state:Madhya Pradesh", "prompt": "The capital of Madhya Pradesh is"}
+{"id": "in_state:Maharashtra", "prompt": "The capital of Maharashtra is"}
+{"id": "in_state:Manipur", "prompt": "The capital of Manipur is"}
+{"id": "in_state:Meghalaya", "prompt": "The capital of Meghalaya is"}
+{"id": "in_state:Mizoram", "prompt": "The capital of Mizoram is"}
+{"id": "in_state:Nagaland", "prompt": "The capital of Nagaland is"}
+{"id": "in_state:Odisha", "prompt": "The capital of Odisha is"}
+{"id": "in_state:Punjab", "prompt": "The capital of Punjab is"}
+{"id": "in_state:Rajasthan", "prompt": "The capital of Rajasthan is"}
+{"id": "in_state:Sikkim", "prompt": "The capital of Sikkim is"}
+{"id": "in_state:Tamil Nadu", "prompt": "The capital of Tamil Nadu is"}
+{"id": "in_state:Telangana", "prompt": "The capital of Telangana is"}
+{"id": "in_state:Tripura", "prompt": "The capital of Tripura is"}
+{"id": "in_state:Uttar Pradesh", "prompt": "The capital of Uttar Pradesh is"}
+{"id": "in_state:Uttarakhand", "prompt": "The capital of Uttarakhand is"}
+{"id": "in_state:West Bengal", "prompt": "The capital of West Bengal is"}
+{"id": "in_state:Andaman and Nicobar Islands", "prompt": "The capital of Andaman and Nicobar Islands is"}
+{"id": "in_state:Chandigarh", "prompt": "The capital of Chandigarh is"}
+{"id": "in_state:Dadra and Nagar Haveli and Daman and Diu", "prompt": "The capital of Dadra and Nagar Haveli and Daman and Diu is"}
+{"id": "in_state:Delhi", "prompt": "The capital of Delhi is"}
+{"id": "in_state:Jammu and Kashmir", "prompt": "The capital of Jammu and Kashmir is"}
+{"id": "in_state:Ladakh", "prompt": "The capital of Ladakh is"}
+{"id": "in_state:Lakshadweep", "prompt": "The capital of Lakshadweep is"}
+{"id": "in_state:Puducherry", "prompt": "The capital of Puducherry is"}
+{"id": "jp_prefecture:Hokkaido", "prompt": "The capital of Hokkaido is"}
+{"id": "jp_prefecture:Aomori", "prompt": "The capital of Aomori is"}
+{"id": "jp_prefecture:Iwate", "prompt": "The capital of Iwate is"}
+{"id": "jp_prefecture:Miyagi", "prompt": "The capital of Miyagi is"}
+{"id": "jp_prefecture:Akita", "prompt": "The capital of Akita is"}
+{"id": "jp_prefecture:Yamagata", "prompt": "The capital of Yamagata is"}
+{"id": "jp_prefecture:Fukushima", "prompt": "The capital of Fukushima is"}
+{"id": "jp_prefecture:Ibaraki", "prompt": "The capital of Ibaraki is"}
+{"id": "jp_prefecture:Tochigi", "prompt": "The capital of Tochigi is"}
+{"id": "jp_prefecture:Gunma", "prompt": "The capital of Gunma is"}
+{"id": "jp_prefecture:Saitama", "prompt": "The capital of Saitama is"}
+{"id": "jp_prefecture:Chiba", "prompt": "The capital of Chiba is"}
+{"id": "jp_prefecture:Tokyo", "prompt": "The capital of Tokyo is"}
+{"id": "jp_prefecture:Kanagawa", "prompt": "The capital of Kanagawa is"}
+{"id": "jp_prefecture:Niigata", "prompt": "The capital of Niigata is"}
+{"id": "jp_prefecture:Toyama", "prompt": "The capital of Toyama is"}
+{"id": "jp_prefecture:Ishikawa", "prompt": "The capital of Ishikawa is"}
+{"id": "jp_prefecture:Fukui", "prompt": "The capital of Fukui is"}
+{"id": "jp_prefecture:Yamanashi", "prompt": "The capital of Yamanashi is"}
+{"id": "jp_prefecture:Nagano", "prompt": "The capital of Nagano is"}
+{"id": "jp_prefecture:Gifu", "prompt": "The capital of Gifu is"}
+{"id": "jp_prefecture:Shizuoka", "prompt": "The capital of Shizuoka is"}
+{"id": "jp_prefecture:Aichi", "prompt": "The capital of Aichi is"}
+{"id": "jp_prefecture:Mie", "prompt": "The capital of Mie is"}
+{"id": "jp_prefecture:Shiga", "prompt": "The capital of Shiga is"}
+{"id": "jp_prefecture:Kyoto", "prompt": "The capital of Kyoto is"}
+{"id": "jp_prefecture:Osaka", "prompt": "The capital of Osaka is"}
+{"id": "jp_prefecture:Hyogo", "prompt": "The capital of Hyogo is"}
+{"id": "jp_prefecture:Nara", "prompt": "The capital of Nara is"}
+{"id": "jp_prefecture:Wakayama", "prompt": "The capital of Wakayama is"}
+{"id": "jp_prefecture:Tottori", "prompt": "The capital of Tottori is"}
+{"id": "jp_prefecture:Shimane", "prompt": "The capital of Shimane is"}
+{"id": "jp_prefecture:Okayama", "prompt": "The capital of Okayama is"}
+{"id": "jp_prefecture:Hiroshima", "prompt": "The capital of Hiroshima is"}
+{"id": "jp_prefecture:Yamaguchi", "prompt": "The capital of Yamaguchi is"}
+{"id": "jp_prefecture:Tokushima", "prompt": "The capital of Tokushima is"}
+{"id": "jp_prefecture:Kagawa", "prompt": "The capital of Kagawa is"}
+{"id": "jp_prefecture:Ehime", "prompt": "The capital of Ehime is"}
+{"id": "jp_prefecture:Kochi", "prompt": "The capital of Kochi is"}
+{"id": "jp_prefecture:Fukuoka", "prompt": "The capital of Fukuoka is"}
+{"id": "jp_prefecture:Saga", "prompt": "The capital of Saga is"}
+{"id": "jp_prefecture:Nagasaki", "prompt": "The capital of Nagasaki is"}
+{"id": "jp_prefecture:Kumamoto", "prompt": "The capital of Kumamoto is"}
+{"id": "jp_prefecture:Oita", "prompt": "The capital of Oita is"}
+{"id": "jp_prefecture:Miyazaki", "prompt": "The capital of Miyazaki is"}
+{"id": "jp_prefecture:Kagoshima", "prompt": "The capital of Kagoshima is"}
+{"id": "jp_prefecture:Okinawa", "prompt": "The capital of Okinawa is"}

@@ -1,0 +1,49 @@
+{
+  "campaign_seed": 42,
+  "experiment": "003b",
+  "stage": "dev",
+  "dataset_sha256": "8b5d921ac0ade441be168471480001660fdbf806d160f216f80896b18398c817",
+  "freeze_sha256": "6636e3bbcbf11b5768dfafde60eadeb1291d82e2998bf1562be9fbb8dd6e351b",
+  "freeze_kind": "003b_v1",
+  "source_offset": -5,
+  "target_offset": -13,
+  "scale_convention": "frobenius",
+  "rank_grid": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "map_calibration_n": 300,
+  "calibration_indices_sha256": "df3fd6db356b86102c1615142245e7989f9a4e710b693799c5fb7190fa03ed03",
+  "development_pair_fingerprints_sha256": "c5462d48edb5de759cf93fb89530f93d607def70635a0f1a075dfea7b42fb54a",
+  "n_development_pairs": 173,
+  "model_pins": {
+    "qwen": {
+      "repo": "Qwen/Qwen2.5-1.5B",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+    },
+    "smol": {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B",
+      "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+    }
+  },
+  "models_lock_sha256": "247539d3827a297eaa4520ba13755477e58b4db0ca9167797c67bbfc623a4b5b",
+  "git_head": "c96923d6f61e071d563b1a3a0d558a9ce0fda4aa",
+  "device": "mps",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "limit_seconds": 7087,
+  "approval_bound": {
+    "development_approved": true,
+    "dataset_sha256": "8b5d921ac0ade441be168471480001660fdbf806d160f216f80896b18398c817",
+    "source_offset": -5,
+    "target_offset": -13,
+    "scale_convention": "frobenius",
+    "rank_convention": "map_svd",
+    "retention_fraction": 0.9
+  },
+  "status": "complete",
+  "started_unix": 1796133074.3638709,
+  "cumulative_elapsed_before": 0.0
+}

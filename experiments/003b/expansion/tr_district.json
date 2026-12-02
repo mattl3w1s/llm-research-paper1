@@ -1,0 +1,41 @@
+{
+  "n": 45,
+  "sample": [
+    {
+      "id": "wikidata_tr_district:Q2014028",
+      "subject": "Gerze district",
+      "prompt": "The capital of Gerze district is",
+      "answer": "Gerze",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_tr_district",
+      "source_url": "https://www.wikidata.org/wiki/Q2014028",
+      "capital_qid": "Q49277501",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_tr_district:Q1559296",
+      "subject": "G\u00f6k\u00e7eada district",
+      "prompt": "The capital of G\u00f6k\u00e7eada district is",
+      "answer": "G\u00f6k\u00e7eada",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_tr_district",
+      "source_url": "https://www.wikidata.org/wiki/Q1559296",
+      "capital_qid": "Q49277523",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_tr_district:Q389650",
+      "subject": "Af\u015fin district",
+      "prompt": "The capital of Af\u015fin district is",
+      "answer": "Af\u015fin",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_tr_district",
+      "source_url": "https://www.wikidata.org/wiki/Q389650",
+      "capital_qid": "Q138429385",
+      "expansion": true
+    }
+  ]
+}

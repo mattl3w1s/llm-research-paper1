@@ -1,0 +1,41 @@
+{
+  "n": 7,
+  "sample": [
+    {
+      "id": "wikidata_bg_muni:Q2719438",
+      "subject": "Lukovit Municipality",
+      "prompt": "The capital of Lukovit Municipality is",
+      "answer": "Lukovit",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bg_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q2719438",
+      "capital_qid": "Q405585",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_bg_muni:Q3515689",
+      "subject": "Targovishte Municipality",
+      "prompt": "The capital of Targovishte Municipality is",
+      "answer": "Targovishte",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bg_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q3515689",
+      "capital_qid": "Q185114",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_bg_muni:Q4442915",
+      "subject": "Stolichna Municipality",
+      "prompt": "The capital of Stolichna Municipality is",
+      "answer": "Sofia",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_bg_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q4442915",
+      "capital_qid": "Q472",
+      "expansion": true
+    }
+  ]
+}

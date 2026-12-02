@@ -1,0 +1,41 @@
+{
+  "n": 26,
+  "sample": [
+    {
+      "id": "wikidata_ec_canton:Q29937",
+      "subject": "Aswan Governorate",
+      "prompt": "The capital of Aswan Governorate is",
+      "answer": "Aswan",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ec_canton",
+      "source_url": "https://www.wikidata.org/wiki/Q29937",
+      "capital_qid": "Q29888",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_ec_canton:Q29943",
+      "subject": "Alexandria Governorate",
+      "prompt": "The capital of Alexandria Governorate is",
+      "answer": "Alexandria",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ec_canton",
+      "source_url": "https://www.wikidata.org/wiki/Q29943",
+      "capital_qid": "Q87",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_ec_canton:Q29965",
+      "subject": "Asyut Governorate",
+      "prompt": "The capital of Asyut Governorate is",
+      "answer": "Asyut",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ec_canton",
+      "source_url": "https://www.wikidata.org/wiki/Q29965",
+      "capital_qid": "Q29962",
+      "expansion": true
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "stem": "fig_003c_eligibility_funnel",
+    "pdf": "publication/paper1/figures/fig_003c_eligibility_funnel.pdf",
+    "svg": "publication/paper1/figures/fig_003c_eligibility_funnel.svg",
+    "png": "publication/paper1/figures/fig_003c_eligibility_funnel.png",
+    "caption_ingredients": "003c funnel counts from eligibility.jsonl; darkmem_eligible=1 / 123 screened"
+  },
+  {
+    "stem": "fig_003c_single_observation",
+    "pdf": "publication/paper1/figures/fig_003c_single_observation.pdf",
+    "svg": "publication/paper1/figures/fig_003c_single_observation.svg",
+    "png": "publication/paper1/figures/fig_003c_single_observation.png",
+    "caption_ingredients": "single eligible fact margins; 0/1 recovery; not a population rate"
+  },
+  {
+    "stem": "fig_003a_primary_effects",
+    "pdf": "publication/paper1/figures/fig_003a_primary_effects.pdf",
+    "svg": "publication/paper1/figures/fig_003a_primary_effects.svg",
+    "png": "publication/paper1/figures/fig_003a_primary_effects.png",
+    "caption_ingredients": "003a sealed within/direct/composed/paired with CIs; n_eligible/n_screened; confirmatory cluster-fragile"
+  },
+  {
+    "stem": "fig_003b_rank_curve",
+    "pdf": "publication/paper1/figures/fig_003b_rank_curve.pdf",
+    "svg": "publication/paper1/figures/fig_003b_rank_curve.svg",
+    "png": "publication/paper1/figures/fig_003b_rank_curve.png",
+    "caption_ingredients": "003b full dev rank curve + held-out 299; matched vs common-null; exploratory"
+  },
+  {
+    "stem": "fig_002_causal_contrasts",
+    "pdf": "publication/paper1/figures/fig_002_causal_contrasts.pdf",
+    "svg": "publication/paper1/figures/fig_002_causal_contrasts.svg",
+    "png": "publication/paper1/figures/fig_002_causal_contrasts.png",
+    "caption_ingredients": "002 sealed contrasts vs \u03b40; n_eligible=3769 / 4000 screened"
+  },
+  {
+    "stem": "fig_001_geometry_nmse",
+    "pdf": "publication/paper1/figures/fig_001_geometry_nmse.pdf",
+    "svg": "publication/paper1/figures/fig_001_geometry_nmse.svg",
+    "png": "publication/paper1/figures/fig_001_geometry_nmse.png",
+    "caption_ingredients": "001 exploratory grid + 001b confirmatory \u22129\u2192\u22129 NMSE vs shuffle"
+  }
+]

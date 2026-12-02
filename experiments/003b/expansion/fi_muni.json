@@ -1,0 +1,41 @@
+{
+  "n": 8,
+  "sample": [
+    {
+      "id": "wikidata_fi_muni:Q984936",
+      "subject": "Vaala",
+      "prompt": "The capital of Vaala is",
+      "answer": "Vaala parish village",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_fi_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q984936",
+      "capital_qid": "Q134893217",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_fi_muni:Q1009610",
+      "subject": "Puumala",
+      "prompt": "The capital of Puumala is",
+      "answer": "Puumala parish village",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_fi_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q1009610",
+      "capital_qid": "Q12372959",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_fi_muni:Q51909",
+      "subject": "Ecker\u00f6",
+      "prompt": "The capital of Ecker\u00f6 is",
+      "answer": "Storby",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_fi_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q51909",
+      "capital_qid": "Q915523",
+      "expansion": true
+    }
+  ]
+}

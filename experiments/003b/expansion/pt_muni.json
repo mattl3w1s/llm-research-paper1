@@ -1,0 +1,29 @@
+{
+  "n": 9,
+  "sample": [
+    {
+      "id": "wikidata_pt_muni:Q551639",
+      "subject": "Terras de Bouro",
+      "prompt": "The capital of Terras de Bouro is",
+      "answer": "Vila de Terras de Bouro",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pt_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q551639",
+      "capital_qid": "Q132236698",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_pt_muni:Q565290",
+      "subject": "Vila Franca do Campo",
+      "prompt": "The capital of Vila Franca do Campo is",
+      "answer": "Vila Franca do Campo (town)",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pt_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q565290",
+      "capital_qid": "Q33511826",
+      "expansion": true
+    }
+  ]
+}

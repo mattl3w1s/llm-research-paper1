@@ -1,0 +1,41 @@
+{
+  "n": 467,
+  "sample": [
+    {
+      "id": "wikidata_fr_arr:Q2863736",
+      "subject": "arrondissement of Br\u00eame",
+      "prompt": "The capital of arrondissement of Br\u00eame is",
+      "answer": "Bremen",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_fr_arr",
+      "source_url": "https://www.wikidata.org/wiki/Q2863736",
+      "capital_qid": "Q24879",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_fr_arr:Q2863739",
+      "subject": "arrondissement of Cassel",
+      "prompt": "The capital of arrondissement of Cassel is",
+      "answer": "Cassel",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_fr_arr",
+      "source_url": "https://www.wikidata.org/wiki/Q2863739",
+      "capital_qid": "Q11160",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_fr_arr:Q2863742",
+      "subject": "arrondissement of Castelnaudary",
+      "prompt": "The capital of arrondissement of Castelnaudary is",
+      "answer": "Castelnaudary",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_fr_arr",
+      "source_url": "https://www.wikidata.org/wiki/Q2863742",
+      "capital_qid": "Q193861",
+      "expansion": true
+    }
+  ]
+}

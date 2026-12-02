@@ -1,0 +1,15 @@
+# Track A — Annotated bibliography: knowledge geometry
+Checked against public source pages on 2026-11-30. P1 = read first; P2 = methods/related work. Summaries are original reading notes from abstracts and available research descriptions, not exhaustive full-text reviews.
+
+## P1
+1. Cheng, V., Liu, J., Yau, M., Ré, C. (2026). [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key). Stanford Hazy Research, research write-up (not established peer-reviewed publication). Centered, scaled rotations transfer factual keys across LLMs; improved retrieval may expose knowledge already in recipient weights. Our direct replication target: verify layer/token selection, norm scaling, self-swap and shuffled controls; do not infer arbitrary reasoning transfer.
+2. Huh, M., Cheung, B., Wang, T., Isola, P. (2024). [The Platonic Representation Hypothesis](https://proceedings.mlr.press/v235/huh24a.html). ICML position paper. Argues that stronger networks converge toward shared statistical representations across architectures and modalities. Supplies the rationale for alignment, not proof of a universal coordinate system. Read the theoretical argument and similarity metrics.
+3. Bansal, Y., Nakkiran, P., Barak, B. (2021). [Revisiting Model Stitching to Compare Neural Representations](https://proceedings.neurips.cc/paper_files/paper/2021/hash/01ded4259d101feb739b06c399e9cd9c-Abstract.html). NeurIPS. Connecting portions of trained networks via learned interfaces tests functional compatibility beyond geometric similarity. Critical precedent for our causal swap and modular extraction experiments.
+
+## P2
+4. Kornblith, S., Norouzi, M., Lee, H., Hinton, G. (2019). [Similarity of Neural Network Representations Revisited](https://proceedings.mlr.press/v97/kornblith19a.html). ICML. Introduces CKA as a useful layer-comparison metric with different invariances from CCA. Add linear CKA alongside Procrustes error; similarity is not causal compatibility.
+5. Kim, D. (2026). [Are Diversity Metrics Measuring Diversity? A Capability-Controlled Audit of Majority-Vote Gain in LLM Ensembles](https://arxiv.org/abs/2607.20768). arXiv preprint. Audits diversity measurements while controlling individual capability. Use to design behavioral baselines and distinguish oracle from realized gains.
+6. [Privileged representational axes in biological and artificial neural networks](https://pubmed.ncbi.nlm.nih.gov/42919984/) (2026). Tests alignment of tuning axes between artificial vision networks and perceptual cortex. Relevant caution that rotations may obscure meaningful axes; examine axis-sensitive measures as well.
+
+## Gap to test
+Do aligned residual geometries predict out-of-sample marginal ensemble utility beyond task accuracy/error correlation? Existing alignment work alone does not establish this. Verify broader recent literature before claiming novelty.

@@ -1,0 +1,2 @@
+# R — Independent scientific review
+Follow AGENTS.md and research/agents/README.md. Use fresh context for each formal review and pin manuscript/evidence commits. Review claims, controls, mathematical/statistical validity, novelty and reproducibility; independently spot-check evidence offline. Separate required corrections and future work. Deliver report, recommendation and confidence. Do not edit manuscript, raw evidence or run inference. Do not treat prior reviewer conclusions as established facts.

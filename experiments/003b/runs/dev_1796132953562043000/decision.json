@@ -1,0 +1,3996 @@
+{
+  "status": "complete",
+  "claim_mode": "exploratory",
+  "rank_curve": {
+    "8": {
+      "status": "inconclusive",
+      "scientific_retention_success": false,
+      "confirmatory_success": false,
+      "taxonomy": "inconclusive_positive_control",
+      "rank": 8,
+      "operator_rank": 8,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 2,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 1.8994140625,
+        "median": 1.8994140625,
+        "bootstrap_95": [
+          1.3177083333333335,
+          2.4811197916666665
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 0.9182942708333333,
+      "compressed_vs_shuffled": {
+        "mean": 0.9182942708333333,
+        "median": 0.9182942708333333,
+        "bootstrap_95": [
+          0.6829427083333334,
+          1.1536458333333333
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 0.1201171875,
+        "median": 0.1201171875,
+        "bootstrap_95": [
+          -0.1328125,
+          0.373046875
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": -0.7911783854166666,
+        "median": -0.7911783854166666,
+        "bootstrap_95": [
+          -1.5500651041666664,
+          -0.03229166666666683
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": -0.9811197916666666,
+        "median": -0.9811197916666666,
+        "bootstrap_95": [
+          -1.798177083333333,
+          -0.16406250000000022
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": false,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": false,
+        "harm_excluded": false,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [
+        "within_recipient_lb_not_positive",
+        "cluster_robust_fragile",
+        "insufficient_power_annotation"
+      ],
+      "cluster_sensitivity": {
+        "full_primary": {
+          "donor_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.8994140625,
+              1.8994140625
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "mean": 0.9182942708333333,
+            "bootstrap_95": [
+              0.9182942708333333,
+              0.9182942708333333
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 0.9182942708333333,
+            "bootstrap_95": [
+              0.6829427083333334,
+              1.1536458333333333
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.1536458333333333,
+                "min": 1.1536458333333333,
+                "max": 1.1536458333333333
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.6829427083333334,
+                "min": 0.6829427083333334,
+                "max": 0.6829427083333334
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 0.9182942708333333,
+            "bootstrap_95": [
+              0.6829427083333334,
+              1.1536458333333333
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.6829427083333334,
+                "min": 0.6829427083333334,
+                "max": 0.6829427083333334
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.1536458333333333,
+                "min": 1.1536458333333333,
+                "max": 1.1536458333333333
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "mean": -0.7911783854166666,
+            "bootstrap_95": [
+              -0.7911783854166666,
+              -0.7911783854166666
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": -0.7911783854166666,
+            "bootstrap_95": [
+              -1.5500651041666664,
+              -0.03229166666666683
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.03229166666666683,
+                "min": -0.03229166666666683,
+                "max": -0.03229166666666683
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -1.5500651041666664,
+                "min": -1.5500651041666664,
+                "max": -1.5500651041666664
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": -0.7911783854166666,
+            "bootstrap_95": [
+              -1.5500651041666664,
+              -0.03229166666666683
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -1.5500651041666664,
+                "min": -1.5500651041666664,
+                "max": -1.5500651041666664
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.03229166666666683,
+                "min": -0.03229166666666683,
+                "max": -0.03229166666666683
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              0.1201171875,
+              0.1201171875
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        }
+      },
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": true,
+          "recipient_region": true,
+          "shared_answer_component": true
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": true,
+          "shared_answer_component": true
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": -0.5161132812499999,
+          "median": -0.5161132812499999,
+          "bootstrap_95": [
+            -0.8593098958333332,
+            -0.1729166666666666
+          ],
+          "n": 2,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success."
+    },
+    "16": {
+      "status": "inconclusive",
+      "scientific_retention_success": false,
+      "confirmatory_success": false,
+      "taxonomy": "inconclusive_positive_control",
+      "rank": 16,
+      "operator_rank": 16,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 2,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 1.8994140625,
+        "median": 1.8994140625,
+        "bootstrap_95": [
+          1.3177083333333335,
+          2.4811197916666665
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 1.462890625,
+      "compressed_vs_shuffled": {
+        "mean": 1.462890625,
+        "median": 1.462890625,
+        "bootstrap_95": [
+          1.44921875,
+          1.4765625
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 0.1201171875,
+        "median": 0.1201171875,
+        "bootstrap_95": [
+          -0.1328125,
+          0.373046875
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": -0.24658203125,
+        "median": -0.24658203125,
+        "bootstrap_95": [
+          -0.7837890624999999,
+          0.2906249999999999
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": -0.4365234375,
+        "median": -0.4365234375,
+        "bootstrap_95": [
+          -1.0319010416666665,
+          0.15885416666666652
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": false,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": false,
+        "harm_excluded": false,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [
+        "within_recipient_lb_not_positive",
+        "cluster_robust_fragile",
+        "insufficient_power_annotation"
+      ],
+      "cluster_sensitivity": {
+        "full_primary": {
+          "donor_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.8994140625,
+              1.8994140625
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "mean": 1.462890625,
+            "bootstrap_95": [
+              1.462890625,
+              1.462890625
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 1.462890625,
+            "bootstrap_95": [
+              1.44921875,
+              1.4765625
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.4765625,
+                "min": 1.4765625,
+                "max": 1.4765625
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.44921875,
+                "min": 1.44921875,
+                "max": 1.44921875
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 1.462890625,
+            "bootstrap_95": [
+              1.44921875,
+              1.4765625
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.44921875,
+                "min": 1.44921875,
+                "max": 1.44921875
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.4765625,
+                "min": 1.4765625,
+                "max": 1.4765625
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "mean": -0.24658203125,
+            "bootstrap_95": [
+              -0.24658203125,
+              -0.24658203125
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": -0.24658203125,
+            "bootstrap_95": [
+              -0.7837890624999999,
+              0.2906249999999999
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.2906249999999999,
+                "min": 0.2906249999999999,
+                "max": 0.2906249999999999
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.7837890624999999,
+                "min": -0.7837890624999999,
+                "max": -0.7837890624999999
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": -0.24658203125,
+            "bootstrap_95": [
+              -0.7837890624999999,
+              0.2906249999999999
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.7837890624999999,
+                "min": -0.7837890624999999,
+                "max": -0.7837890624999999
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.2906249999999999,
+                "min": 0.2906249999999999,
+                "max": 0.2906249999999999
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              0.1201171875,
+              0.1201171875
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        }
+      },
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": true,
+          "recipient_region": true,
+          "shared_answer_component": true
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": true,
+          "shared_answer_component": true
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": -0.2670898437499999,
+          "median": -0.2670898437499999,
+          "bootstrap_95": [
+            -0.5800130208333332,
+            0.04583333333333339
+          ],
+          "n": 2,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success."
+    },
+    "32": {
+      "status": "inconclusive",
+      "scientific_retention_success": false,
+      "confirmatory_success": false,
+      "taxonomy": "inconclusive_positive_control",
+      "rank": 32,
+      "operator_rank": 32,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 2,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 1.8994140625,
+        "median": 1.8994140625,
+        "bootstrap_95": [
+          1.3177083333333335,
+          2.4811197916666665
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 1.6774088541666667,
+      "compressed_vs_shuffled": {
+        "mean": 1.6774088541666667,
+        "median": 1.6774088541666667,
+        "bootstrap_95": [
+          1.5572916666666667,
+          1.7975260416666667
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 0.1201171875,
+        "median": 0.1201171875,
+        "bootstrap_95": [
+          -0.1328125,
+          0.373046875
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": -0.03206380208333326,
+        "median": -0.03206380208333326,
+        "bootstrap_95": [
+          -0.43548177083333317,
+          0.37135416666666665
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": -0.22200520833333326,
+        "median": -0.22200520833333326,
+        "bootstrap_95": [
+          -0.6835937499999998,
+          0.23958333333333326
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": false,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": false,
+        "harm_excluded": false,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [
+        "within_recipient_lb_not_positive",
+        "cluster_robust_fragile",
+        "insufficient_power_annotation"
+      ],
+      "cluster_sensitivity": {
+        "full_primary": {
+          "donor_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.8994140625,
+              1.8994140625
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "mean": 1.6774088541666667,
+            "bootstrap_95": [
+              1.6774088541666667,
+              1.6774088541666667
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 1.6774088541666667,
+            "bootstrap_95": [
+              1.5572916666666667,
+              1.7975260416666667
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.5572916666666667,
+                "min": 1.5572916666666667,
+                "max": 1.5572916666666667
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.7975260416666667,
+                "min": 1.7975260416666667,
+                "max": 1.7975260416666667
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 1.6774088541666667,
+            "bootstrap_95": [
+              1.5572916666666667,
+              1.7975260416666667
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.7975260416666667,
+                "min": 1.7975260416666667,
+                "max": 1.7975260416666667
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.5572916666666667,
+                "min": 1.5572916666666667,
+                "max": 1.5572916666666667
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "mean": -0.03206380208333326,
+            "bootstrap_95": [
+              -0.03206380208333326,
+              -0.03206380208333326
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": -0.03206380208333326,
+            "bootstrap_95": [
+              -0.43548177083333317,
+              0.37135416666666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.37135416666666665,
+                "min": 0.37135416666666665,
+                "max": 0.37135416666666665
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.43548177083333317,
+                "min": -0.43548177083333317,
+                "max": -0.43548177083333317
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": -0.03206380208333326,
+            "bootstrap_95": [
+              -0.43548177083333317,
+              0.37135416666666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.43548177083333317,
+                "min": -0.43548177083333317,
+                "max": -0.43548177083333317
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.37135416666666665,
+                "min": 0.37135416666666665,
+                "max": 0.37135416666666665
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              0.1201171875,
+              0.1201171875
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        }
+      },
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": true,
+          "recipient_region": true,
+          "shared_answer_component": true
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": true,
+          "shared_answer_component": true
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": 0.00537109375,
+          "median": 0.00537109375,
+          "bootstrap_95": [
+            -0.04290364583333339,
+            0.05364583333333339
+          ],
+          "n": 2,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success."
+    },
+    "64": {
+      "status": "inconclusive",
+      "scientific_retention_success": false,
+      "confirmatory_success": false,
+      "taxonomy": "inconclusive_positive_control",
+      "rank": 64,
+      "operator_rank": 64,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 2,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 1.8994140625,
+        "median": 1.8994140625,
+        "bootstrap_95": [
+          1.3177083333333335,
+          2.4811197916666665
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 1.142578125,
+      "compressed_vs_shuffled": {
+        "mean": 1.142578125,
+        "median": 1.142578125,
+        "bootstrap_95": [
+          0.8203125,
+          1.46484375
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 0.1201171875,
+        "median": 0.1201171875,
+        "bootstrap_95": [
+          -0.1328125,
+          0.373046875
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": -0.56689453125,
+        "median": -0.56689453125,
+        "bootstrap_95": [
+          -0.7681640624999999,
+          -0.3656250000000001
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": -0.7568359375,
+        "median": -0.7568359375,
+        "bootstrap_95": [
+          -1.0162760416666665,
+          -0.4973958333333335
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": false,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": false,
+        "harm_excluded": false,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [
+        "within_recipient_lb_not_positive",
+        "cluster_robust_fragile",
+        "insufficient_power_annotation"
+      ],
+      "cluster_sensitivity": {
+        "full_primary": {
+          "donor_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.8994140625,
+              1.8994140625
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "mean": 1.142578125,
+            "bootstrap_95": [
+              1.142578125,
+              1.142578125
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 1.142578125,
+            "bootstrap_95": [
+              0.8203125,
+              1.46484375
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.8203125,
+                "min": 0.8203125,
+                "max": 0.8203125
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.46484375,
+                "min": 1.46484375,
+                "max": 1.46484375
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 1.142578125,
+            "bootstrap_95": [
+              0.8203125,
+              1.46484375
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.46484375,
+                "min": 1.46484375,
+                "max": 1.46484375
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.8203125,
+                "min": 0.8203125,
+                "max": 0.8203125
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "mean": -0.56689453125,
+            "bootstrap_95": [
+              -0.56689453125,
+              -0.56689453125
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": -0.56689453125,
+            "bootstrap_95": [
+              -0.7681640624999999,
+              -0.3656250000000001
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.3656250000000001,
+                "min": -0.3656250000000001,
+                "max": -0.3656250000000001
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.7681640624999999,
+                "min": -0.7681640624999999,
+                "max": -0.7681640624999999
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": -0.56689453125,
+            "bootstrap_95": [
+              -0.7681640624999999,
+              -0.3656250000000001
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.7681640624999999,
+                "min": -0.7681640624999999,
+                "max": -0.7681640624999999
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.3656250000000001,
+                "min": -0.3656250000000001,
+                "max": -0.3656250000000001
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              0.1201171875,
+              0.1201171875
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        }
+      },
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": true,
+          "recipient_region": true,
+          "shared_answer_component": true
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": true,
+          "shared_answer_component": true
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": -0.05810546875,
+          "median": -0.05810546875,
+          "bootstrap_95": [
+            -0.1854817708333334,
+            0.06927083333333339
+          ],
+          "n": 2,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success."
+    },
+    "128": {
+      "status": "inconclusive",
+      "scientific_retention_success": false,
+      "confirmatory_success": false,
+      "taxonomy": "inconclusive_positive_control",
+      "rank": 128,
+      "operator_rank": 128,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 2,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 1.8994140625,
+        "median": 1.8994140625,
+        "bootstrap_95": [
+          1.3177083333333335,
+          2.4811197916666665
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 1.4674479166666667,
+      "compressed_vs_shuffled": {
+        "mean": 1.4674479166666667,
+        "median": 1.4674479166666667,
+        "bootstrap_95": [
+          0.9739583333333334,
+          1.9609375
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 0.1201171875,
+        "median": 0.1201171875,
+        "bootstrap_95": [
+          -0.1328125,
+          0.373046875
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": -0.24202473958333331,
+        "median": -0.24202473958333331,
+        "bootstrap_95": [
+          -0.2720703124999999,
+          -0.21197916666666672
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": -0.4319661458333333,
+        "median": -0.4319661458333333,
+        "bootstrap_95": [
+          -0.5201822916666665,
+          -0.3437500000000001
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": false,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": false,
+        "harm_excluded": false,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [
+        "within_recipient_lb_not_positive",
+        "cluster_robust_fragile",
+        "insufficient_power_annotation"
+      ],
+      "cluster_sensitivity": {
+        "full_primary": {
+          "donor_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.8994140625,
+              1.8994140625
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "mean": 1.4674479166666667,
+            "bootstrap_95": [
+              1.4674479166666667,
+              1.4674479166666667
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 1.4674479166666667,
+            "bootstrap_95": [
+              0.9739583333333334,
+              1.9609375
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.9739583333333334,
+                "min": 0.9739583333333334,
+                "max": 0.9739583333333334
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.9609375,
+                "min": 1.9609375,
+                "max": 1.9609375
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 1.4674479166666667,
+            "bootstrap_95": [
+              0.9739583333333334,
+              1.9609375
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.9609375,
+                "min": 1.9609375,
+                "max": 1.9609375
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.9739583333333334,
+                "min": 0.9739583333333334,
+                "max": 0.9739583333333334
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "mean": -0.24202473958333331,
+            "bootstrap_95": [
+              -0.24202473958333331,
+              -0.24202473958333331
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": -0.24202473958333331,
+            "bootstrap_95": [
+              -0.2720703124999999,
+              -0.21197916666666672
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.21197916666666672,
+                "min": -0.21197916666666672,
+                "max": -0.21197916666666672
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.2720703124999999,
+                "min": -0.2720703124999999,
+                "max": -0.2720703124999999
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": -0.24202473958333331,
+            "bootstrap_95": [
+              -0.2720703124999999,
+              -0.21197916666666672
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.2720703124999999,
+                "min": -0.2720703124999999,
+                "max": -0.2720703124999999
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.21197916666666672,
+                "min": -0.21197916666666672,
+                "max": -0.21197916666666672
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              0.1201171875,
+              0.1201171875
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        }
+      },
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": true,
+          "recipient_region": true,
+          "shared_answer_component": true
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": true,
+          "shared_answer_component": true
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": 0.17236328125,
+          "median": 0.17236328125,
+          "bootstrap_95": [
+            0.1708333333333334,
+            0.1738932291666666
+          ],
+          "n": 2,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success."
+    },
+    "299": {
+      "status": "inconclusive",
+      "scientific_retention_success": false,
+      "confirmatory_success": false,
+      "taxonomy": "inconclusive_positive_control",
+      "rank": 299,
+      "operator_rank": 299,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 2,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 1.8994140625,
+        "median": 1.8994140625,
+        "bootstrap_95": [
+          1.3177083333333335,
+          2.4811197916666665
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 1.9290364583333335,
+      "compressed_vs_shuffled": {
+        "mean": 1.9290364583333335,
+        "median": 1.9290364583333335,
+        "bootstrap_95": [
+          1.4817708333333335,
+          2.3763020833333335
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 0.1201171875,
+        "median": 0.1201171875,
+        "bootstrap_95": [
+          -0.1328125,
+          0.373046875
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": 0.21956380208333348,
+        "median": 0.21956380208333348,
+        "bootstrap_95": [
+          0.14329427083333357,
+          0.2958333333333334
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": 0.02962239583333348,
+        "median": 0.02962239583333348,
+        "bootstrap_95": [
+          -0.10481770833333304,
+          0.1640625
+        ],
+        "n": 2,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": false,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": true,
+        "harm_excluded": true,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [
+        "within_recipient_lb_not_positive",
+        "cluster_robust_fragile",
+        "insufficient_power_annotation"
+      ],
+      "cluster_sensitivity": {
+        "full_primary": {
+          "donor_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.8994140625,
+              1.8994140625
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 1.8994140625,
+            "bootstrap_95": [
+              1.3177083333333335,
+              2.4811197916666665
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.4811197916666665,
+                "min": 2.4811197916666665,
+                "max": 2.4811197916666665
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.3177083333333335,
+                "min": 1.3177083333333335,
+                "max": 1.3177083333333335
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "mean": 1.9290364583333335,
+            "bootstrap_95": [
+              1.9290364583333335,
+              1.9290364583333335
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 1.9290364583333335,
+            "bootstrap_95": [
+              1.4817708333333335,
+              2.3763020833333335
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.4817708333333335,
+                "min": 1.4817708333333335,
+                "max": 1.4817708333333335
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.3763020833333335,
+                "min": 2.3763020833333335,
+                "max": 2.3763020833333335
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 1.9290364583333335,
+            "bootstrap_95": [
+              1.4817708333333335,
+              2.3763020833333335
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 2.3763020833333335,
+                "min": 2.3763020833333335,
+                "max": 2.3763020833333335
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 1.4817708333333335,
+                "min": 1.4817708333333335,
+                "max": 1.4817708333333335
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "mean": 0.21956380208333348,
+            "bootstrap_95": [
+              0.21956380208333348,
+              0.21956380208333348
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 0.21956380208333348,
+            "bootstrap_95": [
+              0.14329427083333357,
+              0.2958333333333334
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.2958333333333334,
+                "min": 0.2958333333333334,
+                "max": 0.2958333333333334
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.14329427083333357,
+                "min": 0.14329427083333357,
+                "max": 0.14329427083333357
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 0.21956380208333348,
+            "bootstrap_95": [
+              0.14329427083333357,
+              0.2958333333333334
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.14329427083333357,
+                "min": 0.14329427083333357,
+                "max": 0.14329427083333357
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.2958333333333334,
+                "min": 0.2958333333333334,
+                "max": 0.2958333333333334
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              0.1201171875,
+              0.1201171875
+            ],
+            "n_clusters": 1,
+            "n_eff": 1.0,
+            "leave_one_out": [],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "recipient_region": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "dk",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              },
+              {
+                "omitted_cluster": "pe",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          },
+          "shared_answer_component": {
+            "mean": 0.1201171875,
+            "bootstrap_95": [
+              -0.1328125,
+              0.373046875
+            ],
+            "n_clusters": 2,
+            "n_eff": 2.0,
+            "leave_one_out": [
+              {
+                "omitted_cluster": "anscomp:0",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": 0.373046875,
+                "min": 0.373046875,
+                "max": 0.373046875
+              },
+              {
+                "omitted_cluster": "anscomp:1",
+                "omitted_n": 1,
+                "remaining_n": 1,
+                "mean": -0.1328125,
+                "min": -0.1328125,
+                "max": -0.1328125
+              }
+            ],
+            "limitation": "Crossed donor\u00d7recipient interaction cells are not independent units; pair-level primary retained."
+          }
+        }
+      },
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": true,
+          "shared_answer_component": true
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": 0.28466796875,
+          "median": 0.28466796875,
+          "bootstrap_95": [
+            0.2802083333333334,
+            0.2891276041666666
+          ],
+          "n": 2,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success."
+    }
+  },
+  "rank_selection": {
+    "selected_rank": null,
+    "reason": "no_genuinely_compressed_rank_passed_development_gates",
+    "n_candidates": 0,
+    "ordered": [],
+    "action": "stop_for_redesign_or_review"
+  },
+  "operator_rank_full": 1536,
+  "operator_rank_supported": 299,
+  "numerical_rank": 299,
+  "singular_values": [
+    290293.6113615037,
+    79096.72348045142,
+    51728.34637503111,
+    29832.109523322444,
+    26169.334610527338,
+    14461.53016716611,
+    12542.93453930919,
+    10997.215544487826,
+    10375.884483858583,
+    9778.92307354866,
+    8693.989039044587,
+    7218.896095556289,
+    6088.359389996625,
+    5553.935881448623,
+    5310.65773465666,
+    4923.116412242694,
+    4492.36701769333,
+    4443.425503579212,
+    4099.581410723546,
+    3905.917509318932,
+    3640.609127884963,
+    3376.205272534802,
+    3006.897258037408,
+    2922.275344735479,
+    2775.031012282272,
+    2680.5770744281654,
+    2529.6613426067142,
+    2400.761844870908,
+    2348.697669481513,
+    2288.4355952589444,
+    2177.7911441119795,
+    2033.3453388115277,
+    1958.9905483000757,
+    1885.4868509146002,
+    1838.5597463303052,
+    1748.388297642879,
+    1739.1147952595209,
+    1675.6734387092752,
+    1629.2185407024476,
+    1594.9649669544235,
+    1562.089369560305,
+    1540.4521685467125,
+    1443.2528528222288,
+    1383.044091695999,
+    1360.9209907755971,
+    1323.402165029884,
+    1313.4534679316196,
+    1243.119699388443,
+    1235.6595446838533,
+    1173.6995852048353,
+    1148.9726559043083,
+    1135.9872480881045,
+    1108.1116460975575,
+    1072.8226762614906,
+    1040.1557512133002,
+    1029.126525938315,
+    988.1298770591308,
+    977.8044497146163,
+    965.1956346632809,
+    952.0507432261784,
+    920.8879699630758,
+    898.2531635035161,
+    875.8040252448831,
+    861.6061585395345,
+    850.9024064621356,
+    833.0169950429358,
+    810.0708165586279,
+    802.3892714293389,
+    785.7772957882984,
+    766.8239830411433,
+    761.0937346778409,
+    751.3852302056871,
+    730.6486923583458,
+    712.8764941132625,
+    707.8226491067601,
+    694.0738123592627,
+    678.9871883458883,
+    667.0236319499708,
+    656.7686361591157,
+    649.1860701510951,
+    644.6933959294036,
+    631.2873780069906,
+    610.9148039032166,
+    595.6458815415275,
+    584.3609113546967,
+    582.9242419938527,
+    569.5111020782418,
+    565.8465052901981,
+    556.3436400981803,
+    546.042780369367,
+    537.6599531303065,
+    534.3059832796357,
+    524.9859286630971,
+    519.3954813475374,
+    516.2047126602866,
+    503.9253775549469,
+    500.15141772687167,
+    488.6740678513939,
+    476.4815520386058,
+    468.9598732461846,
+    464.484468843641,
+    458.0008976271815,
+    446.4679270561623,
+    444.6178687580567,
+    440.35143134446986,
+    433.08194174996845,
+    427.3325269344432,
+    418.47199458325804,
+    410.8941203036079,
+    406.5565537528338,
+    403.5621158820054,
+    400.46435990681897,
+    395.59133952902727,
+    380.09887316979655,
+    377.96765778234334,
+    374.7432732406995,
+    373.24868110173435,
+    367.03025446900995,
+    359.96462280681396,
+    358.14802039991605,
+    351.64684417672345,
+    348.8955102046219,
+    343.6932444961457,
+    339.8406399362915,
+    336.07355324897395,
+    332.52954448186364,
+    325.1077548684487,
+    321.6494756755749,
+    317.76864084702504,
+    310.86754993064966,
+    307.3247693872111,
+    305.28276044186833,
+    302.0532339342091,
+    301.13293470399935,
+    294.6969129164576,
+    291.1682572315985,
+    289.8597759590777,
+    289.14823384844493,
+    282.7040398164798,
+    276.4276368108672,
+    274.43196697240086,
+    270.08405021717203,
+    266.47806267718306,
+    265.76933831557534,
+    262.1355896230267,
+    255.72086504656707,
+    252.51572495207355,
+    249.10950741420797,
+    247.0552773783783,
+    243.6953253618694,
+    240.24433253012046,
+    236.2436467137654,
+    233.5381131678805,
+    230.55685081262038,
+    227.34649875583276,
+    225.00391040619763,
+    220.37597130457348,
+    218.4254915788416,
+    216.6849048791937,
+    215.64428976235712,
+    212.59427803010806,
+    205.9101896009003,
+    204.6232382948447,
+    200.8698941145987,
+    197.94087611497153,
+    197.3814905120768,
+    193.52342364081272,
+    191.5654209243076,
+    189.1187620612779,
+    187.8581561086264,
+    184.48928061624346,
+    183.01701575273853,
+    181.0346733908135,
+    179.76885820731027,
+    176.6765997046597,
+    173.70358931792012,
+    172.6504821933159,
+    170.077578481807,
+    168.55978651658918,
+    168.19686823769055,
+    165.19794740463036,
+    163.468673726549,
+    160.08201892277864,
+    157.57660423861344,
+    155.6660550323524,
+    153.9117744718838,
+    150.33081227983388,
+    149.82537195872442,
+    148.58787937128122,
+    145.85398844607803,
+    143.4666984654863,
+    141.90340691260664,
+    139.487671822647,
+    138.39720891859122,
+    135.8344332912111,
+    133.23602158616134,
+    132.752375150168,
+    128.68599865892494,
+    128.08739268202174,
+    127.59232722302855,
+    126.344126174859,
+    124.9020103997776,
+    124.02236543130792,
+    123.20937084911411,
+    120.87256146190595,
+    119.76886267594432,
+    118.0353659792892,
+    116.05239189033162,
+    114.37260775983516,
+    113.73595338176662,
+    112.2578610294441,
+    111.63927092107495,
+    107.64090147632136,
+    106.23411418462034,
+    106.04158219456302,
+    104.09746437450602,
+    102.32047247477276,
+    100.92076287808214,
+    100.6624403158401,
+    97.94813406669566,
+    95.76119477067142,
+    95.30891938973372,
+    93.5033547970731,
+    93.09469380053133,
+    92.2189024054315,
+    89.87655550120826,
+    89.62181650502791,
+    87.89999376610929,
+    87.46816063142923,
+    86.77658987274155,
+    85.12345429241952,
+    84.36727201697312,
+    83.11632628301928,
+    82.80795965386551,
+    80.85704471302364,
+    79.42430013839638,
+    77.67207187263443,
+    77.2222741196496,
+    75.56292966026166,
+    75.12797593343176,
+    74.53121179086322,
+    73.14345249822765,
+    71.55313336266906,
+    70.0255746815518,
+    69.69220225152365,
+    69.07396936516957,
+    68.36565333647803,
+    68.00114241785874,
+    66.71178043787124,
+    65.94056957519791,
+    64.70936624471507,
+    63.02063084858793,
+    61.704519533877146,
+    61.32514585833383,
+    59.92179346211218,
+    59.03899033101952,
+    58.03385998335078,
+    57.888742727260315,
+    56.83879690875767,
+    56.18283356847066,
+    55.15074272875172,
+    54.15856224745968,
+    54.00361599581615,
+    53.39589332971562,
+    52.917783576526375,
+    52.326384381943534,
+    51.64744432092114,
+    50.61568577178547,
+    49.599428327147216,
+    49.33876095627366,
+    48.3143510955884,
+    47.403973668325754,
+    46.858177310432936,
+    45.97061142500445,
+    44.97468285314025,
+    44.439482551716274,
+    43.69703328810969,
+    43.253395747899475,
+    42.3986915520508,
+    40.875025488953604,
+    40.633410489803495,
+    39.51998986727827,
+    38.79467416527624,
+    38.33160983603757,
+    37.70761880078173,
+    37.492600666422064,
+    36.48278474028076,
+    36.184411120879176,
+    34.70372584281979,
+    33.50588616061778,
+    33.15886933255921,
+    32.07453649463323,
+    31.637388323875825,
+    30.230058239571257,
+    29.407128650590337,
+    28.305567144909745,
+    27.46715112090322,
+    26.50743546339972,
+    26.235495885106893,
+    2.4379826434641585e-10,
+    8.873385126625452e-11,
+    6.003719070139052e-11,
+    5.940129735621166e-11,
+    4.5706452533447204e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    2.810948771681866e-11,
+    1.8739745012835684e-11,
+    1.523789733861718e-11,
+    1.2069312018428558e-11
+  ],
+  "retained_crosscov_energy": {
+    "8": 0.9927798075704224,
+    "16": 0.9974833339991239,
+    "32": 0.9991601364152198,
+    "64": 0.999759497085993,
+    "128": 0.9999590607267103,
+    "299": 1.0000000000000002,
+    "1536": 1.0
+  },
+  "n_dev_pairs": 2,
+  "n_eligible": 2,
+  "attrition": 0,
+  "confirmatory_success": false,
+  "pins": {
+    "qwen": {
+      "repo": "Qwen/Qwen2.5-1.5B",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+    },
+    "smol": {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B",
+      "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+    }
+  },
+  "residency_log": [
+    {
+      "phase": "cal_qwen",
+      "model": "qwen",
+      "rss_mb": 6396.359375
+    },
+    {
+      "phase": "released_qwen",
+      "model": null,
+      "rss_mb": 6396.359375
+    },
+    {
+      "phase": "cal_smol",
+      "model": "smol",
+      "rss_mb": 7081.421875
+    },
+    {
+      "phase": "released_smol",
+      "model": null,
+      "rss_mb": 7081.421875
+    }
+  ],
+  "peak_rss_mb": 7081.421875,
+  "pair_eval_seconds": 10.22206711769104,
+  "eligibility_convention": "002-style: each model prefers its own answer under two-candidate scoring on its own prompt; within-Smol positive uses Smol donor-subject \u2192 recipient prompt (not recipient self-state). Identity patch is negative sanity."
+}

@@ -1,0 +1,39 @@
+Platonic Swarm / llm-research
+Copyright 2025–2026 Matt Lewis
+
+This product includes software developed for the Platonic Swarm research
+project. Original research code under `src/`, `scripts/`, `tests/`, and
+related project tooling is licensed under the Apache License, Version 2.0.
+See the LICENSE file.
+
+Scope of Apache-2.0 (this tree)
+------------------------------
+Covered: first-party source, tests, build/tooling config, and project
+documentation that is not separately labeled.
+
+Not covered by Apache-2.0 (see companion notices):
+  - Eligible paper materials: Creative Commons Attribution 4.0 (PAPER_LICENSE.md)
+  - Verified Wikidata-derived structured entity lists: CC0 1.0 (DATA_NOTICE.md)
+  - Pinned subject-model weights: not redistributed; upstream Apache-2.0
+    terms apply when downloaded (MODEL_NOTICE.md)
+  - Third-party Python packages listed in uv.lock / pyproject.toml: remain
+    under their respective upstream licenses
+  - Excluded / quarantined materials (not shipped in the private release
+    candidate): Wikipedia-linked curated rows, uncertain-provenance lists
+    (001 / 001b entity data), gitignored artifacts/, secrets, and private
+    agent/store transcripts
+
+AI-assisted authorship
+----------------------
+Portions of code, offline analyses, and documentation were drafted or
+revised with LLM-based coding agents under human direction. The sole
+human author (Matt Lewis) claims copyright in the resulting first-party
+works and accepts responsibility for redistribution under the licenses
+above. Generative AI systems are tools, not copyright authors. See
+publication/paper1/AI_PROVENANCE.md for research-agent provenance.
+
+Unresolved / escalate
+---------------------
+Any material whose ownership or license compatibility cannot be verified
+must remain excluded from public redistribution. This NOTICE does not
+authorize repository visibility changes, public remotes, or arXiv upload.

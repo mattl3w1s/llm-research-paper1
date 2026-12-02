@@ -1,0 +1,41 @@
+{
+  "n": 294,
+  "sample": [
+    {
+      "id": "wikidata_nl_admin:Q798",
+      "subject": "Assen",
+      "prompt": "The capital of Assen is",
+      "answer": "Assen",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_nl_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q798",
+      "capital_qid": "Q49280472",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_nl_admin:Q972",
+      "subject": "Alkmaar",
+      "prompt": "The capital of Alkmaar is",
+      "answer": "Alkmaar",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_nl_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q972",
+      "capital_qid": "Q16977290",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_nl_admin:Q988",
+      "subject": "Almelo",
+      "prompt": "The capital of Almelo is",
+      "answer": "Almelo",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_nl_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q988",
+      "capital_qid": "Q33421017",
+      "expansion": true
+    }
+  ]
+}

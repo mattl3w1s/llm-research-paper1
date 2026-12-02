@@ -1,0 +1,4 @@
+{
+  "verdict": "PASS",
+  "output_dir": "experiments/003a/audits/test_1796097257131362000_20261201T044845Z"
+}

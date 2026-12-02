@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "manifest": {
+    "stage": "smoke",
+    "started_unix": 1796143470.467781,
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "limit_seconds": 7200.0,
+    "cumulative_elapsed_before": 0.0,
+    "real_model_inference": true,
+    "resume_supported": false,
+    "combined_cap_seconds": 7200.0,
+    "status": "complete",
+    "elapsed_seconds": 67.41349387168884
+  },
+  "result_keys": [
+    "decision",
+    "manifest",
+    "n_eligible",
+    "identity",
+    "freeze",
+    "map_provenance",
+    "audit",
+    "n_facts",
+    "n_diagnostic",
+    "remaining_budget_seconds"
+  ],
+  "remaining_budget_seconds": 7200.0
+}

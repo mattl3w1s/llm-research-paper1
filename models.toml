@@ -1,0 +1,10 @@
+# Initial ungated base models; immutable revisions are resolved by models:pin.
+[models.qwen]
+repo = "Qwen/Qwen2.5-1.5B"
+
+[models.smol]
+repo = "HuggingFaceTB/SmolLM2-1.7B"
+
+# 003a proposed model C (authorized pin); revision resolved by models:pin.
+[models.olmo]
+repo = "allenai/OLMo-2-0425-1B"

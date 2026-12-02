@@ -1,0 +1,13 @@
+{
+  "stage": "dev",
+  "experiment": "003b",
+  "status": "complete",
+  "started_unix": 1796139177.895684,
+  "limit_seconds": 259200.0,
+  "cumulative_elapsed_before": 0.0,
+  "device": "mps",
+  "run_dir": "artifacts/dimreduce/test_1796139177895605000",
+  "identity_sha256": "cad022fbfff110ba629d6772e8131107c02b089761379fd13aaa75f8c3bfa30f",
+  "elapsed_seconds": 370.774276971817,
+  "peak_rss_mb": 5970.625
+}

@@ -1,0 +1,24 @@
+{
+  "dataset_sha256": "ee91d929ac2a1ebcf393837370cfeecefdb955fd157fc946d26a8a00bd218d7b",
+  "freeze_sha256": "df20188fd3dd7f1f09f78ac6995ea32e44ba5c619407cf1dc024f0a488ba6a22",
+  "source_offset": -5,
+  "target_offset": -13,
+  "scale_convention": "frobenius",
+  "map_calibration_n": 300,
+  "claim_mode": "exploratory",
+  "stage": "smoke",
+  "split": "development",
+  "models_lock_sha256": "247539d3827a297eaa4520ba13755477e58b4db0ca9167797c67bbfc623a4b5b",
+  "min_recovery_contrast": 0.05,
+  "n_shuffled_seeds": 3,
+  "prompt_paraphrases": [
+    "The capital of {subject} is",
+    "{subject}'s capital is",
+    "What is the capital of {subject}?",
+    "The capital city of {subject} is"
+  ],
+  "cumulative_elapsed_before": 0.0,
+  "identity_patch_atol": 1e-05,
+  "resume_supported": false,
+  "generation_protocol": "full_prefix_use_cache_false_reapply_subject_patch"
+}

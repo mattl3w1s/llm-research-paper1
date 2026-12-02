@@ -1,0 +1,183 @@
+[
+  {
+    "experiment": "001",
+    "split": "development_campaign",
+    "claim_mode": "exploratory",
+    "design_mode": "exploratory",
+    "estimand": "geometry_NMSE_vs_shuffle",
+    "estimate": "PASS_all_9_pairs_beat_shuffle",
+    "pairs_beat_target_mean": [
+      {
+        "source_layer": -9,
+        "target_layer": -9,
+        "nmse": 0.6997915910165511
+      }
+    ],
+    "n_pairs": 9,
+    "n_dev_entities": 12,
+    "source": "experiments/001/campaign/manifest.json",
+    "reproduction": "verified_archived_campaign_result"
+  },
+  {
+    "experiment": "001b",
+    "split": "confirmatory_test",
+    "claim_mode": "confirmatory_geometry",
+    "design_mode": "confirmatory_sealed",
+    "scope": "geometry_only_not_causal",
+    "estimand": "H1_NMSE_lt_1_and_lt_shuffled",
+    "estimate": 0.5484653638502017,
+    "control_shuffled_nmse": 1.066570335160653,
+    "mse_gain_over_shuffle": 0.770678077832754,
+    "interval_95_gain": [
+      0.6254827829537126,
+      0.9210353976221416
+    ],
+    "n_total_entities": 294,
+    "n_calibration": 205,
+    "n_development": 44,
+    "n_test": 45,
+    "h1_pass": true,
+    "source": "experiments/001b/campaign/manifest.json",
+    "reproduction": "verified_archived_campaign_result"
+  },
+  {
+    "experiment": "002",
+    "split": "sealed_test",
+    "claim_mode": "confirmatory",
+    "design_mode": "confirmatory_sealed",
+    "estimand": "aligned_minus_shuffled_margin_nats_eligible",
+    "estimate": 1.3861658169355127,
+    "interval_95": [
+      1.2554756277233976,
+      1.5160899130494903
+    ],
+    "delta0": 0.5,
+    "units": "nats",
+    "null_comparator": "shuffled map gain mean (per pair)",
+    "within_model_mean": 7.232012490879543,
+    "within_model_interval_95": [
+      7.041362622575565,
+      7.4247418799113145
+    ],
+    "aligned_gain_mean": 7.29100955225296,
+    "aligned_gain_interval_95": [
+      7.0955668570097705,
+      7.480753812843053
+    ],
+    "controls_eligible_means": {
+      "unrelated": 4.541147670811638,
+      "mean_patch": 5.562511076690601,
+      "random_norm": 5.49687844608152,
+      "shuffled": 5.904843735317447
+    },
+    "two_choice_transfer_rate_eligible": 0.13902892013796764,
+    "n_screened": 4000,
+    "n_eligible": 3769,
+    "support_narrow_causal_transfer": true,
+    "source": "experiments/002/runs/test_1796069899836687000/manifest.json#per_pair",
+    "reproduction": "independently_recomputed_from_raw_observations",
+    "comparisons_ok": true
+  },
+  {
+    "experiment": "003a",
+    "split": "sealed_test",
+    "claim_mode": "confirmatory_sealed_qualified",
+    "design_mode": "confirmatory_sealed",
+    "interpretation": "qualified_success_cluster_fragile",
+    "estimand": "scientific_transitivity_success",
+    "estimate": true,
+    "status": "pass",
+    "within_c_mean": 3.357006968984162,
+    "within_c_interval_95": [
+      3.1417044840716533,
+      3.573945626822739
+    ],
+    "direct_primary_mean": 0.17283989874262035,
+    "direct_primary_interval_95": [
+      0.08443265909719858,
+      0.2608895145038601
+    ],
+    "composed_primary_mean": 0.28432235787068577,
+    "composed_primary_interval_95": [
+      0.19761637369791668,
+      0.3705651877643194
+    ],
+    "paired_diff_mean": 0.09113935839577657,
+    "paired_diff_interval_95": [
+      0.045605368965003404,
+      0.1356967221293852
+    ],
+    "rate_difference": -0.0021798365122615805,
+    "rate_ni_one_sided_lb": -0.006539509536784741,
+    "rate_ni_pass": true,
+    "fragile_cluster_robustness": true,
+    "n_screened": 2376,
+    "n_eligible": 1835,
+    "source": "experiments/003a/runs/test_1796097257131362000/pairs.jsonl",
+    "reproduction": "independently_recomputed_from_raw_observations",
+    "comparisons_ok": true
+  },
+  {
+    "experiment": "003b",
+    "split": "heldout_test",
+    "claim_mode": "exploratory",
+    "design_mode": "exploratory",
+    "estimand": "compressed_rank299_retention_gates",
+    "selected_rank": 299,
+    "status": "pass_cluster_fragile",
+    "scientific_retention_success": true,
+    "confirmatory_success": false,
+    "taxonomy": "qualified_pass_cluster_fragile",
+    "full_primary_mean": 0.9285829655693385,
+    "full_primary_interval_95": [
+      0.5837998407184319,
+      1.2990378809339218
+    ],
+    "compressed_vs_shuffled_mean": 1.1219361283396947,
+    "compressed_vs_shuffled_interval_95": [
+      0.7804757698194975,
+      1.4903771630983615
+    ],
+    "retention_surplus_mean": 0.28621145932729003,
+    "retention_surplus_interval_95": [
+      0.1511256808603689,
+      0.42327720583850187
+    ],
+    "common_null_surplus_mean": 0.0796858848202926,
+    "n_screened": 173,
+    "n_eligible": 131,
+    "dev_ranks": [
+      8,
+      16,
+      32,
+      64,
+      128,
+      299
+    ],
+    "dev_selected_rank": 299,
+    "note": "Report raw/matched/common-null separately; matched-null retention>100% is not superiority.",
+    "source": "experiments/003b/runs/test_1796139177895605000/paired_contrasts_rank299.jsonl",
+    "reproduction": "independently_recomputed_from_raw_observations",
+    "comparisons_ok": true
+  },
+  {
+    "experiment": "003c",
+    "split": "development",
+    "claim_mode": "exploratory",
+    "design_mode": "exploratory",
+    "estimand": "aligned_vs_union_negative_recovery",
+    "n_screened": 123,
+    "n_eligible": 1,
+    "aligned_recoveries": "0/1",
+    "formal_status": "fail_null_controls",
+    "scientific_recovery_success": false,
+    "interpretation": "inconclusive_insufficient_eligibility",
+    "exact_uncertainty_note": "Clopper\u2013Pearson / binomial: 0/1 is uninformative; do not report as a population rate of zero.",
+    "peak_rss_mb": "unknown_not_recorded",
+    "source": "publication/paper1/archives/003c/dev_1796143550046303000/",
+    "reproduction": "independently_recomputed_from_raw_margins",
+    "recompute_match": true,
+    "derived_flag_mismatches": [],
+    "generation_verification_gaps": []
+  }
+]

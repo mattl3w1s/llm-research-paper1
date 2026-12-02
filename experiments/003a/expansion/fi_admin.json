@@ -1,0 +1,29 @@
+{
+  "n": 8,
+  "sample": [
+    {
+      "id": "wikidata_fi_admin:Q984936",
+      "subject": "Vaala",
+      "prompt": "The capital of Vaala is",
+      "answer": "Vaala parish village",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_fi_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q984936",
+      "expansion": true,
+      "test_only_expansion": true
+    },
+    {
+      "id": "wikidata_fi_admin:Q1009610",
+      "subject": "Puumala",
+      "prompt": "The capital of Puumala is",
+      "answer": "Puumala parish village",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_fi_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q1009610",
+      "expansion": true,
+      "test_only_expansion": true
+    }
+  ]
+}

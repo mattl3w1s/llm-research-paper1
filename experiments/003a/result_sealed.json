@@ -1,0 +1,123 @@
+{
+  "archive": "experiments/003a/runs/test_1796097257131362000",
+  "audit": "experiments/003a/audits/test_1796097257131362000_20261201T044845Z",
+  "elapsed_seconds": 3172.044225584017,
+  "decision": {
+    "n_pairs_total": 2376,
+    "n_eligible": 1835,
+    "n_attrition": 0,
+    "attrition_rate": 0.0,
+    "compromised": false,
+    "within_c": {
+      "mean": 3.357006968984162,
+      "median": 1.5625,
+      "bootstrap_95": [
+        3.1417044840716533,
+        3.573945626822739
+      ],
+      "n": 1835,
+      "n_resamples": 10000,
+      "seed": 42
+    },
+    "direct_primary": {
+      "mean": 0.17283989874262035,
+      "median": 0.02994791666666674,
+      "bootstrap_95": [
+        0.08443265909719858,
+        0.2608895145038601
+      ],
+      "n": 1835,
+      "n_resamples": 10000,
+      "seed": 42
+    },
+    "composed_primary": {
+      "mean": 0.28432235787068577,
+      "median": 0.09635416666666674,
+      "bootstrap_95": [
+        0.19761637369791668,
+        0.3705651877643194
+      ],
+      "n": 1835,
+      "n_resamples": 10000,
+      "seed": 42
+    },
+    "paired_diff": {
+      "mean": 0.09113935839577657,
+      "median": 0.013671875,
+      "bootstrap_95": [
+        0.045605368965003404,
+        0.1356967221293852
+      ],
+      "n": 1835,
+      "n_resamples": 10000,
+      "seed": 42
+    },
+    "rate_difference": {
+      "composed_rate": 0.05885558583106267,
+      "direct_rate": 0.06103542234332425,
+      "rate_difference": -0.0021798365122615805,
+      "bootstrap_95": [
+        -0.007084468664850136,
+        0.0027247956403269754
+      ],
+      "bootstrap_95_note": "two-sided percentile interval (2.5%, 97.5%)",
+      "one_sided_95_lb": -0.006539509536784741,
+      "one_sided_95_lb_note": "5th percentile of bootstrap means (\u03b1=0.05 one-sided)",
+      "n": 1835,
+      "n_resamples": 10000,
+      "seed": 42,
+      "n_discordant": 22,
+      "pi_discordant": 0.011989100817438692
+    },
+    "within_c_pass": true,
+    "direct_causal_pass": true,
+    "composed_causal_pass": true,
+    "rate_ni_pass": true,
+    "margin_harm_excluded": true,
+    "ratio_composed_over_direct": 1.6450041913879871,
+    "scientific_transitivity_success": true,
+    "rate_ni_alone": false,
+    "fragile_cluster_robustness": true,
+    "fragile_bits": {
+      "within_c": {
+        "donor_region": true,
+        "recipient_region": true,
+        "shared_answer_component": true
+      },
+      "direct_primary": {
+        "donor_region": false,
+        "recipient_region": false,
+        "shared_answer_component": true
+      },
+      "composed_primary": {
+        "donor_region": false,
+        "recipient_region": true,
+        "shared_answer_component": true
+      },
+      "rate_ni": {
+        "donor_region": true,
+        "recipient_region": true,
+        "shared_answer_component": true
+      }
+    },
+    "status": "pass",
+    "reasons": [
+      "cluster_robust_fragile"
+    ],
+    "decision_hierarchy": [
+      "1_within_c_lb_gt_0",
+      "2_direct_primary_lb_gt_0",
+      "3_composed_primary_lb_gt_0",
+      "4_paired_rate_ni_one_sided_lb_gt_minus_0_10",
+      "margin_harm_and_clusters_descriptive"
+    ],
+    "ci_conventions": {
+      "causal_gates": "two-sided 95% percentile bootstrap (2.5%, 97.5%); pass if LB > 0",
+      "rate_ni": "one-sided 95% LB = 5th percentile; pass if > -0.10",
+      "rate_two_sided_reported": "bootstrap_95 uses 2.5%/97.5% for transparency"
+    },
+    "ni_margin": 0.1,
+    "harm_threshold_nats": 0.5,
+    "eligible_floor": 505
+  }
+}

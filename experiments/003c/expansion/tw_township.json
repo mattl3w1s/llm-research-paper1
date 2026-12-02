@@ -1,0 +1,41 @@
+{
+  "n": 3,
+  "sample": [
+    {
+      "id": "wikidata_tw_township:Q712965",
+      "subject": "Yanping Township",
+      "prompt": "The capital of Yanping Township is",
+      "answer": "Taoyuan Village",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_tw_township",
+      "source_url": "https://www.wikidata.org/wiki/Q712965",
+      "capital_qid": "Q97026374",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_tw_township:Q713576",
+      "subject": "Hengshan Township",
+      "prompt": "The capital of Hengshan Township is",
+      "answer": "Xinxing Village",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_tw_township",
+      "source_url": "https://www.wikidata.org/wiki/Q713576",
+      "capital_qid": "Q73363783",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_tw_township:Q712965",
+      "subject": "Yanping Township",
+      "prompt": "The capital of Yanping Township is",
+      "answer": "Taoyuan Village",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_tw_township",
+      "source_url": "https://www.wikidata.org/wiki/Q712965",
+      "capital_qid": "Q97026374",
+      "expansion": true
+    }
+  ]
+}

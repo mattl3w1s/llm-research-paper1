@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "stage": "smoke",
+  "mode": "real",
+  "split": "development",
+  "claim_mode": "exploratory",
+  "n_screened": 4,
+  "n_eligible": 0,
+  "n_recipient_known": 3,
+  "attrition": {
+    "total_screened": 4,
+    "counts": {
+      "recipient_known": 3,
+      "donor_unknown_recipient_failed": 1
+    },
+    "fractions": {
+      "recipient_known": 0.75,
+      "donor_unknown_recipient_failed": 0.25
+    }
+  },
+  "started_unix": 1796143470.467781,
+  "elapsed_seconds": 67.21867990493774,
+  "real_model_inference": true,
+  "dataset_sha256": "ee91d929ac2a1ebcf393837370cfeecefdb955fd157fc946d26a8a00bd218d7b",
+  "freeze_sha256": "df20188fd3dd7f1f09f78ac6995ea32e44ba5c619407cf1dc024f0a488ba6a22",
+  "generation_settings": {
+    "do_sample": false,
+    "max_new_tokens": 8,
+    "temperature": null,
+    "stop_on_newline": true
+  },
+  "resume_supported": false
+}

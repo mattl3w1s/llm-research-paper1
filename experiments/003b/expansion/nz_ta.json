@@ -1,0 +1,41 @@
+{
+  "n": 70,
+  "sample": [
+    {
+      "id": "wikidata_nz_ta:Q119642",
+      "subject": "Loumbila Department",
+      "prompt": "The capital of Loumbila Department is",
+      "answer": "Loumbila",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_nz_ta",
+      "source_url": "https://www.wikidata.org/wiki/Q119642",
+      "capital_qid": "Q97177600",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_nz_ta:Q182889",
+      "subject": "Ganzourgou Province",
+      "prompt": "The capital of Ganzourgou Province is",
+      "answer": "Zorgho",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_nz_ta",
+      "source_url": "https://www.wikidata.org/wiki/Q182889",
+      "capital_qid": "Q929255",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_nz_ta:Q206019",
+      "subject": "Ziro Province",
+      "prompt": "The capital of Ziro Province is",
+      "answer": "Sapouy",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_nz_ta",
+      "source_url": "https://www.wikidata.org/wiki/Q206019",
+      "capital_qid": "Q2183729",
+      "expansion": true
+    }
+  ]
+}

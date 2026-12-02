@@ -1,0 +1,41 @@
+{
+  "n": 217,
+  "sample": [
+    {
+      "id": "wikidata_za_muni:Q120788",
+      "subject": "Mkhondo Local Municipality",
+      "prompt": "The capital of Mkhondo Local Municipality is",
+      "answer": "Piet Retief",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_za_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q120788",
+      "capital_qid": "Q1395427",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_za_muni:Q127787",
+      "subject": "Mogale City Local Municipality",
+      "prompt": "The capital of Mogale City Local Municipality is",
+      "answer": "Krugersdorp",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_za_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q127787",
+      "capital_qid": "Q644506",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_za_muni:Q138717",
+      "subject": "The Big Five False Bay Local Municipality",
+      "prompt": "The capital of The Big Five False Bay Local Municipality is",
+      "answer": "Hluhluwe",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_za_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q138717",
+      "capital_qid": "Q1004768",
+      "expansion": true
+    }
+  ]
+}

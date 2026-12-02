@@ -1,0 +1,41 @@
+{
+  "n": 377,
+  "sample": [
+    {
+      "id": "wikidata_id_regency:Q11495",
+      "subject": "Buleleng",
+      "prompt": "The capital of Buleleng is",
+      "answer": "Singaraja",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_id_regency",
+      "source_url": "https://www.wikidata.org/wiki/Q11495",
+      "capital_qid": "Q1013537",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_id_regency:Q11499",
+      "subject": "Jembrana",
+      "prompt": "The capital of Jembrana is",
+      "answer": "Negara",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_id_regency",
+      "source_url": "https://www.wikidata.org/wiki/Q11499",
+      "capital_qid": "Q2657710",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_id_regency:Q11501",
+      "subject": "Karangasem",
+      "prompt": "The capital of Karangasem is",
+      "answer": "Amlapura",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_id_regency",
+      "source_url": "https://www.wikidata.org/wiki/Q11501",
+      "capital_qid": "Q4747059",
+      "expansion": true
+    }
+  ]
+}

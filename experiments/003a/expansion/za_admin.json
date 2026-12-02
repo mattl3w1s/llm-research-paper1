@@ -1,0 +1,29 @@
+{
+  "n": 217,
+  "sample": [
+    {
+      "id": "wikidata_za_admin:Q1419305",
+      "subject": "Ikwezi Local Municipality",
+      "prompt": "The capital of Ikwezi Local Municipality is",
+      "answer": "Jansenville",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_za_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q1419305",
+      "expansion": true,
+      "test_only_expansion": true
+    },
+    {
+      "id": "wikidata_za_admin:Q1447551",
+      "subject": "Ubuntu Local Municipality",
+      "prompt": "The capital of Ubuntu Local Municipality is",
+      "answer": "Victoria West",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_za_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q1447551",
+      "expansion": true,
+      "test_only_expansion": true
+    }
+  ]
+}

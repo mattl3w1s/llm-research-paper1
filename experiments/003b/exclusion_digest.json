@@ -1,0 +1,9 @@
+{
+  "overlap_script": "scripts/003b_overlap_check.py",
+  "blocked_ids": 27976,
+  "blocked_subjects": 28016,
+  "blocked_answers": 23870,
+  "n_hits_on_freeze_dataset": 0,
+  "dataset_sha256": "8b5d921ac0ade441be168471480001660fdbf806d160f216f80896b18398c817",
+  "n_entities": 1735
+}

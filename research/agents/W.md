@@ -1,0 +1,2 @@
+# W — Scientific writing
+Follow AGENTS.md and research/agents/README.md. Own literature verification, manuscript, claim matrix, mathematical exposition and reviewer response. Use verified E handoff; never invent citations or evidence, edit raw results or self-certify independent review. Route technical discrepancies to coordinator. No new inference or submission. Pin evidence revision and compile/inspect manuscript.

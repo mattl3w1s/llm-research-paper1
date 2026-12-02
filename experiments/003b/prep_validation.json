@@ -1,0 +1,26 @@
+{
+  "experiment": "003b",
+  "phase": "exploratory_heldout_complete",
+  "development_approved": true,
+  "sealed_test_approved": true,
+  "confirmatory_claim_authorized": false,
+  "claim_mode": "exploratory",
+  "heldout_run": "experiments/003b/runs/test_1796139177895605000",
+  "heldout_status": "pass_cluster_fragile",
+  "n_eligible": 131,
+  "n_test_pairs": 173,
+  "confirmatory_success": false,
+  "audit_verdict": "PASS",
+  "wall_seconds": 376,
+  "commands": [
+    "uv run pytest -q",
+    "mise run research:dimreduce-smoke",
+    "mise run research:dimreduce-validate",
+    "mise run research:dimreduce-test"
+  ],
+  "limitations": [
+    "Exploratory only; underpowered vs corrected planning.",
+    "Cluster-fragile taxonomy on held-out gates.",
+    "No 003c / expansion / confirmatory claim."
+  ]
+}

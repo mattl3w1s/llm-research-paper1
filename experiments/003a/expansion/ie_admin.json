@@ -1,0 +1,29 @@
+{
+  "n": 9,
+  "sample": [
+    {
+      "id": "wikidata_ie_admin:Q110904219",
+      "subject": "Seneca Nation of Indians",
+      "prompt": "The capital of Seneca Nation of Indians is",
+      "answer": "Salamanca",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ie_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q110904219",
+      "expansion": true,
+      "test_only_expansion": true
+    },
+    {
+      "id": "wikidata_ie_admin:Q110904219",
+      "subject": "Seneca Nation of Indians",
+      "prompt": "The capital of Seneca Nation of Indians is",
+      "answer": "Irving",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ie_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q110904219",
+      "expansion": true,
+      "test_only_expansion": true
+    }
+  ]
+}

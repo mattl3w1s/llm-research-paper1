@@ -1,0 +1,29 @@
+{
+  "n": 320,
+  "sample": [
+    {
+      "id": "wikidata_pl_county:Q1125769",
+      "subject": "August\u00f3w County",
+      "prompt": "The capital of August\u00f3w County is",
+      "answer": "August\u00f3w",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pl_county",
+      "source_url": "https://www.wikidata.org/wiki/Q1125769",
+      "capital_qid": "Q464763",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_pl_county:Q1125777",
+      "subject": "\u0141om\u017ca County",
+      "prompt": "The capital of \u0141om\u017ca County is",
+      "answer": "\u0141om\u017ca",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pl_county",
+      "source_url": "https://www.wikidata.org/wiki/Q1125777",
+      "capital_qid": "Q215633",
+      "expansion": true
+    }
+  ]
+}

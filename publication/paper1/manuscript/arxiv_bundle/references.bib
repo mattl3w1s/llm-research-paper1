@@ -1,0 +1,461 @@
+% Publication I bibliography (Track W). Single source of truth for citations
+% (pandoc citeproc; see pandoc.yaml). Every entry was verified on 2026-12-01
+% against a primary record; the `note` field names the record:
+%   arXiv-API   export.arxiv.org metadata (title, authors, date; venue from the
+%               arXiv comment field where stated)
+%   Crossref    api.crossref.org record for the DOI
+%   venue-page  official proceedings / anthology / conference page
+%   source-page the replication target's own page (fetched in full)
+% Entries that could not be verified are removed, never guessed.
+
+% ---------------------------------------------------------------- replication target
+@misc{cheng2026platoskey,
+  author       = {Cheng, Vivien and Liu, Jerry and Yau, Morris and R{\'e}, Christopher},
+  title        = {Plato's Key},
+  howpublished = {Hazy Research blog, Stanford University},
+  year         = {2026},
+  month        = nov,
+  url          = {https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key},
+  note         = {Blog post, not peer reviewed; no paper, arXiv or code link on the page as of 2026-12-01 (source-page)}
+}
+
+% ---------------------------------------------------------------- representation similarity / alignment
+@inproceedings{huh2024platonic,
+  author    = {Huh, Minyoung and Cheung, Brian and Wang, Tongzhou and Isola, Phillip},
+  title     = {Position: The Platonic Representation Hypothesis},
+  booktitle = {Proceedings of the 41st International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {235},
+  year      = {2024},
+  url       = {https://proceedings.mlr.press/v235/huh24a.html},
+  eprint    = {2405.07987}, archivePrefix = {arXiv},
+  note      = {venue-page (PMLR); arXiv-API}
+}
+
+@inproceedings{kornblith2019cka,
+  author    = {Kornblith, Simon and Norouzi, Mohammad and Lee, Honglak and Hinton, Geoffrey},
+  title     = {Similarity of Neural Network Representations Revisited},
+  booktitle = {Proceedings of the 36th International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {97},
+  year      = {2019},
+  url       = {https://proceedings.mlr.press/v97/kornblith19a.html},
+  eprint    = {1905.00414}, archivePrefix = {arXiv},
+  note      = {venue-page (PMLR); arXiv-API (comment: ICML 2019)}
+}
+
+@inproceedings{raghu2017svcca,
+  author    = {Raghu, Maithra and Gilmer, Justin and Yosinski, Jason and Sohl-Dickstein, Jascha},
+  title     = {{SVCCA}: Singular Vector Canonical Correlation Analysis for Deep Learning Dynamics and Interpretability},
+  booktitle = {Advances in Neural Information Processing Systems 30},
+  year      = {2017},
+  eprint    = {1706.05806}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: accepted to NIPS 2017)}
+}
+
+@misc{lan2024saeuniversal,
+  author    = {Lan, Michael and Torr, Philip and Meek, Austin and Khakzar, Ashkan and Krueger, David and Barez, Fazl},
+  title     = {Quantifying Feature Space Universality Across Large Language Models via Sparse Autoencoders},
+  year      = {2024},
+  eprint    = {2410.06981}, archivePrefix = {arXiv},
+  note      = {arXiv preprint; v1 titled ``Sparse Autoencoders Reveal Universal Feature Spaces Across Large Language Models'' (arXiv-API)}
+}
+
+% ---------------------------------------------------------------- Procrustes / cross-space linear maps
+@article{schonemann1966procrustes,
+  author  = {Sch{\"o}nemann, Peter H.},
+  title   = {A Generalized Solution of the Orthogonal {Procrustes} Problem},
+  journal = {Psychometrika},
+  volume  = {31}, number = {1}, pages = {1--10},
+  year    = {1966},
+  doi     = {10.1007/BF02289451},
+  note    = {Crossref}
+}
+
+@misc{mikolov2013exploiting,
+  author        = {Mikolov, Tomas and Le, Quoc V. and Sutskever, Ilya},
+  title         = {Exploiting Similarities among Languages for Machine Translation},
+  year          = {2013},
+  eprint        = {1309.4168}, archivePrefix = {arXiv},
+  note          = {arXiv preprint (arXiv-API)}
+}
+
+@inproceedings{xing2015normalized,
+  author    = {Xing, Chao and Wang, Dong and Liu, Chao and Lin, Yiye},
+  title     = {Normalized Word Embedding and Orthogonal Transform for Bilingual Word Translation},
+  booktitle = {Proceedings of the 2015 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies},
+  pages     = {1006--1011},
+  year      = {2015},
+  doi       = {10.3115/v1/N15-1104},
+  note      = {venue-page (ACL Anthology N15-1104)}
+}
+
+@inproceedings{smith2017offline,
+  author    = {Smith, Samuel L. and Turban, David H. P. and Hamblin, Steven and Hammerla, Nils Y.},
+  title     = {Offline Bilingual Word Vectors, Orthogonal Transformations and the Inverted Softmax},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2017},
+  eprint    = {1702.03859}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: accepted to ICLR 2017)}
+}
+
+@inproceedings{conneau2018muse,
+  author    = {Conneau, Alexis and Lample, Guillaume and Ranzato, Marc'Aurelio and Denoyer, Ludovic and J{\'e}gou, Herv{\'e}},
+  title     = {Word Translation Without Parallel Data},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2018},
+  eprint    = {1710.04087}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: ICLR 2018)}
+}
+
+@inproceedings{moschella2023relative,
+  author    = {Moschella, Luca and Maiorca, Valentino and Fumero, Marco and Norelli, Antonio and Locatello, Francesco and Rodol{\`a}, Emanuele},
+  title     = {Relative Representations Enable Zero-Shot Latent Space Communication},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2023},
+  eprint    = {2209.15430}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: ICLR 2023)}
+}
+
+@inproceedings{maiorca2023translation,
+  author    = {Maiorca, Valentino and Moschella, Luca and Norelli, Antonio and Fumero, Marco and Locatello, Francesco and Rodol{\`a}, Emanuele},
+  title     = {Latent Space Translation via Semantic Alignment},
+  booktitle = {Advances in Neural Information Processing Systems 36},
+  pages     = {55394--55414},
+  year      = {2023},
+  eprint    = {2311.00664}, archivePrefix = {arXiv},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2023/hash/ad5fa03c906ca15905144ca3fbf2a768-Abstract.html},
+  note      = {venue-page; arXiv-API}
+}
+
+% ---------------------------------------------------------------- stitching
+@inproceedings{lenc2015equivariance,
+  author    = {Lenc, Karel and Vedaldi, Andrea},
+  title     = {Understanding Image Representations by Measuring Their Equivariance and Equivalence},
+  booktitle = {Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages     = {991--999},
+  year      = {2015},
+  note      = {venue-page (CVF Open Access)}
+}
+
+@inproceedings{bansal2021stitching,
+  author    = {Bansal, Yamini and Nakkiran, Preetum and Barak, Boaz},
+  title     = {Revisiting Model Stitching to Compare Neural Representations},
+  booktitle = {Advances in Neural Information Processing Systems 34},
+  year      = {2021},
+  eprint    = {2106.07682}, archivePrefix = {arXiv},
+  url       = {https://proceedings.neurips.cc/paper/2021/hash/01ded4259d101feb739b06c399e9cd9c-Abstract.html},
+  note      = {venue-page; arXiv-API}
+}
+
+@inproceedings{csiszarik2021similarity,
+  author    = {Csisz{\'a}rik, Adri{\'a}n and K{\H{o}}r{\"o}si-Szab{\'o}, P{\'e}ter and Matszangosz, {\'A}kos K. and Papp, Gergely and Varga, D{\'a}niel},
+  title     = {Similarity and Matching of Neural Network Representations},
+  booktitle = {Advances in Neural Information Processing Systems 34},
+  year      = {2021},
+  eprint    = {2110.14633}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: to appear in the 35th NeurIPS)}
+}
+
+@inproceedings{chen2025stitching,
+  author    = {Chen, Alan and Merullo, Jack and Stolfo, Alessandro and Pavlick, Ellie},
+  title     = {Transferring Linear Features Across Language Models With Model Stitching},
+  booktitle = {Advances in Neural Information Processing Systems 38},
+  year      = {2025},
+  eprint    = {2506.06609}, archivePrefix = {arXiv},
+  url       = {https://proceedings.neurips.cc/paper_files/paper/2025/hash/4569a868e7aa891248832ec08445d071-Abstract-Conference.html},
+  note      = {venue-page; arXiv-API}
+}
+
+% ---------------------------------------------------------------- causal interventions / factual recall
+@inproceedings{vig2020causal,
+  author    = {Vig, Jesse and Gehrmann, Sebastian and Belinkov, Yonatan and Qian, Sharon and Nevo, Daniel and Singer, Yaron and Shieber, Stuart},
+  title     = {Investigating Gender Bias in Language Models Using Causal Mediation Analysis},
+  booktitle = {Advances in Neural Information Processing Systems 33},
+  year      = {2020},
+  url       = {https://proceedings.neurips.cc/paper/2020/hash/92650b2e92217715fe312e6fa7b90d82-Abstract.html},
+  note      = {venue-page}
+}
+
+@inproceedings{geiger2021causal,
+  author    = {Geiger, Atticus and Lu, Hanson and Icard, Thomas and Potts, Christopher},
+  title     = {Causal Abstractions of Neural Networks},
+  booktitle = {Advances in Neural Information Processing Systems 34},
+  year      = {2021},
+  eprint    = {2106.02997}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: NeurIPS 2021)}
+}
+
+@inproceedings{meng2022rome,
+  author    = {Meng, Kevin and Bau, David and Andonian, Alex and Belinkov, Yonatan},
+  title     = {Locating and Editing Factual Associations in {GPT}},
+  booktitle = {Advances in Neural Information Processing Systems 35},
+  year      = {2022},
+  eprint    = {2202.05262}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: NeurIPS 2022)}
+}
+
+@inproceedings{meng2023memit,
+  author    = {Meng, Kevin and Sen Sharma, Arnab and Andonian, Alex and Belinkov, Yonatan and Bau, David},
+  title     = {Mass-Editing Memory in a Transformer},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2023},
+  eprint    = {2210.07229}, archivePrefix = {arXiv},
+  note      = {venue-page (ICLR 2023 virtual site); arXiv-API}
+}
+
+@inproceedings{geva2021kv,
+  author    = {Geva, Mor and Schuster, Roei and Berant, Jonathan and Levy, Omer},
+  title     = {Transformer Feed-Forward Layers Are Key-Value Memories},
+  booktitle = {Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2021},
+  eprint    = {2012.14913}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: EMNLP 2021)}
+}
+
+@inproceedings{geva2023dissecting,
+  author    = {Geva, Mor and Bastings, Jasmijn and Filippova, Katja and Globerson, Amir},
+  title     = {Dissecting Recall of Factual Associations in Auto-Regressive Language Models},
+  booktitle = {Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2023},
+  eprint    = {2304.14767}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: accepted at EMNLP 2023)}
+}
+
+@inproceedings{zhang2024patching,
+  author    = {Zhang, Fred and Nanda, Neel},
+  title     = {Towards Best Practices of Activation Patching in Language Models: Metrics and Methods},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2024},
+  eprint    = {2309.16042}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: ICLR 2024)}
+}
+
+@misc{heimersheim2024patching,
+  author        = {Heimersheim, Stefan and Nanda, Neel},
+  title         = {How to Use and Interpret Activation Patching},
+  year          = {2024},
+  eprint        = {2404.15255}, archivePrefix = {arXiv},
+  note          = {arXiv preprint (tutorial) (arXiv-API)}
+}
+
+@misc{makelov2023subspace,
+  author        = {Makelov, Aleksandar and Lange, Georg and Nanda, Neel},
+  title         = {Is This the Subspace You Are Looking for? {An} Interpretability Illusion for Subspace Activation Patching},
+  year          = {2023},
+  eprint        = {2311.17030}, archivePrefix = {arXiv},
+  note          = {arXiv preprint; NeurIPS 2023 Workshop on Attributing Model Behavior at Scale (arXiv-API)}
+}
+
+@inproceedings{ghandeharioun2024patchscopes,
+  author    = {Ghandeharioun, Asma and Caciularu, Avi and Pearce, Adam and Dixon, Lucas and Geva, Mor},
+  title     = {Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models},
+  booktitle = {Proceedings of the 41st International Conference on Machine Learning},
+  year      = {2024},
+  eprint    = {2401.06102}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: ICML 2024)}
+}
+
+@inproceedings{hernandez2024linearity,
+  author    = {Hernandez, Evan and Sen Sharma, Arnab and Haklay, Tal and Meng, Kevin and Wattenberg, Martin and Andreas, Jacob and Belinkov, Yonatan and Bau, David},
+  title     = {Linearity of Relation Decoding in Transformer Language Models},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2024},
+  eprint    = {2308.09124}, archivePrefix = {arXiv},
+  note      = {venue-page (OpenReview camera-ready, ICLR 2024); arXiv-API}
+}
+
+@inproceedings{gurnee2024spacetime,
+  author    = {Gurnee, Wes and Tegmark, Max},
+  title     = {Language Models Represent Space and Time},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2024},
+  eprint    = {2310.02207}, archivePrefix = {arXiv},
+  note      = {venue-page (ICLR 2024 poster page); arXiv-API}
+}
+
+% ---------------------------------------------------------------- factual elicitation / hidden knowledge
+@inproceedings{petroni2019lama,
+  author    = {Petroni, Fabio and Rockt{\"a}schel, Tim and Riedel, Sebastian and Lewis, Patrick and Bakhtin, Anton and Wu, Yuxiang and Miller, Alexander},
+  title     = {Language Models as Knowledge Bases?},
+  booktitle = {Proceedings of EMNLP-IJCNLP 2019},
+  pages     = {2463--2473},
+  year      = {2019},
+  eprint    = {1909.01066}, archivePrefix = {arXiv},
+  note      = {venue-page (ACL Anthology D19-1250; author order differs from arXiv)}
+}
+
+@article{jiang2020know,
+  author  = {Jiang, Zhengbao and Xu, Frank F. and Araki, Jun and Neubig, Graham},
+  title   = {How Can We Know What Language Models Know?},
+  journal = {Transactions of the Association for Computational Linguistics},
+  volume  = {8},
+  year    = {2020},
+  eprint  = {1911.12543}, archivePrefix = {arXiv},
+  note    = {arXiv-API (comment: TACL 2020)}
+}
+
+@article{elazar2021consistency,
+  author  = {Elazar, Yanai and Kassner, Nora and Ravfogel, Shauli and Ravichander, Abhilasha and Hovy, Eduard and Sch{\"u}tze, Hinrich and Goldberg, Yoav},
+  title   = {Measuring and Improving Consistency in Pretrained Language Models},
+  journal = {Transactions of the Association for Computational Linguistics},
+  volume  = {9},
+  year    = {2021},
+  eprint  = {2102.01017}, archivePrefix = {arXiv},
+  note    = {arXiv-API (comment: accepted to TACL)}
+}
+
+@inproceedings{burns2023latent,
+  author    = {Burns, Collin and Ye, Haotian and Klein, Dan and Steinhardt, Jacob},
+  title     = {Discovering Latent Knowledge in Language Models Without Supervision},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2023},
+  eprint    = {2212.03827}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: ICLR 2023)}
+}
+
+@inproceedings{gekhman2025insideout,
+  author    = {Gekhman, Zorik and Ben David, Eyal and Orgad, Hadas and Ofek, Eran and Belinkov, Yonatan and Szpektor, Idan and Herzig, Jonathan and Reichart, Roi},
+  title     = {Inside-Out: Hidden Factual Knowledge in {LLMs}},
+  booktitle = {Conference on Language Modeling (COLM)},
+  year      = {2025},
+  eprint    = {2503.15299}, archivePrefix = {arXiv},
+  note      = {arXiv-API (comment: accepted to COLM 2025); cited by the source for ``dark memories''}
+}
+
+% ---------------------------------------------------------------- low rank / latent communication
+@inproceedings{aghajanyan2021intrinsic,
+  author    = {Aghajanyan, Armen and Gupta, Sonal and Zettlemoyer, Luke},
+  title     = {Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning},
+  booktitle = {Proceedings of ACL-IJCNLP 2021},
+  pages     = {7319--7328},
+  year      = {2021},
+  eprint    = {2012.13255}, archivePrefix = {arXiv},
+  note      = {venue-page (ACL Anthology 2021.acl-long.568; author order differs from arXiv)}
+}
+
+@inproceedings{hu2022lora,
+  author    = {Hu, Edward J. and Shen, Yelong and Wallis, Phillip and Allen-Zhu, Zeyuan and Li, Yuanzhi and Wang, Shean and Wang, Lu and Chen, Weizhu},
+  title     = {{LoRA}: Low-Rank Adaptation of Large Language Models},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2022},
+  eprint    = {2106.09685}, archivePrefix = {arXiv},
+  note      = {venue-page (ICLR 2022 poster page); arXiv-API}
+}
+
+@inproceedings{fu2026c2c,
+  author    = {Fu, Tianyu and Min, Zihan and Zhang, Hanling and Yan, Jichao and Dai, Guohao and Ouyang, Wanli and Wang, Yu},
+  title     = {Cache-to-Cache: Direct Semantic Communication Between Large Language Models},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2026},
+  eprint    = {2510.03215}, archivePrefix = {arXiv},
+  url       = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/474ada926b331d78f06d95e8913111cc-Abstract-Conference.html},
+  note      = {venue-page; arXiv-API}
+}
+
+% ---------------------------------------------------------------- models and data
+@misc{qwen2024qwen25,
+  author        = {{Qwen Team}},
+  title         = {Qwen2.5 Technical Report},
+  year          = {2024},
+  eprint        = {2412.15115}, archivePrefix = {arXiv},
+  note          = {arXiv preprint; listed authors begin ``Qwen: An Yang, Baosong Yang, ...'' (arXiv-API)}
+}
+
+@misc{allal2025smollm2,
+  author        = {Ben Allal, Loubna and Lozhkov, Anton and Bakouch, Elie and Mart{\'\i}n Bl{\'a}zquez, Gabriel and Penedo, Guilherme and Tunstall, Lewis and Marafioti, Andr{\'e}s and Kydl{\'\i}{\v{c}}ek, Hynek and others},
+  title         = {{SmolLM2}: When Smol Goes Big -- Data-Centric Training of a Small Language Model},
+  year          = {2025},
+  eprint        = {2502.02737}, archivePrefix = {arXiv},
+  note          = {arXiv preprint; 22 authors, first eight listed (arXiv-API)}
+}
+
+@misc{olmo2025olmo2,
+  author        = {{Team OLMo}},
+  title         = {2 {OLMo} 2 Furious},
+  year          = {2025},
+  eprint        = {2501.00656}, archivePrefix = {arXiv},
+  note          = {arXiv preprint (first version 2024-12-31); shorter version accepted to COLM 2025 per arXiv comment (arXiv-API)}
+}
+
+@article{vrandecic2014wikidata,
+  author  = {Vrande{\v{c}}i{\'c}, Denny and Kr{\"o}tzsch, Markus},
+  title   = {Wikidata: A Free Collaborative Knowledgebase},
+  journal = {Communications of the ACM},
+  volume  = {57}, number = {10}, pages = {78--85},
+  year    = {2014},
+  doi     = {10.1145/2629489},
+  note    = {Crossref}
+}
+
+% ---------------------------------------------------------------- statistics / research practice
+@article{efron1979bootstrap,
+  author  = {Efron, Bradley},
+  title   = {Bootstrap Methods: Another Look at the Jackknife},
+  journal = {The Annals of Statistics},
+  volume  = {7}, number = {1}, pages = {1--26},
+  year    = {1979},
+  doi     = {10.1214/aos/1176344552},
+  note    = {Crossref}
+}
+
+@article{cameron2008cluster,
+  author  = {Cameron, A. Colin and Gelbach, Jonah B. and Miller, Douglas L.},
+  title   = {Bootstrap-Based Improvements for Inference with Clustered Errors},
+  journal = {The Review of Economics and Statistics},
+  volume  = {90}, number = {3}, pages = {414--427},
+  year    = {2008},
+  doi     = {10.1162/rest.90.3.414},
+  note    = {Crossref}
+}
+
+@book{kish1965survey,
+  author    = {Kish, Leslie},
+  title     = {Survey Sampling},
+  publisher = {John Wiley \& Sons},
+  address   = {New York},
+  year      = {1965},
+  note      = {library catalogue records (CiNii BA24959002 and others): New York, J. Wiley, 1965; Wiley Classics Library reissue 1995}
+}
+
+@article{clopper1934confidence,
+  author  = {Clopper, C. J. and Pearson, E. S.},
+  title   = {The Use of Confidence or Fiducial Limits Illustrated in the Case of the Binomial},
+  journal = {Biometrika},
+  volume  = {26}, number = {4}, pages = {404--413},
+  year    = {1934},
+  doi     = {10.1093/biomet/26.4.404},
+  note    = {Crossref}
+}
+
+@article{wilson1927probable,
+  author  = {Wilson, Edwin B.},
+  title   = {Probable Inference, the Law of Succession, and Statistical Inference},
+  journal = {Journal of the American Statistical Association},
+  volume  = {22}, number = {158}, pages = {209--212},
+  year    = {1927},
+  doi     = {10.1080/01621459.1927.10502953},
+  note    = {Crossref}
+}
+
+@article{quartagno2020noninferiority,
+  author  = {Quartagno, Matteo and Walker, A. Sarah and Babiker, Abdel G. and Turner, Rebecca M. and Parmar, Mahesh K. B. and Copas, Andrew and White, Ian R.},
+  title   = {Handling an Uncertain Control Group Event Risk in Non-Inferiority Trials: Non-Inferiority Frontiers and the Power-Stabilising Transformation},
+  journal = {Trials},
+  volume  = {21},
+  pages   = {145},
+  year    = {2020},
+  doi     = {10.1186/s13063-020-4070-4},
+  eprint  = {1905.00241}, archivePrefix = {arXiv},
+  note    = {Crossref; arXiv-API}
+}
+
+@article{nosek2018preregistration,
+  author  = {Nosek, Brian A. and Ebersole, Charles R. and DeHaven, Alexander C. and Mellor, David T.},
+  title   = {The Preregistration Revolution},
+  journal = {Proceedings of the National Academy of Sciences},
+  volume  = {115}, number = {11}, pages = {2600--2606},
+  year    = {2018},
+  doi     = {10.1073/pnas.1708274114},
+  note    = {Crossref}
+}

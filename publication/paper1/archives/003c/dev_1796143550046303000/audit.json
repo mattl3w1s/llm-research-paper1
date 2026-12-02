@@ -1,0 +1,221 @@
+{
+  "ok": true,
+  "findings": [
+    {
+      "check": "checksums",
+      "ok": true,
+      "files": [
+        {
+          "file": "checkpoint_identity.json",
+          "ok": true,
+          "expected": "be368fb13862b391e3944001958213adfdabd7b2e0f332eeb55aef25c8ef6089",
+          "actual": "be368fb13862b391e3944001958213adfdabd7b2e0f332eeb55aef25c8ef6089"
+        },
+        {
+          "file": "decision.json",
+          "ok": true,
+          "expected": "e6838efb129c9e1380f5f0138d06aefd25b99719cb5d5aaf7854c2c25a98994d",
+          "actual": "e6838efb129c9e1380f5f0138d06aefd25b99719cb5d5aaf7854c2c25a98994d"
+        },
+        {
+          "file": "eligibility.jsonl",
+          "ok": true,
+          "expected": "f0ea28738d495e57648bdcb3320c8498051c1cc3d273d6a5e5d146aadaa2504a",
+          "actual": "f0ea28738d495e57648bdcb3320c8498051c1cc3d273d6a5e5d146aadaa2504a"
+        },
+        {
+          "file": "facts.jsonl",
+          "ok": true,
+          "expected": "5a03874a59072d15b85ad9d063ff4126b1c9d7fbe813cbc8b925f90529c0336c",
+          "actual": "5a03874a59072d15b85ad9d063ff4126b1c9d7fbe813cbc8b925f90529c0336c"
+        },
+        {
+          "file": "manifest.json",
+          "ok": true,
+          "expected": "022b74f0a376395a18e7d36e04fa8376a040db608baa9a49d99f015809ff3aa3",
+          "actual": "022b74f0a376395a18e7d36e04fa8376a040db608baa9a49d99f015809ff3aa3"
+        },
+        {
+          "file": "map_provenance.json",
+          "ok": true,
+          "expected": "730504369b902dd8265dd74e1bb8a63c6433abda0e66d0ae5bbeb8101ffcec6c",
+          "actual": "730504369b902dd8265dd74e1bb8a63c6433abda0e66d0ae5bbeb8101ffcec6c"
+        },
+        {
+          "file": "report.md",
+          "ok": true,
+          "expected": "72eeed05a121487f7bf7bfc633949df6a86c837e9a4f66d7ed78b46d7699dfde",
+          "actual": "72eeed05a121487f7bf7bfc633949df6a86c837e9a4f66d7ed78b46d7699dfde"
+        }
+      ],
+      "extras": [],
+      "allow_unlisted": [
+        "audit.json",
+        "cli_result.json",
+        "diagnostic_patches.jsonl",
+        "recipient_known_controls.jsonl"
+      ]
+    },
+    {
+      "check": "required_files",
+      "ok": true,
+      "missing": []
+    },
+    {
+      "check": "essential_fact_fields",
+      "ok": true,
+      "n_facts": 1
+    },
+    {
+      "check": "decision_recompute",
+      "ok": true
+    }
+  ],
+  "n_eligibility": 123,
+  "n_facts": 1,
+  "recompute": {
+    "status": "fail_null_controls",
+    "scientific_recovery_success": false,
+    "confirmatory_success": false,
+    "claim_mode": "exploratory",
+    "n_eligible": 1,
+    "min_recovery_contrast": 0.05,
+    "aligned_rate": 0.0,
+    "aligned_boot": {
+      "mean": 0.0,
+      "median": 0.0,
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "n": 1,
+      "n_resamples": 10000,
+      "seed": 42
+    },
+    "union_negative_rate": 0.0,
+    "contrast_mean": 0.0,
+    "contrast_boot": {
+      "mean": 0.0,
+      "median": 0.0,
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "n": 1,
+      "n_resamples": 10000,
+      "seed": 43
+    },
+    "negative_rates": {
+      "shuffled": 0.0,
+      "unrelated": 0.0,
+      "norm_matched": 0.0
+    },
+    "negative_comparator": "per_fact_union_or",
+    "n_shuffled_seeds": null,
+    "identity_boot": {
+      "mean": 0.0,
+      "median": 0.0,
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "n": 1,
+      "n_resamples": 10000,
+      "seed": 49
+    },
+    "identity_ok": false,
+    "within_alt_boot": {
+      "mean": 0.0,
+      "median": 0.0,
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "n": 1,
+      "n_resamples": 10000,
+      "seed": 50
+    },
+    "margin_boot": {
+      "mean": -1.109375,
+      "median": -1.109375,
+      "bootstrap_95": [
+        -1.109375,
+        -1.109375
+      ],
+      "n": 1,
+      "n_resamples": 10000,
+      "seed": 44
+    },
+    "cluster": {
+      "impossible": false,
+      "n_clusters": 1,
+      "n_eff": 1.0,
+      "components": 1,
+      "cluster_boot": {
+        "mean": 0.0,
+        "median": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "n": 1,
+        "n_clusters": 1,
+        "n_resamples": 10000,
+        "n_empty_draws": 0,
+        "seed": 45,
+        "cluster_size_min": 1,
+        "cluster_size_max": 1,
+        "cluster_size_median": 1.0
+      },
+      "leave_one_cluster_out": [],
+      "gate": "lb_le_min_contrast_or_n_eff_lt_5",
+      "min_contrast": 0.05
+    },
+    "answer_cluster": {
+      "n_unique_answers": 1,
+      "n_eff": 1.0,
+      "cluster_boot": {
+        "mean": 0.0,
+        "median": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "n": 1,
+        "n_clusters": 1,
+        "n_resamples": 10000,
+        "n_empty_draws": 0,
+        "seed": 46,
+        "cluster_size_min": 1,
+        "cluster_size_max": 1,
+        "cluster_size_median": 1.0
+      },
+      "leave_one_out": [],
+      "fragile": true
+    },
+    "small_sample": {
+      "method": "discordant_exact_mapped",
+      "n": 1,
+      "b_aligned_only": 0,
+      "c_union_only": 0,
+      "discordant": 0,
+      "delta": 0.0,
+      "lb": 0.0,
+      "ub": 0.0,
+      "boundary_collapse": true,
+      "note": "No discordant pairs; percentile bootstrap may collapse at boundary.",
+      "passes_min_contrast_lb": false
+    },
+    "fragile": true,
+    "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile). Small-sample paired-binary sensitivity is reported separately.",
+    "wilson_aligned": [
+      0.0,
+      0.7934567085261071
+    ],
+    "wilson_union": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "claim_mode": "exploratory"
+}

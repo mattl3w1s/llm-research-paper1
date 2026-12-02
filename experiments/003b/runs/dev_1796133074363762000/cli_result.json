@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "decision_status": "complete",
+  "audit_verdict": "PASS",
+  "selection": {
+    "selected_rank": 299,
+    "reason": "minimum_genuinely_compressed_rank_passing_all_gates",
+    "n_candidates": 1,
+    "ordered": [
+      {
+        "rank": 299
+      }
+    ],
+    "action": "freeze_selected_rank_before_sealed_test"
+  }
+}

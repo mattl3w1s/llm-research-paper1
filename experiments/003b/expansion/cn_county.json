@@ -1,0 +1,29 @@
+{
+  "n": 456,
+  "sample": [
+    {
+      "id": "wikidata_cn_county:Q59898",
+      "subject": "Daming County",
+      "prompt": "The capital of Daming County is",
+      "answer": "Daming Town",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_cn_county",
+      "source_url": "https://www.wikidata.org/wiki/Q59898",
+      "capital_qid": "Q10934235",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_cn_county:Q119575",
+      "subject": "Shiqian County",
+      "prompt": "The capital of Shiqian County is",
+      "answer": "Tangshan Subdistrict, Shiqian",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_cn_county",
+      "source_url": "https://www.wikidata.org/wiki/Q119575",
+      "capital_qid": "Q11136039",
+      "expansion": true
+    }
+  ]
+}

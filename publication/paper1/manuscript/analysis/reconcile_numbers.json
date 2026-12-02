@@ -1,0 +1,539 @@
+{
+ "paper": "publication/paper1/manuscript/paper.md",
+ "n_checks": 76,
+ "n_missing": 0,
+ "checks": [
+  {
+   "label": "001 best NMSE",
+   "expected_text": "0.700",
+   "found": true,
+   "source": "recompute_001_geometry.json",
+   "evidence_status": "verified_archived_campaign_result"
+  },
+  {
+   "label": "001 best shuffled",
+   "expected_text": "1.255",
+   "found": true,
+   "source": "recompute_001_geometry.json",
+   "evidence_status": "verified_archived_campaign_result"
+  },
+  {
+   "label": "001b NMSE",
+   "expected_text": "0.5485",
+   "found": true,
+   "source": "recompute_001_geometry.json",
+   "evidence_status": "verified_archived_campaign_result"
+  },
+  {
+   "label": "001b shuffled",
+   "expected_text": "1.0666",
+   "found": true,
+   "source": "recompute_001_geometry.json",
+   "evidence_status": "verified_archived_campaign_result"
+  },
+  {
+   "label": "001b gain CI",
+   "expected_text": "0.771 (conditional bootstrap 95% [0.625, 0.921])",
+   "found": true,
+   "source": "recompute_001_geometry.json",
+   "evidence_status": "verified_archived_campaign_result"
+  },
+  {
+   "label": "001b split",
+   "expected_text": "205 / 44 / 45",
+   "found": true,
+   "source": "recompute_001_geometry.json",
+   "evidence_status": "verified_archived_campaign_result"
+  },
+  {
+   "label": "002 eligible/screened",
+   "expected_text": "3,769 / 4,000",
+   "found": true,
+   "source": "recompute_002.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "002 Δ",
+   "expected_text": "1.386 nats [1.255, 1.516]",
+   "found": true,
+   "source": "recompute_002.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "002 within",
+   "expected_text": "7.232 | [7.041, 7.425]",
+   "found": true,
+   "source": "recompute_002.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "002 aligned",
+   "expected_text": "7.291 | [7.096, 7.481]",
+   "found": true,
+   "source": "recompute_002.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "002 shuffled mean+ratio",
+   "expected_text": "Shuffled maps (mean of 3) | 5.905 | --- | 0.81",
+   "found": true,
+   "source": "recompute_002.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "002 mean_patch mean+ratio",
+   "expected_text": "Target mean patch | 5.563 | --- | 0.76",
+   "found": true,
+   "source": "recompute_002.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "002 random_norm mean+ratio",
+   "expected_text": "Norm-matched random | 5.497 | --- | 0.75",
+   "found": true,
+   "source": "recompute_002.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "002 unrelated mean+ratio",
+   "expected_text": "Unrelated subject | 4.541 | --- | 0.62",
+   "found": true,
+   "source": "recompute_002.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "002 flip rate",
+   "expected_text": "0.139",
+   "found": true,
+   "source": "recompute_002.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "002 donor-region CI",
+   "expected_text": "[0.228, 2.728]",
+   "found": true,
+   "source": "002 audit_results.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "002 recipient-region CI",
+   "expected_text": "[0.898, 1.841]",
+   "found": true,
+   "source": "002 audit_results.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "002 answer-component CI",
+   "expected_text": "[1.254, 1.522]",
+   "found": true,
+   "source": "002 audit_results.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "002 donor eff. clusters",
+   "expected_text": "4.0",
+   "found": true,
+   "source": "002 audit_results.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "002 drop FR",
+   "expected_text": "0.570",
+   "found": true,
+   "source": "002 audit_results.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "002 drop ES",
+   "expected_text": "1.907",
+   "found": true,
+   "source": "002 audit_results.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003a eligible/screened",
+   "expected_text": "1,835 / 2,376",
+   "found": true,
+   "source": "recompute_003a.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003a within_c",
+   "expected_text": "Within-C positive control | 3.357 | [3.142, 3.574]",
+   "found": true,
+   "source": "recompute_003a.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003a direct_primary",
+   "expected_text": "Direct primary (vs shuffled direct) | 0.173 | [0.084, 0.261]",
+   "found": true,
+   "source": "recompute_003a.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003a composed_primary",
+   "expected_text": "Composed primary (vs shuffled chain) | 0.284 | [0.198, 0.371]",
+   "found": true,
+   "source": "recompute_003a.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003a paired_diff",
+   "expected_text": "Raw gain difference, composed − direct | 0.091 | [0.046, 0.136]",
+   "found": true,
+   "source": "recompute_003a.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003a rate diff",
+   "expected_text": "−0.0022 | [−0.0071, 0.0027]; one-sided LB −0.0065",
+   "found": true,
+   "source": "recompute_003a.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003a rates",
+   "expected_text": "0.061 / 0.059",
+   "found": true,
+   "source": "recompute_003a.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003a discordant",
+   "expected_text": "22 of 1,835 pairs",
+   "found": true,
+   "source": "recompute_003a.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003a within_c donor_region CI",
+   "expected_text": "[2.706, 4.118]",
+   "found": true,
+   "source": "003a audit.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003a within_c recipient_region CI",
+   "expected_text": "[2.498, 4.497]",
+   "found": true,
+   "source": "003a audit.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003a direct_primary donor_region CI",
+   "expected_text": "[−0.080, 0.464]",
+   "found": true,
+   "source": "003a audit.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003a direct_primary recipient_region CI",
+   "expected_text": "[−0.005, 0.332]",
+   "found": true,
+   "source": "003a audit.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003a composed_primary donor_region CI",
+   "expected_text": "[−0.058, 0.640]",
+   "found": true,
+   "source": "003a audit.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003a composed_primary recipient_region CI",
+   "expected_text": "[0.137, 0.430]",
+   "found": true,
+   "source": "003a audit.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003a paired_diff donor_region CI",
+   "expected_text": "[−0.123, 0.360]",
+   "found": true,
+   "source": "003a audit.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003a paired_diff recipient_region CI",
+   "expected_text": "[0.031, 0.171]",
+   "found": true,
+   "source": "003a audit.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003a rate donor_region CI",
+   "expected_text": "[−0.0077, 0.0030]",
+   "found": true,
+   "source": "003a audit.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003a rate recipient_region CI",
+   "expected_text": "[−0.0067, 0.0034]",
+   "found": true,
+   "source": "003a audit.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003a counterfactual diff",
+   "expected_text": "−0.061",
+   "found": true,
+   "source": "posthoc_003a.json",
+   "evidence_status": "post_hoc_track_w"
+  },
+  {
+   "label": "003a counterfactual LB",
+   "expected_text": "−0.070",
+   "found": true,
+   "source": "posthoc_003a.json",
+   "evidence_status": "post_hoc_track_w"
+  },
+  {
+   "label": "003a adjusted diff",
+   "expected_text": "0.111 | [0.045, 0.178]",
+   "found": true,
+   "source": "posthoc_003a.json",
+   "evidence_status": "post_hoc_track_w"
+  },
+  {
+   "label": "003b eligible/screened",
+   "expected_text": "131 / 173",
+   "found": true,
+   "source": "recompute_003b.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b held-out F",
+   "expected_text": "0.929 [0.584, 1.299]",
+   "found": true,
+   "source": "recompute_003b.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b held-out C",
+   "expected_text": "1.122 | [0.780, 1.490]",
+   "found": true,
+   "source": "recompute_003b.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b held-out D",
+   "expected_text": "**0.286** | **[0.151, 0.423]**",
+   "found": true,
+   "source": "recompute_003b.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b held-out common-null",
+   "expected_text": "0.080 | [0.001, 0.161]",
+   "found": true,
+   "source": "recompute_003b.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b dev F",
+   "expected_text": "0.598 [0.350, 0.874]",
+   "found": true,
+   "source": "003b dev rank_curve_summary.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b dev rank 8",
+   "expected_text": "0.501 [0.267, 0.754] | −0.037 [−0.203, 0.127] | −0.181 [−0.284, −0.078]",
+   "found": true,
+   "source": "003b dev rank_curve_summary.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b dev rank 16",
+   "expected_text": "0.547 [0.272, 0.840] | 0.009 [−0.142, 0.166] | −0.134 [−0.217, −0.050]",
+   "found": true,
+   "source": "003b dev rank_curve_summary.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b dev rank 32",
+   "expected_text": "0.604 [0.308, 0.926] | 0.066 [−0.097, 0.240] | −0.069 [−0.148, 0.012]",
+   "found": true,
+   "source": "003b dev rank_curve_summary.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b dev rank 64",
+   "expected_text": "0.500 [0.282, 0.735] | −0.038 [−0.164, 0.096] | −0.085 [−0.146, −0.023]",
+   "found": true,
+   "source": "003b dev rank_curve_summary.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b dev rank 128",
+   "expected_text": "0.490 [0.265, 0.732] | −0.048 [−0.159, 0.068] | −0.073 [−0.127, −0.021]",
+   "found": true,
+   "source": "003b dev rank_curve_summary.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b dev rank 299",
+   "expected_text": "0.888 [0.650, 1.152] | 0.350 [0.237, 0.470] | 0.055 [0.005, 0.105]",
+   "found": true,
+   "source": "003b dev rank_curve_summary.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b donor-region LB",
+   "expected_text": "−0.010",
+   "found": true,
+   "source": "003b test decision.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003b raw gains",
+   "expected_text": "2.802 vs 2.815 nats",
+   "found": true,
+   "source": "003b test pairs.jsonl",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b shuffled gains",
+   "expected_text": "(1.68) than full-rank shuffled maps (1.89)",
+   "found": true,
+   "source": "derived from pairs.jsonl and recompute_003b.json",
+   "evidence_status": "independently_recomputed_from_raw_observations"
+  },
+  {
+   "label": "003b payload bytes",
+   "expected_text": "1,260 bytes",
+   "found": true,
+   "source": "003b interface_storage",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003b energy rank 8",
+   "expected_text": "99.3%",
+   "found": true,
+   "source": "003b test decision.json",
+   "evidence_status": "verified_archived_result"
+  },
+  {
+   "label": "003c recipient-known",
+   "expected_text": "117 of the 123 development facts",
+   "found": true,
+   "source": "recompute_003c.json",
+   "evidence_status": "independently_recomputed_from_raw_margins"
+  },
+  {
+   "label": "003c recoveries",
+   "expected_text": "0/1",
+   "found": true,
+   "source": "recompute_003c.json",
+   "evidence_status": "independently_recomputed_from_raw_margins"
+  },
+  {
+   "label": "002 donor overlap",
+   "expected_text": "83.0%",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "002 recipient overlap",
+   "expected_text": "82.1%",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "002 cross-class Δ",
+   "expected_text": "1.712 [1.559, 1.870]",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "002 same-class Δ",
+   "expected_text": "0.364 [0.160, 0.575]",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "002 same-class excl FR",
+   "expected_text": "−0.094 [−0.342, 0.161]",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "002 control flips row",
+   "expected_text": "0.124 / 0.086 / 0.091 / 0.083 / 0.076",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "002 n_cal/rank",
+   "expected_text": "184 / 183",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "002 Δ median",
+   "expected_text": "0.915",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "002 within−aligned",
+   "expected_text": "−0.059 [−0.189, 0.070]",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "003a control flips",
+   "expected_text": "0.087 / 0.049 / 0.046 / 0.048 / 0.049",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "003a identity nonzero frac",
+   "expected_text": "79%",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "003b raw gain k=8",
+   "expected_text": "−0.241 [−0.357, −0.127]",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "003b held-out raw diff",
+   "expected_text": "−0.013 [−0.082, 0.054]",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "003b matched shuffle diff",
+   "expected_text": "−0.207 | [−0.324, −0.088]",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  },
+  {
+   "label": "003b matched shuffle magnitude",
+   "expected_text": "0.207 [0.088, 0.324]",
+   "found": true,
+   "source": "review_followup/report.json",
+   "evidence_status": "post_hoc_e_review_followup"
+  }
+ ]
+}

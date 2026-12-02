@@ -1,0 +1,41 @@
+{
+  "n": 3,
+  "sample": [
+    {
+      "id": "wikidata_jp_admin:Q15674",
+      "subject": "Kagoshima",
+      "prompt": "The capital of Kagoshima is",
+      "answer": "Yamashita-ch\u014d",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_jp_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q15674",
+      "capital_qid": "Q11466016",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_jp_admin:Q174691",
+      "subject": "Shizuoka",
+      "prompt": "The capital of Shizuoka is",
+      "answer": "Aoi-ku",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_jp_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q174691",
+      "capital_qid": "Q1131483",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_jp_admin:Q185125",
+      "subject": "Hamamatsu",
+      "prompt": "The capital of Hamamatsu is",
+      "answer": "Naka-ku",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_jp_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q185125",
+      "capital_qid": "Q1075863",
+      "expansion": true
+    }
+  ]
+}

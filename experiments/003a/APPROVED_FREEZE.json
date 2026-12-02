@@ -1,0 +1,47 @@
+{
+  "approved": true,
+  "stage": "sealed_test",
+  "sealed_test_approved": true,
+  "date": "2026-11-30",
+  "timezone": "America/Chicago",
+  "dataset": "experiments/003a/entities.jsonl",
+  "freeze": "experiments/003a/freeze.json",
+  "dev_approval": "experiments/003a/DEV_APPROVAL.md",
+  "authorization": {
+    "source": "todo.md conditional human authorization",
+    "condition": "readiness corrections and checks complete",
+    "readiness_commit": "32e4faf",
+    "compute": "local only; no paid resources",
+    "campaigns_authorized": 1
+  },
+  "frozen_configuration": {
+    "dataset_sha256": "9e378278eaf005f0f71bf1e012482b1fc7d2d65542fd05f864f04bf6bfa4948b",
+    "freeze_sha256": "cf929e02dbaabe2ad0827387a97b45b4ffd20c3b1f3c3967af90d6df4f6430b1",
+    "frozen_layer_triple": {
+      "a_offset": -9,
+      "b_offset": -5,
+      "c_offset": -13
+    },
+    "scale_convention": "frobenius",
+    "map_calibration_n": 300,
+    "pins": {
+      "qwen": {
+        "repo": "Qwen/Qwen2.5-1.5B",
+        "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+      },
+      "smol": {
+        "repo": "HuggingFaceTB/SmolLM2-1.7B",
+        "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+      },
+      "olmo": {
+        "repo": "allenai/OLMo-2-0425-1B",
+        "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf"
+      }
+    },
+    "ni_margin": 0.1,
+    "harm_threshold_nats": 0.5,
+    "eligible_floor": 505,
+    "campaign_seed": 42
+  },
+  "notes": "User conditionally authorized one local sealed 003a campaign after readiness checks. Scientific design unchanged from sealed prep."
+}

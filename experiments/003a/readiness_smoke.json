@@ -1,0 +1,70 @@
+{
+  "status": "complete",
+  "device": "mps",
+  "dataset_sha256": "9e378278eaf005f0f71bf1e012482b1fc7d2d65542fd05f864f04bf6bfa4948b",
+  "n_cal_fixture": 16,
+  "layers": {
+    "a_offset": -9,
+    "b_offset": -5,
+    "c_offset": -13
+  },
+  "pins": {
+    "qwen": {
+      "repo": "Qwen/Qwen2.5-1.5B",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+    },
+    "smol": {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B",
+      "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+    },
+    "olmo": {
+      "repo": "allenai/OLMo-2-0425-1B",
+      "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf"
+    }
+  },
+  "checks": [
+    {
+      "name": "qwen_blocks",
+      "ok": true,
+      "n": 28
+    },
+    {
+      "name": "qwen_hook",
+      "ok": true
+    },
+    {
+      "name": "smol_blocks",
+      "ok": true,
+      "n": 24
+    },
+    {
+      "name": "smol_hook",
+      "ok": true
+    },
+    {
+      "name": "olmo_blocks",
+      "ok": true,
+      "n": 16
+    },
+    {
+      "name": "olmo_hook",
+      "ok": true
+    },
+    {
+      "name": "control_rng_stable",
+      "ok": true
+    },
+    {
+      "name": "compose_finite",
+      "ok": true
+    },
+    {
+      "name": "direct_finite",
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 38.67771912494209,
+  "peak_rss_mb_max_sample": 5765472.0,
+  "patched_held_out_outcomes_inspected": false,
+  "note": "Calibration-only instrumentation; not confirmatory."
+}

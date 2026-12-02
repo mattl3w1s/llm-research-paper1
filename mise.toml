@@ -1,0 +1,128 @@
+[tools]
+python = "3.12"
+uv = "latest"
+# Manuscript toolchain (publication:pdf). Tectonic is a self-contained XeTeX engine
+# that fetches only the TeX packages a document needs, then caches them.
+# Pandoc (>= 3.1) comes from the system (e.g. `brew install pandoc`): mise 2026.6.10
+# fails GitHub attestation verification for jgm/pandoc releases, and we do not
+# disable that check.
+"github:tectonic-typesetting/tectonic" = "0.16.9"
+
+[tasks.setup]
+run = "uv sync --group dev"
+[tasks.test]
+run = "uv run pytest -q"
+[tasks.lint]
+run = "uv run ruff check ."
+[tasks.smoke]
+run = "uv run python -m platonic_swarm.smoke"
+[tasks.notebook]
+run = "uv run jupyter lab"
+
+[tasks."models:pin"]
+run = "uv run python -m platonic_swarm.models pin"
+
+[tasks."models:pull"]
+run = "uv run python -m platonic_swarm.models pull"
+
+[tasks."models:list"]
+run = "uv run python -m platonic_swarm.models list"
+
+[tasks."models:verify"]
+run = "uv run python -m platonic_swarm.models verify"
+
+[tasks."research:smoke"]
+run = "uv run python -m platonic_swarm.campaign --synthetic --seconds 60"
+
+[tasks."research:pilot"]
+run = "uv run python -m platonic_swarm.campaign"
+
+[tasks."research:confirm"]
+run = "uv run python -m platonic_swarm.campaign --study confirm"
+
+[tasks."research:causal-smoke"]
+run = "uv run python -m platonic_swarm.causal --stage smoke --dataset-sha256 2fb91bfe5015a1b6984a46ac734210d94363b5e7325e4cfa0a3e46a6eedc2bd0 --seconds 120"
+
+[tasks."research:causal-dev"]
+run = "uv run python -m platonic_swarm.causal --stage dev --dataset-sha256 2fb91bfe5015a1b6984a46ac734210d94363b5e7325e4cfa0a3e46a6eedc2bd0 --seconds 3600"
+
+[tasks."research:causal-test"]
+run = "uv run python -m platonic_swarm.causal --stage test --dataset experiments/002/entities_expanded.jsonl --freeze experiments/002/freeze_expanded.json --dataset-sha256 f5dc4757166977ea45cc998c4ad4b002c1a8474d20a7b67630119246a9502d7c --seconds 259200"
+
+[tasks."research:archive"]
+description = "Archive a completed run into experiments/<id>/runs (pass experiment ID and run directory)"
+run = "uv run python scripts/archive_run.py"
+
+[tasks."research:audit"]
+description = "Offline statistical audit of an archived confirmatory run (pass experiment ID and archive directory)"
+run = "uv run python -m platonic_swarm.audit"
+
+[tasks."research:transitivity-smoke"]
+description = "Synthetic 003a transitivity smoke (no model C pin / no real inference)"
+run = "uv run python -m platonic_swarm.transitivity --stage smoke --seconds 120"
+
+[tasks."research:transitivity-smoke-real"]
+description = "Real A/B/C instrumentation smoke after OLMo pin (requires --confirm-real-run)"
+run = "uv run python -m platonic_swarm.transitivity --stage smoke-real --seconds 1800 --confirm-real-run"
+
+[tasks."research:transitivity-dev"]
+description = "003a development layer search (requires --confirm-real-run; not sealed test)"
+run = "uv run python -m platonic_swarm.transitivity --stage dev --seconds 7200 --confirm-real-run"
+
+[tasks."research:transitivity-test"]
+description = "003a sealed test (fail-closed until APPROVED_FREEZE.sealed_test_approved=true; requires --confirm-real-run)"
+run = "uv run python -m platonic_swarm.transitivity --stage test --seconds 259200 --confirm-real-run"
+
+[tasks."research:transitivity-test-validate"]
+description = "003a sealed config validation only (no inference; still fail-closed without sealed_test_approved)"
+run = "uv run python -m platonic_swarm.transitivity --stage test --seconds 120 --confirm-real-run --validate-only"
+
+[tasks."research:dimreduce-smoke"]
+description = "003b synthetic dimensionality-reduction smoke (no real models)"
+run = "uv run python -m platonic_swarm.dimreduce --stage smoke --seconds 120"
+
+[tasks."research:dimreduce-validate"]
+description = "003b config/freeze validation only (no model load; fail-closed real stages)"
+run = "uv run python -m platonic_swarm.dimreduce --stage validate --seconds 120"
+
+[tasks."research:dimreduce-dev"]
+description = "003b real-model development (fail-closed until APPROVED_FREEZE.development_approved)"
+run = "uv run python -m platonic_swarm.dimreduce --stage dev --seconds 7200 --confirm-real-run"
+
+[tasks."research:dimreduce-test"]
+description = "003b sealed test (fail-closed until sealed_test_approved; no auto-run from prep)"
+run = "uv run python -m platonic_swarm.dimreduce --stage test --seconds 259200 --confirm-real-run"
+
+[tasks."research:darkmem-smoke"]
+description = "003c synthetic/unit dark-memory smoke (no real models)"
+run = "uv run python -m platonic_swarm.darkmem --stage smoke --seconds 120"
+
+[tasks."research:darkmem-smoke-real"]
+description = "003c pinned-model numerical smoke (counts against combined 7200s budget)"
+run = "uv run python -m platonic_swarm.darkmem --stage smoke --confirm-real-run"
+
+[tasks."research:darkmem-validate"]
+description = "003c config/freeze validation only (no model load; fail-closed sealed stage)"
+run = "uv run python -m platonic_swarm.darkmem --stage validate --seconds 120"
+
+[tasks."research:darkmem-dev"]
+description = "003c real-model development (combined budget; requires development_approved)"
+run = "uv run python -m platonic_swarm.darkmem --stage dev --confirm-real-run"
+
+[tasks."research:darkmem-test"]
+description = "003c sealed test (fail-closed until sealed_test_approved; no auto-run from prep)"
+run = "uv run python -m platonic_swarm.darkmem --stage test --seconds 259200 --confirm-real-run"
+
+[tasks."publication:rebuild"]
+description = "Publication I Track E offline evidence rebuild (no model inference)"
+run = "uv run python publication/paper1/analysis/rebuild.py && uv run python publication/paper1/analysis/plot_figures.py"
+
+[tasks."publication:pdf"]
+description = "Build the Publication I manuscript PDF and private arXiv TeX bundle (pandoc + citeproc + tectonic; no inference)"
+env = { SOURCE_DATE_EPOCH = "1796083200" }
+run = [
+  "command -v pandoc >/dev/null || { echo 'pandoc >= 3.1 not found; install it (e.g. brew install pandoc)'; exit 1; }",
+  "uv run python publication/paper1/manuscript/analysis/reconcile_numbers.py",
+  "pandoc --defaults publication/paper1/manuscript/pandoc.yaml",
+  "python3 publication/paper1/manuscript/build_arxiv_bundle.py",
+]

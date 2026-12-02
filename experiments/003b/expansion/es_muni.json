@@ -1,0 +1,41 @@
+{
+  "n": 776,
+  "sample": [
+    {
+      "id": "wikidata_es_muni:Q4476",
+      "subject": "Zalla",
+      "prompt": "The capital of Zalla is",
+      "answer": "Mimetiz",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_es_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q4476",
+      "capital_qid": "Q9033246",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_es_muni:Q4481",
+      "subject": "Barrika",
+      "prompt": "The capital of Barrika is",
+      "answer": "Elexalde",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_es_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q4481",
+      "capital_qid": "Q12256694",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_es_muni:Q5836",
+      "subject": "Toledo",
+      "prompt": "The capital of Toledo is",
+      "answer": "Toledo city",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_es_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q5836",
+      "capital_qid": "Q31844059",
+      "expansion": true
+    }
+  ]
+}

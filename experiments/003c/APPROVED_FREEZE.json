@@ -1,0 +1,54 @@
+{
+  "experiment": "003c",
+  "approved": true,
+  "development_approved": true,
+  "sealed_test_approved": false,
+  "confirmatory_claim_authorized": false,
+  "claim_mode": "exploratory",
+  "dataset_sha256": "ee91d929ac2a1ebcf393837370cfeecefdb955fd157fc946d26a8a00bd218d7b",
+  "freeze_sha256": "df20188fd3dd7f1f09f78ac6995ea32e44ba5c619407cf1dc024f0a488ba6a22",
+  "source_offset": -5,
+  "target_offset": -13,
+  "scale_convention": "frobenius",
+  "map_calibration_n": 300,
+  "min_recovery_contrast": 0.05,
+  "relation": "capital_of",
+  "control_seeds": {
+    "campaign_seed": 42,
+    "shuffle_seeds": [200, 201, 202]
+  },
+  "model_pins": {
+    "qwen": {
+      "repo": "Qwen/Qwen2.5-1.5B",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+    },
+    "smol": {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B",
+      "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+    }
+  },
+  "models_lock_sha256": "247539d3827a297eaa4520ba13755477e58b4db0ca9167797c67bbfc623a4b5b",
+  "generation_protocol": "full_prefix_use_cache_false_reapply_subject_patch",
+  "resume_supported": false,
+  "combined_cap_seconds": 7200,
+  "local_time_cap_seconds_dev": 7200,
+  "local_time_cap_seconds_test": 259200,
+  "code_identity": {
+    "git_head_at_prep": "f087eb6338ad3442af9a074a3eb11417b6e32153",
+    "authorization": "bounded smoke+dev after focused preflight; resume disabled; combined 7200s ledger"
+  },
+  "campaign_closed": true,
+  "one_run_authorization_exhausted": true,
+  "closeout": {
+    "scientific_recovery_success": false,
+    "formal_status": "fail_null_controls",
+    "interpretation": "inconclusive_insufficient_eligibility",
+    "n_screened_development": 123,
+    "n_eligible": 1,
+    "aligned_recoveries": "0/1",
+    "budget_consumed_seconds": 417.5682351589203,
+    "published_archives": "publication/paper1/archives/003c/",
+    "closeout_doc": "experiments/003c/CLOSEOUT.md"
+  },
+  "notes": "Historic one-run authorization completed and closed. sealed_test_approved=false; held-out untouched. No further 003c inference under this marker."
+}

@@ -1,0 +1,41 @@
+{
+  "n": 780,
+  "sample": [
+    {
+      "id": "wikidata_in_district:Q15112",
+      "subject": "Ariyalur district",
+      "prompt": "The capital of Ariyalur district is",
+      "answer": "Ariyalur",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_in_district",
+      "source_url": "https://www.wikidata.org/wiki/Q15112",
+      "capital_qid": "Q589083",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_in_district:Q15116",
+      "subject": "Chennai district",
+      "prompt": "The capital of Chennai district is",
+      "answer": "Chennai",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_in_district",
+      "source_url": "https://www.wikidata.org/wiki/Q15116",
+      "capital_qid": "Q1352",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_in_district:Q15136",
+      "subject": "Coimbatore district",
+      "prompt": "The capital of Coimbatore district is",
+      "answer": "Coimbatore",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_in_district",
+      "source_url": "https://www.wikidata.org/wiki/Q15136",
+      "capital_qid": "Q9885",
+      "expansion": true
+    }
+  ]
+}

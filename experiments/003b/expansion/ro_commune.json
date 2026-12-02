@@ -1,0 +1,41 @@
+{
+  "n": 151,
+  "sample": [
+    {
+      "id": "wikidata_ro_commune:Q1084113",
+      "subject": "Cacica",
+      "prompt": "The capital of Cacica is",
+      "answer": "P\u00e2rte\u0219tii de Sus",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ro_commune",
+      "source_url": "https://www.wikidata.org/wiki/Q1084113",
+      "capital_qid": "Q12140592",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_ro_commune:Q1092709",
+      "subject": "Ticu\u0219u",
+      "prompt": "The capital of Ticu\u0219u is",
+      "answer": "Ticu\u0219u Vechi",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ro_commune",
+      "source_url": "https://www.wikidata.org/wiki/Q1092709",
+      "capital_qid": "Q3891358",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_ro_commune:Q1132021",
+      "subject": "Corbi\u021ba",
+      "prompt": "The capital of Corbi\u021ba is",
+      "answer": "\u0218erb\u0103ne\u0219ti",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ro_commune",
+      "source_url": "https://www.wikidata.org/wiki/Q1132021",
+      "capital_qid": "Q12171687",
+      "expansion": true
+    }
+  ]
+}

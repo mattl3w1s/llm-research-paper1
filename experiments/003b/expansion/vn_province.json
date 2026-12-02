@@ -1,0 +1,29 @@
+{
+  "n": 190,
+  "sample": [
+    {
+      "id": "wikidata_vn_province:Q9460",
+      "subject": "Mazz\u00e8",
+      "prompt": "The capital of Mazz\u00e8 is",
+      "answer": "Mazze",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_vn_province",
+      "source_url": "https://www.wikidata.org/wiki/Q9460",
+      "capital_qid": "Q30027387",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_vn_province:Q10245",
+      "subject": "Roure",
+      "prompt": "The capital of Roure is",
+      "answer": "Balma",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_vn_province",
+      "source_url": "https://www.wikidata.org/wiki/Q10245",
+      "capital_qid": "Q18442020",
+      "expansion": true
+    }
+  ]
+}

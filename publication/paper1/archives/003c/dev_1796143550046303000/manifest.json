@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "stage": "dev",
+  "mode": "real",
+  "split": "development",
+  "claim_mode": "exploratory",
+  "n_screened": 123,
+  "n_eligible": 1,
+  "n_recipient_known": 117,
+  "attrition": {
+    "total_screened": 123,
+    "counts": {
+      "recipient_known": 117,
+      "other": 2,
+      "donor_known_recipient_mixed": 1,
+      "donor_unknown_recipient_failed": 2,
+      "darkmem_eligible": 1
+    },
+    "fractions": {
+      "recipient_known": 0.9512195121951219,
+      "other": 0.016260162601626018,
+      "donor_known_recipient_mixed": 0.008130081300813009,
+      "donor_unknown_recipient_failed": 0.016260162601626018,
+      "darkmem_eligible": 0.008130081300813009
+    }
+  },
+  "started_unix": 1796143550.0463018,
+  "elapsed_seconds": 417.24012899398804,
+  "real_model_inference": true,
+  "dataset_sha256": "ee91d929ac2a1ebcf393837370cfeecefdb955fd157fc946d26a8a00bd218d7b",
+  "freeze_sha256": "df20188fd3dd7f1f09f78ac6995ea32e44ba5c619407cf1dc024f0a488ba6a22",
+  "generation_settings": {
+    "do_sample": false,
+    "max_new_tokens": 8,
+    "temperature": null,
+    "stop_on_newline": true
+  },
+  "resume_supported": false
+}

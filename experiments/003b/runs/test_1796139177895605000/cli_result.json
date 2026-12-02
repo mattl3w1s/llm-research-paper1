@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "decision_status": "complete",
+  "audit_verdict": "PASS",
+  "selection": {
+    "selected_rank": 299,
+    "reason": "frozen_single_rank_sealed_or_override",
+    "n_candidates": 1,
+    "ordered": [
+      {
+        "rank": 299
+      }
+    ],
+    "action": "report_frozen_rank_outcome",
+    "frozen_rank": 299,
+    "passed": true
+  }
+}

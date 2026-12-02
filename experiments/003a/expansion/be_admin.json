@@ -1,0 +1,41 @@
+{
+  "n": 669,
+  "sample": [
+    {
+      "id": "wikidata_be_admin:Q1296",
+      "subject": "Ghent",
+      "prompt": "The capital of Ghent is",
+      "answer": "Ghent",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_be_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q1296",
+      "capital_qid": "Q31590146",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_be_admin:Q12437",
+      "subject": "Kaprijke",
+      "prompt": "The capital of Kaprijke is",
+      "answer": "Kaprijke",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_be_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q12437",
+      "capital_qid": "Q21767157",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_be_admin:Q12440",
+      "subject": "Eeklo",
+      "prompt": "The capital of Eeklo is",
+      "answer": "Eeklo",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_be_admin",
+      "source_url": "https://www.wikidata.org/wiki/Q12440",
+      "capital_qid": "Q31575952",
+      "expansion": true
+    }
+  ]
+}

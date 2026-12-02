@@ -1,0 +1,41 @@
+{
+  "n": 75,
+  "sample": [
+    {
+      "id": "wikidata_au_lga:Q175701",
+      "subject": "Shire of Nillumbik",
+      "prompt": "The capital of Shire of Nillumbik is",
+      "answer": "Greensborough",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_au_lga",
+      "source_url": "https://www.wikidata.org/wiki/Q175701",
+      "capital_qid": "Q5604476",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_au_lga:Q188422",
+      "subject": "Yarra Ranges Shire",
+      "prompt": "The capital of Yarra Ranges Shire is",
+      "answer": "Lilydale",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_au_lga",
+      "source_url": "https://www.wikidata.org/wiki/Q188422",
+      "capital_qid": "Q6548615",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_au_lga:Q278688",
+      "subject": "Shire of Moyne",
+      "prompt": "The capital of Shire of Moyne is",
+      "answer": "Port Fairy",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_au_lga",
+      "source_url": "https://www.wikidata.org/wiki/Q278688",
+      "capital_qid": "Q459900",
+      "expansion": true
+    }
+  ]
+}

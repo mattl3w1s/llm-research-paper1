@@ -1,0 +1,1460 @@
+{
+  "source_run": "experiments/003b/runs/dev_1796133074363762000",
+  "decision_sha256": "58377d112ba473f42bd0f87b243ea3d97a8eaac25095a1a2e86853d80f410c1d",
+  "pairs_sha256": "e0f981ac19efebcfcce276fdf15b2dc3fb384ac224ba5e9e60c466f0e8e134d9",
+  "n_pair_rows": 774,
+  "n_eligible_pairs_rank299": 129,
+  "operator_rank_full": 1536,
+  "operator_rank_supported": 299,
+  "numerical_rank": 299,
+  "rank_selection_stored": {
+    "selected_rank": 299,
+    "reason": "minimum_genuinely_compressed_rank_passing_all_gates",
+    "n_candidates": 1,
+    "ordered": [
+      {
+        "rank": 299
+      }
+    ],
+    "action": "freeze_selected_rank_before_sealed_test"
+  },
+  "rank_selection_recomputed": {
+    "selected_rank": 299,
+    "reason": "minimum_genuinely_compressed_rank_passing_all_gates",
+    "n_candidates": 1,
+    "ordered": [
+      {
+        "rank": 299
+      }
+    ],
+    "action": "freeze_selected_rank_before_sealed_test"
+  },
+  "rank_curve": {
+    "8": {
+      "status": "fail",
+      "scientific_retention_success": false,
+      "confirmatory_success": false,
+      "taxonomy": "fail_retention",
+      "rank": 8,
+      "operator_rank": 8,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 129,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 0.5978000847868217,
+        "median": 0.4713541666666667,
+        "bootstrap_95": [
+          0.3497002180232558,
+          0.8741137758397933
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 0.5005526283914729,
+      "compressed_vs_shuffled": {
+        "mean": 0.5005526283914729,
+        "median": 0.3072916666666667,
+        "bootstrap_95": [
+          0.2668052653625646,
+          0.7540138422056686
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 3.4821342054263567,
+        "median": 1.5703125,
+        "bootstrap_95": [
+          2.7008635764898257,
+          4.348484340933866
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": -0.03746744791666669,
+        "median": 0.013802083333333437,
+        "bootstrap_95": [
+          -0.2032367116844315,
+          0.12733102882247244
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": -0.09724745639534885,
+        "median": -0.02734375,
+        "bootstrap_95": [
+          -0.2742392843083818,
+          0.07487777197391794
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": true,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": false,
+        "harm_excluded": true,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [
+        "retention_lb_not_positive",
+        "cluster_robust_fragile"
+      ],
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": true,
+          "recipient_region": true,
+          "shared_answer_component": true
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": -0.18089344113372094,
+          "median": -0.10859375000000004,
+          "bootstrap_95": [
+            -0.2837003359930152,
+            -0.07782064748364831
+          ],
+          "n": 129,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success.",
+      "cluster_sensitivity_compact": {
+        "full_primary": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.16312210604039634,
+              1.0851542553870506
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.5978000847868217
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              0.15886608438754304,
+              1.127800379129923
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.5978000847868217
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.3374797538657272,
+              0.8678869822668651
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.5978000847868217
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.24688679788376391,
+              1.1062948544539077
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.5005526283914729
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              0.008605224609375003,
+              1.108128405296406
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.5005526283914729
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.25216261495358105,
+              0.7572704829635816
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.5005526283914729
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "bootstrap_95": [
+              -0.36884361543517186,
+              0.3822037854606722
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": -0.03746744791666669
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              -0.22605816222073738,
+              0.13390221394730004
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": -0.03746744791666669
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              -0.2030383813412483,
+              0.13104400996245147
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": -0.03746744791666669
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "bootstrap_95": [
+              2.2159105484059314,
+              5.92520968672158
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 3.4821342054263567
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              2.2473542369495743,
+              5.577885083395336
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 3.4821342054263567
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              2.6805269248725834,
+              4.3998815674818195
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 3.4821342054263567
+          }
+        }
+      }
+    },
+    "16": {
+      "status": "fail",
+      "scientific_retention_success": false,
+      "confirmatory_success": false,
+      "taxonomy": "fail_retention",
+      "rank": 16,
+      "operator_rank": 16,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 129,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 0.5978000847868217,
+        "median": 0.4713541666666667,
+        "bootstrap_95": [
+          0.3497002180232558,
+          0.8741137758397933
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 0.5469380854328166,
+      "compressed_vs_shuffled": {
+        "mean": 0.5469380854328166,
+        "median": 0.39583333333333337,
+        "bootstrap_95": [
+          0.2717076343467377,
+          0.8402231457929586
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 3.4821342054263567,
+        "median": 1.5703125,
+        "bootstrap_95": [
+          2.7008635764898257,
+          4.348484340933866
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": 0.00891800912467698,
+        "median": 0.03046874999999971,
+        "bootstrap_95": [
+          -0.14241365181383242,
+          0.1663048117783026
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": -0.05086199935400519,
+        "median": -0.0390625,
+        "bootstrap_95": [
+          -0.20396495099523582,
+          0.10623000191779712
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": true,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": false,
+        "harm_excluded": true,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [
+        "retention_lb_not_positive",
+        "cluster_robust_fragile"
+      ],
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": true,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": true,
+          "recipient_region": true,
+          "shared_answer_component": true
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": -0.13426447432170543,
+          "median": -0.09348958333333335,
+          "bootstrap_95": [
+            -0.21703354630975452,
+            -0.05027529221172487
+          ],
+          "n": 129,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success.",
+      "cluster_sensitivity_compact": {
+        "full_primary": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.16312210604039634,
+              1.0851542553870506
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.5978000847868217
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              0.15886608438754304,
+              1.127800379129923
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.5978000847868217
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.3374797538657272,
+              0.8678869822668651
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.5978000847868217
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.21841010289774823,
+              1.128413755169238
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.5469380854328166
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              -0.002393442789713506,
+              1.2216613020865956
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.5469380854328166
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.25912760653237044,
+              0.8411542710099724
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.5469380854328166
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "bootstrap_95": [
+              -0.21545905507287427,
+              0.30644206781496924
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.00891800912467698
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              -0.20279976475559647,
+              0.22451872249201157
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.00891800912467698
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              -0.14494667903192357,
+              0.16880906435254317
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.00891800912467698
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "bootstrap_95": [
+              2.2159105484059314,
+              5.92520968672158
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 3.4821342054263567
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              2.2473542369495743,
+              5.577885083395336
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 3.4821342054263567
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              2.6805269248725834,
+              4.3998815674818195
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 3.4821342054263567
+          }
+        }
+      }
+    },
+    "32": {
+      "status": "fail",
+      "scientific_retention_success": false,
+      "confirmatory_success": false,
+      "taxonomy": "fail_retention",
+      "rank": 32,
+      "operator_rank": 32,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 129,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 0.5978000847868217,
+        "median": 0.4713541666666667,
+        "bootstrap_95": [
+          0.3497002180232558,
+          0.8741137758397933
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 0.6037023578811369,
+      "compressed_vs_shuffled": {
+        "mean": 0.6037023578811369,
+        "median": 0.34895833333333326,
+        "bootstrap_95": [
+          0.3079769952660691,
+          0.9256665922258557
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 3.4821342054263567,
+        "median": 1.5703125,
+        "bootstrap_95": [
+          2.7008635764898257,
+          4.348484340933866
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": 0.06568228157299744,
+        "median": 0.0763671875,
+        "bootstrap_95": [
+          -0.09664741614684269,
+          0.24019558061308952
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": 0.00590227309431527,
+        "median": 0.03548177083333326,
+        "bootstrap_95": [
+          -0.15536077928173447,
+          0.1778118123687823
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": true,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": false,
+        "harm_excluded": true,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [
+        "retention_lb_not_positive",
+        "cluster_robust_fragile"
+      ],
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": true,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": true,
+          "recipient_region": true,
+          "shared_answer_component": true
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": -0.06927764656007754,
+          "median": -0.059700520833333326,
+          "bootstrap_95": [
+            -0.147885417297521,
+            0.012259685506500305
+          ],
+          "n": 129,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success.",
+      "cluster_sensitivity_compact": {
+        "full_primary": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.16312210604039634,
+              1.0851542553870506
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.5978000847868217
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              0.15886608438754304,
+              1.127800379129923
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.5978000847868217
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.3374797538657272,
+              0.8678869822668651
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.5978000847868217
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.1507166626406991,
+              1.2581839140801336
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.6037023578811369
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              -0.024779706974275974,
+              1.3872526190108974
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.6037023578811369
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.2957149810760209,
+              0.9314746515603733
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.6037023578811369
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "bootstrap_95": [
+              -0.13581173089189139,
+              0.3800004007090692
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.06568228157299744
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              -0.22308973211785543,
+              0.38589625231903
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.06568228157299744
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              -0.09472857254154424,
+              0.23732565229366992
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.06568228157299744
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "bootstrap_95": [
+              2.2159105484059314,
+              5.92520968672158
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 3.4821342054263567
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              2.2473542369495743,
+              5.577885083395336
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 3.4821342054263567
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              2.6805269248725834,
+              4.3998815674818195
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 3.4821342054263567
+          }
+        }
+      }
+    },
+    "64": {
+      "status": "fail",
+      "scientific_retention_success": false,
+      "confirmatory_success": false,
+      "taxonomy": "fail_retention",
+      "rank": 64,
+      "operator_rank": 64,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 129,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 0.5978000847868217,
+        "median": 0.4713541666666667,
+        "bootstrap_95": [
+          0.3497002180232558,
+          0.8741137758397933
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 0.5003267825419896,
+      "compressed_vs_shuffled": {
+        "mean": 0.5003267825419896,
+        "median": 0.265625,
+        "bootstrap_95": [
+          0.2823862948158915,
+          0.7354106104651162
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 3.4821342054263567,
+        "median": 1.5703125,
+        "bootstrap_95": [
+          2.7008635764898257,
+          4.348484340933866
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": -0.03769329376614986,
+        "median": -0.04908854166666665,
+        "bootstrap_95": [
+          -0.16429876125444123,
+          0.09567804223191213
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": -0.09747330224483203,
+        "median": -0.12434895833333326,
+        "bootstrap_95": [
+          -0.23632411907501613,
+          0.045651458030523256
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": true,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": false,
+        "harm_excluded": true,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [
+        "retention_lb_not_positive",
+        "cluster_robust_fragile"
+      ],
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": true,
+          "recipient_region": true,
+          "shared_answer_component": true
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": -0.084671753875969,
+          "median": -0.058072916666666696,
+          "bootstrap_95": [
+            -0.14577456294412144,
+            -0.02315972222222222
+          ],
+          "n": 129,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success.",
+      "cluster_sensitivity_compact": {
+        "full_primary": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.16312210604039634,
+              1.0851542553870506
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.5978000847868217
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              0.15886608438754304,
+              1.127800379129923
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.5978000847868217
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.3374797538657272,
+              0.8678869822668651
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.5978000847868217
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.23520982408976937,
+              0.9471755726849276
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.5003267825419896
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              0.11037941267996126,
+              0.9820259166899182
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.5003267825419896
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.2722390633083801,
+              0.7358448289841177
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.5003267825419896
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "bootstrap_95": [
+              -0.22019125839943587,
+              0.22983104050761502
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": -0.03769329376614986
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              -0.20360847147102024,
+              0.10321022874588011
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": -0.03769329376614986
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              -0.16547068266729542,
+              0.0938184094938572
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": -0.03769329376614986
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "bootstrap_95": [
+              2.2159105484059314,
+              5.92520968672158
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 3.4821342054263567
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              2.2473542369495743,
+              5.577885083395336
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 3.4821342054263567
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              2.6805269248725834,
+              4.3998815674818195
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 3.4821342054263567
+          }
+        }
+      }
+    },
+    "128": {
+      "status": "fail",
+      "scientific_retention_success": false,
+      "confirmatory_success": false,
+      "taxonomy": "fail_retention",
+      "rank": 128,
+      "operator_rank": 128,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 129,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 0.5978000847868217,
+        "median": 0.4713541666666667,
+        "bootstrap_95": [
+          0.3497002180232558,
+          0.8741137758397933
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 0.48963884851421186,
+      "compressed_vs_shuffled": {
+        "mean": 0.48963884851421186,
+        "median": 0.328125,
+        "bootstrap_95": [
+          0.26461484450702516,
+          0.732009327812096
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 3.4821342054263567,
+        "median": 1.5703125,
+        "bootstrap_95": [
+          2.7008635764898257,
+          4.348484340933866
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": -0.0483812277939277,
+        "median": -0.08776041666666679,
+        "bootstrap_95": [
+          -0.1585103699834464,
+          0.0677380434179182
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": -0.10816123627260987,
+        "median": -0.15104166666666696,
+        "bootstrap_95": [
+          -0.22903901329336243,
+          0.017939636072755092
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": true,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": false,
+        "harm_excluded": true,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [
+        "retention_lb_not_positive",
+        "cluster_robust_fragile"
+      ],
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": true,
+          "recipient_region": true,
+          "shared_answer_component": true
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": -0.07328230983527133,
+          "median": -0.03981119791666665,
+          "bootstrap_95": [
+            -0.1272799958615956,
+            -0.02113777416929106
+          ],
+          "n": 129,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success.",
+      "cluster_sensitivity_compact": {
+        "full_primary": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.16312210604039634,
+              1.0851542553870506
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.5978000847868217
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              0.15886608438754304,
+              1.127800379129923
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.5978000847868217
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.3374797538657272,
+              0.8678869822668651
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.5978000847868217
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.18999706878715072,
+              0.841172119321269
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.48963884851421186
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              0.08325220587941881,
+              1.030458273252309
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.48963884851421186
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.25745990135902114,
+              0.7374475542704263
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.48963884851421186
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "bootstrap_95": [
+              -0.1815207211215904,
+              0.0785106384763768
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": -0.0483812277939277
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              -0.14999081367358835,
+              0.05185360863095236
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": -0.0483812277939277
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              -0.15695823277347745,
+              0.0652911857836174
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": -0.0483812277939277
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "bootstrap_95": [
+              2.2159105484059314,
+              5.92520968672158
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 3.4821342054263567
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              2.2473542369495743,
+              5.577885083395336
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 3.4821342054263567
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              2.6805269248725834,
+              4.3998815674818195
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 3.4821342054263567
+          }
+        }
+      }
+    },
+    "299": {
+      "status": "pass",
+      "scientific_retention_success": true,
+      "confirmatory_success": false,
+      "taxonomy": "qualified_pass",
+      "rank": 299,
+      "operator_rank": 299,
+      "baseline_operator_rank": 1536,
+      "genuinely_compressed": true,
+      "retention_fraction": 0.9,
+      "n": 129,
+      "claim_mode": "exploratory",
+      "full_primary": {
+        "mean": 0.5978000847868217,
+        "median": 0.4713541666666667,
+        "bootstrap_95": [
+          0.3497002180232558,
+          0.8741137758397933
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_primary_mean": 0.8880561611757106,
+      "compressed_vs_shuffled": {
+        "mean": 0.8880561611757106,
+        "median": 0.5390625,
+        "bootstrap_95": [
+          0.6495023505632268,
+          1.1517910585230942
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "within_recipient": {
+        "mean": 3.4821342054263567,
+        "median": 1.5703125,
+        "bootstrap_95": [
+          2.7008635764898257,
+          4.348484340933866
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "retention_surplus": {
+        "mean": 0.35003608486757104,
+        "median": 0.31171874999999993,
+        "bootstrap_95": [
+          0.23680406673934104,
+          0.46981975230135653
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "compressed_minus_full": {
+        "mean": 0.2902560763888889,
+        "median": 0.23958333333333326,
+        "bootstrap_95": [
+          0.17076327696019056,
+          0.41561796597424094
+        ],
+        "n": 129,
+        "n_resamples": 10000,
+        "seed": 42
+      },
+      "gates": {
+        "within_recipient_lb_gt_0": true,
+        "full_lb_gt_0": true,
+        "compressed_vs_shuffled_lb_gt_0": true,
+        "retention_lb_gt_0": true,
+        "harm_excluded": true,
+        "unreliable_full_denominator": false
+      },
+      "reasons": [],
+      "fragile_bits": {
+        "full_primary": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "retention_surplus": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        },
+        "within_recipient": {
+          "donor_region": false,
+          "recipient_region": false,
+          "shared_answer_component": false
+        }
+      },
+      "common_null_sensitivity": {
+        "retention_surplus_common_null": {
+          "mean": 0.05491612160852712,
+          "median": 0.03977864583333335,
+          "bootstrap_95": [
+            0.00522734412851258,
+            0.10528612713481103
+          ],
+          "n": 129,
+          "n_resamples": 10000,
+          "seed": 42
+        },
+        "formula": "(G_k - S_full) - retention_fraction * (G_full - S_full)",
+        "note": "Descriptive only. Primary surplus uses matched per-rank shuffled nulls; do not subtract S_full from already matched-null-adjusted primaries."
+      },
+      "ci_note": "Primary gates use two-sided 95% percentile bootstrap LB (2.5th percentile). This is distinct from a one-sided \u03b1=0.05 LB (5th percentile).",
+      "notes": "Pair-level primary analysis retained. Cluster schemes are robustness-only and cannot upgrade a fail. Exploratory mode cannot claim confirmatory success.",
+      "cluster_sensitivity_compact": {
+        "full_primary": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.16312210604039634,
+              1.0851542553870506
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.5978000847868217
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              0.15886608438754304,
+              1.127800379129923
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.5978000847868217
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.3374797538657272,
+              0.8678869822668651
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.5978000847868217
+          }
+        },
+        "compressed_vs_shuffled": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.5901837867261185,
+              1.335267654775875
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.8880561611757106
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              0.45250182088216145,
+              1.4677395633321524
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.8880561611757106
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.6378532218933105,
+              1.1461494098655762
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.8880561611757106
+          }
+        },
+        "retention_surplus": {
+          "donor_region": {
+            "bootstrap_95": [
+              0.07238724157415524,
+              0.6415046375415943
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 0.35003608486757104
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              0.20888449196897252,
+              0.4935177742034313
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 0.35003608486757104
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              0.23347378028066532,
+              0.4693616160857372
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 0.35003608486757104
+          }
+        },
+        "within_recipient": {
+          "donor_region": {
+            "bootstrap_95": [
+              2.2159105484059314,
+              5.92520968672158
+            ],
+            "n_clusters": 11,
+            "n_eff": 5.898971995746189,
+            "mean": 3.4821342054263567
+          },
+          "recipient_region": {
+            "bootstrap_95": [
+              2.2473542369495743,
+              5.577885083395336
+            ],
+            "n_clusters": 10,
+            "n_eff": 6.220934579439253,
+            "mean": 3.4821342054263567
+          },
+          "shared_answer_component": {
+            "bootstrap_95": [
+              2.6805269248725834,
+              4.3998815674818195
+            ],
+            "n_clusters": 125,
+            "n_eff": 121.46715328467154,
+            "mean": 3.4821342054263567
+          }
+        }
+      }
+    }
+  },
+  "note": "Slim summary for review; full decision.json (~1.05MB) remains the immutable archived source."
+}

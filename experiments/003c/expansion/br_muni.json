@@ -1,0 +1,17 @@
+{
+  "n": 1,
+  "sample": [
+    {
+      "id": "wikidata_br_muni:Q953848",
+      "subject": "Lumin\u00e1rias",
+      "prompt": "The capital of Lumin\u00e1rias is",
+      "answer": "Belo Horizonte",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_br_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q953848",
+      "capital_qid": "Q42800",
+      "expansion": true
+    }
+  ]
+}

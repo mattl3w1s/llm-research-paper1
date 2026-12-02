@@ -1,0 +1,29 @@
+{
+  "n": 2,
+  "sample": [
+    {
+      "id": "wikidata_ch_muni:Q15890943",
+      "subject": "Albula/Alvra",
+      "prompt": "The capital of Albula/Alvra is",
+      "answer": "Tiefencastel",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ch_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q15890943",
+      "capital_qid": "Q64328",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_ch_muni:Q99519700",
+      "subject": "Val de Bagnes",
+      "prompt": "The capital of Val de Bagnes is",
+      "answer": "Le Ch\u00e2ble",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_ch_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q99519700",
+      "capital_qid": "Q3221357",
+      "expansion": true
+    }
+  ]
+}

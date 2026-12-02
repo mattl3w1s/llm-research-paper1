@@ -1,0 +1,1190 @@
+{
+  "dataset_sha256": "9e378278eaf005f0f71bf1e012482b1fc7d2d65542fd05f864f04bf6bfa4948b",
+  "n_test_pairs": 2376,
+  "n_test_entities": 4752,
+  "patched_outcomes_inspected": false,
+  "inventory": {
+    "n_eligible": 2376,
+    "unique_endpoints": 4752,
+    "endpoints_used_more_than_once": 0,
+    "endpoint_component_sizes_top": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_endpoint_components": 2376,
+    "unique_answers_casefold": 4747,
+    "top_repeated_answers": [
+      [
+        "flor\u00f8",
+        3
+      ],
+      [
+        "korgen",
+        2
+      ],
+      [
+        "lillestr\u00f8m",
+        2
+      ],
+      [
+        "kil",
+        2
+      ],
+      [
+        "marti\u0161i",
+        1
+      ],
+      [
+        "tupamba\u00e9",
+        1
+      ],
+      [
+        "shahrud",
+        1
+      ],
+      [
+        "prieku\u013ci",
+        1
+      ],
+      [
+        "dzelzava",
+        1
+      ],
+      [
+        "zaporozhskoye",
+        1
+      ],
+      [
+        "tozeur",
+        1
+      ],
+      [
+        "kapenguria",
+        1
+      ],
+      [
+        "lutri\u0146i",
+        1
+      ],
+      [
+        "lavori\u0161k\u0117s",
+        1
+      ],
+      [
+        "port shepstone",
+        1
+      ]
+    ],
+    "answer_component_sizes_top": [
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "n_answer_components": 2371,
+    "answer_giant_fraction": 0.0012626262626262627,
+    "donor_region_counts": {
+      "lv": 311,
+      "ir": 354,
+      "tn": 107,
+      "za": 97,
+      "ec": 84,
+      "am": 35,
+      "uz": 69,
+      "lt": 256,
+      "la": 10,
+      "ug": 57,
+      "uy": 60,
+      "pa": 19,
+      "eg": 48,
+      "bd": 97,
+      "ke": 22,
+      "iq": 18,
+      "it": 13,
+      "py": 10,
+      "id": 162,
+      "ee": 60,
+      "az": 30,
+      "ma": 31,
+      "ng": 14,
+      "pt": 3,
+      "gh": 45,
+      "hn": 7,
+      "kz": 99,
+      "no": 69,
+      "fi": 3,
+      "mn": 14,
+      "np": 21,
+      "be": 6,
+      "tw": 13,
+      "nl": 8,
+      "sv": 16,
+      "se": 26,
+      "cr": 31,
+      "ie": 3,
+      "kh": 11,
+      "is": 9,
+      "mm": 19,
+      "ae": 4,
+      "ch": 1,
+      "ro": 1,
+      "th": 3
+    },
+    "recipient_region_counts": {
+      "uy": 60,
+      "lv": 307,
+      "fi": 5,
+      "ke": 23,
+      "lt": 234,
+      "ma": 40,
+      "eg": 58,
+      "no": 76,
+      "ir": 324,
+      "uz": 87,
+      "ee": 64,
+      "bd": 110,
+      "id": 146,
+      "tw": 18,
+      "kz": 87,
+      "ie": 4,
+      "be": 8,
+      "py": 9,
+      "za": 99,
+      "cr": 21,
+      "tn": 122,
+      "gh": 41,
+      "kh": 16,
+      "am": 32,
+      "se": 32,
+      "ec": 59,
+      "np": 28,
+      "ug": 50,
+      "mm": 19,
+      "pa": 35,
+      "it": 17,
+      "th": 3,
+      "iq": 12,
+      "la": 6,
+      "sv": 21,
+      "az": 37,
+      "hn": 9,
+      "is": 13,
+      "ng": 21,
+      "mn": 14,
+      "nl": 4,
+      "ae": 3,
+      "ch": 1,
+      "pt": 1
+    },
+    "cross_region_pair_counts_top": [
+      {
+        "donor_region": "ir",
+        "recipient_region": "lv",
+        "n": 44
+      },
+      {
+        "donor_region": "ir",
+        "recipient_region": "lt",
+        "n": 43
+      },
+      {
+        "donor_region": "ir",
+        "recipient_region": "ir",
+        "n": 42
+      },
+      {
+        "donor_region": "lv",
+        "recipient_region": "ir",
+        "n": 40
+      },
+      {
+        "donor_region": "lv",
+        "recipient_region": "lv",
+        "n": 37
+      },
+      {
+        "donor_region": "lt",
+        "recipient_region": "ir",
+        "n": 36
+      },
+      {
+        "donor_region": "lt",
+        "recipient_region": "lv",
+        "n": 32
+      },
+      {
+        "donor_region": "lv",
+        "recipient_region": "lt",
+        "n": 31
+      },
+      {
+        "donor_region": "ir",
+        "recipient_region": "id",
+        "n": 29
+      },
+      {
+        "donor_region": "id",
+        "recipient_region": "ir",
+        "n": 27
+      },
+      {
+        "donor_region": "lt",
+        "recipient_region": "tn",
+        "n": 22
+      },
+      {
+        "donor_region": "ir",
+        "recipient_region": "uz",
+        "n": 21
+      },
+      {
+        "donor_region": "lv",
+        "recipient_region": "id",
+        "n": 20
+      },
+      {
+        "donor_region": "lt",
+        "recipient_region": "lt",
+        "n": 20
+      },
+      {
+        "donor_region": "ir",
+        "recipient_region": "bd",
+        "n": 20
+      },
+      {
+        "donor_region": "lt",
+        "recipient_region": "id",
+        "n": 19
+      },
+      {
+        "donor_region": "ir",
+        "recipient_region": "tn",
+        "n": 18
+      },
+      {
+        "donor_region": "id",
+        "recipient_region": "lv",
+        "n": 17
+      },
+      {
+        "donor_region": "tn",
+        "recipient_region": "ir",
+        "n": 17
+      },
+      {
+        "donor_region": "bd",
+        "recipient_region": "ir",
+        "n": 16
+      }
+    ],
+    "region_either_endpoint_component_sizes": [
+      2376
+    ],
+    "region_either_endpoint_giant": true,
+    "missing_entity_metadata_endpoint_mentions": 4752,
+    "notes": [
+      "Entity endpoints are unique across the 4000-pair eval (no shared-endpoint edges).",
+      "Region either-endpoint connectivity links cross-country pairs into a giant component; cluster bootstrap uses one-way donor/recipient regions and answer components instead.",
+      "Region labels derive from frozen entity id prefixes (wikidata_*_admin / us_county); no external geo hierarchy was fetched."
+    ]
+  },
+  "donor_class_counts": {
+    "wikidata_ir_admin": 354,
+    "wikidata_lv_admin": 311,
+    "wikidata_lt_admin": 256,
+    "wikidata_id_admin": 162,
+    "wikidata_tn_admin": 107,
+    "wikidata_kz_admin": 99,
+    "wikidata_za_admin": 97,
+    "wikidata_bd_admin": 97,
+    "wikidata_ec_admin": 84,
+    "wikidata_uz_admin": 69,
+    "wikidata_no_admin": 69,
+    "wikidata_uy_admin": 60,
+    "wikidata_ee_admin": 60,
+    "wikidata_ug_admin": 57,
+    "wikidata_eg_admin": 48,
+    "wikidata_gh_admin": 45,
+    "wikidata_am_admin": 35,
+    "wikidata_ma_admin": 31,
+    "wikidata_cr_admin": 31,
+    "wikidata_az_admin": 30,
+    "wikidata_se_admin": 26,
+    "wikidata_ke_admin": 22,
+    "wikidata_np_admin": 21,
+    "wikidata_pa_admin": 19,
+    "wikidata_mm_admin": 19,
+    "wikidata_iq_admin": 18,
+    "wikidata_sv_admin": 16,
+    "wikidata_ng_admin": 14,
+    "wikidata_mn_admin": 14,
+    "wikidata_it_admin": 13,
+    "wikidata_tw_admin": 13,
+    "wikidata_kh_admin": 11,
+    "wikidata_la_admin": 10,
+    "wikidata_py_admin": 10,
+    "wikidata_is_admin": 9,
+    "wikidata_nl_admin": 8,
+    "wikidata_hn_admin": 7,
+    "wikidata_be_admin": 6,
+    "wikidata_ae_admin": 4,
+    "wikidata_pt_admin": 3,
+    "wikidata_fi_admin": 3,
+    "wikidata_ie_admin": 3,
+    "wikidata_th_admin": 3,
+    "wikidata_ch_admin": 1,
+    "wikidata_ro_admin": 1
+  },
+  "recipient_class_counts": {
+    "wikidata_ir_admin": 324,
+    "wikidata_lv_admin": 307,
+    "wikidata_lt_admin": 234,
+    "wikidata_id_admin": 146,
+    "wikidata_tn_admin": 122,
+    "wikidata_bd_admin": 110,
+    "wikidata_za_admin": 99,
+    "wikidata_uz_admin": 87,
+    "wikidata_kz_admin": 87,
+    "wikidata_no_admin": 76,
+    "wikidata_ee_admin": 64,
+    "wikidata_uy_admin": 60,
+    "wikidata_ec_admin": 59,
+    "wikidata_eg_admin": 58,
+    "wikidata_ug_admin": 50,
+    "wikidata_gh_admin": 41,
+    "wikidata_ma_admin": 40,
+    "wikidata_az_admin": 37,
+    "wikidata_pa_admin": 35,
+    "wikidata_am_admin": 32,
+    "wikidata_se_admin": 32,
+    "wikidata_np_admin": 28,
+    "wikidata_ke_admin": 23,
+    "wikidata_cr_admin": 21,
+    "wikidata_sv_admin": 21,
+    "wikidata_ng_admin": 21,
+    "wikidata_mm_admin": 19,
+    "wikidata_tw_admin": 18,
+    "wikidata_it_admin": 17,
+    "wikidata_kh_admin": 16,
+    "wikidata_mn_admin": 14,
+    "wikidata_is_admin": 13,
+    "wikidata_iq_admin": 12,
+    "wikidata_py_admin": 9,
+    "wikidata_hn_admin": 9,
+    "wikidata_be_admin": 8,
+    "wikidata_la_admin": 6,
+    "wikidata_fi_admin": 5,
+    "wikidata_ie_admin": 4,
+    "wikidata_nl_admin": 4,
+    "wikidata_th_admin": 3,
+    "wikidata_ae_admin": 3,
+    "wikidata_ch_admin": 1,
+    "wikidata_pt_admin": 1
+  },
+  "n_donor_classes": 45,
+  "n_recipient_classes": 44,
+  "effective_cluster_counts": {
+    "donor_class": 14.345623923196943,
+    "recipient_class": 15.565979364387852,
+    "donor_region": 14.345623923196943,
+    "recipient_region": 15.565979364387852,
+    "donor_recipient_region_interaction": 211.46898411747077
+  },
+  "design_effect_proxies_if_class_independent_unit": {
+    "donor_class": 165.62542087542087,
+    "recipient_class": 152.6405723905724,
+    "note": "These DE proxies assume between-class independence and high ICC; they are upper-bound structural warnings, not revised primary power inputs. Primary analysis remains pair-level; cluster schemes are robustness."
+  },
+  "shared_answer_identities_either_role": {
+    "n_unique_answers_casefold": 4747,
+    "n_answers_appearing_more_than_once": 4,
+    "top_repeated_answers": [
+      [
+        "flor\u00f8",
+        3
+      ],
+      [
+        "korgen",
+        2
+      ],
+      [
+        "lillestr\u00f8m",
+        2
+      ],
+      [
+        "kil",
+        2
+      ],
+      [
+        "marti\u0161i",
+        1
+      ],
+      [
+        "tupamba\u00e9",
+        1
+      ],
+      [
+        "shahrud",
+        1
+      ],
+      [
+        "prieku\u013ci",
+        1
+      ],
+      [
+        "dzelzava",
+        1
+      ],
+      [
+        "zaporozhskoye",
+        1
+      ],
+      [
+        "tozeur",
+        1
+      ],
+      [
+        "kapenguria",
+        1
+      ],
+      [
+        "lutri\u0146i",
+        1
+      ],
+      [
+        "lavori\u0161k\u0117s",
+        1
+      ],
+      [
+        "port shepstone",
+        1
+      ],
+      [
+        "joni\u0161kis",
+        1
+      ],
+      [
+        "chahar borj",
+        1
+      ],
+      [
+        "stren\u010di",
+        1
+      ],
+      [
+        "el coraz\u00f3n",
+        1
+      ],
+      [
+        "zagora",
+        1
+      ]
+    ]
+  },
+  "leave_one_donor_region_out_structural": [
+    {
+      "omitted_cluster": "ir",
+      "omitted_n": 354,
+      "remaining_n": 2022,
+      "remaining_fraction": 0.851010101010101
+    },
+    {
+      "omitted_cluster": "lv",
+      "omitted_n": 311,
+      "remaining_n": 2065,
+      "remaining_fraction": 0.8691077441077442
+    },
+    {
+      "omitted_cluster": "lt",
+      "omitted_n": 256,
+      "remaining_n": 2120,
+      "remaining_fraction": 0.8922558922558923
+    },
+    {
+      "omitted_cluster": "id",
+      "omitted_n": 162,
+      "remaining_n": 2214,
+      "remaining_fraction": 0.9318181818181818
+    },
+    {
+      "omitted_cluster": "tn",
+      "omitted_n": 107,
+      "remaining_n": 2269,
+      "remaining_fraction": 0.95496632996633
+    },
+    {
+      "omitted_cluster": "kz",
+      "omitted_n": 99,
+      "remaining_n": 2277,
+      "remaining_fraction": 0.9583333333333334
+    },
+    {
+      "omitted_cluster": "bd",
+      "omitted_n": 97,
+      "remaining_n": 2279,
+      "remaining_fraction": 0.9591750841750841
+    },
+    {
+      "omitted_cluster": "za",
+      "omitted_n": 97,
+      "remaining_n": 2279,
+      "remaining_fraction": 0.9591750841750841
+    },
+    {
+      "omitted_cluster": "ec",
+      "omitted_n": 84,
+      "remaining_n": 2292,
+      "remaining_fraction": 0.9646464646464646
+    },
+    {
+      "omitted_cluster": "no",
+      "omitted_n": 69,
+      "remaining_n": 2307,
+      "remaining_fraction": 0.9709595959595959
+    },
+    {
+      "omitted_cluster": "uz",
+      "omitted_n": 69,
+      "remaining_n": 2307,
+      "remaining_fraction": 0.9709595959595959
+    },
+    {
+      "omitted_cluster": "ee",
+      "omitted_n": 60,
+      "remaining_n": 2316,
+      "remaining_fraction": 0.9747474747474747
+    },
+    {
+      "omitted_cluster": "uy",
+      "omitted_n": 60,
+      "remaining_n": 2316,
+      "remaining_fraction": 0.9747474747474747
+    },
+    {
+      "omitted_cluster": "ug",
+      "omitted_n": 57,
+      "remaining_n": 2319,
+      "remaining_fraction": 0.976010101010101
+    },
+    {
+      "omitted_cluster": "eg",
+      "omitted_n": 48,
+      "remaining_n": 2328,
+      "remaining_fraction": 0.9797979797979798
+    },
+    {
+      "omitted_cluster": "gh",
+      "omitted_n": 45,
+      "remaining_n": 2331,
+      "remaining_fraction": 0.9810606060606061
+    },
+    {
+      "omitted_cluster": "am",
+      "omitted_n": 35,
+      "remaining_n": 2341,
+      "remaining_fraction": 0.9852693602693603
+    },
+    {
+      "omitted_cluster": "cr",
+      "omitted_n": 31,
+      "remaining_n": 2345,
+      "remaining_fraction": 0.9869528619528619
+    },
+    {
+      "omitted_cluster": "ma",
+      "omitted_n": 31,
+      "remaining_n": 2345,
+      "remaining_fraction": 0.9869528619528619
+    },
+    {
+      "omitted_cluster": "az",
+      "omitted_n": 30,
+      "remaining_n": 2346,
+      "remaining_fraction": 0.9873737373737373
+    },
+    {
+      "omitted_cluster": "se",
+      "omitted_n": 26,
+      "remaining_n": 2350,
+      "remaining_fraction": 0.9890572390572391
+    },
+    {
+      "omitted_cluster": "ke",
+      "omitted_n": 22,
+      "remaining_n": 2354,
+      "remaining_fraction": 0.9907407407407407
+    },
+    {
+      "omitted_cluster": "np",
+      "omitted_n": 21,
+      "remaining_n": 2355,
+      "remaining_fraction": 0.9911616161616161
+    },
+    {
+      "omitted_cluster": "mm",
+      "omitted_n": 19,
+      "remaining_n": 2357,
+      "remaining_fraction": 0.992003367003367
+    },
+    {
+      "omitted_cluster": "pa",
+      "omitted_n": 19,
+      "remaining_n": 2357,
+      "remaining_fraction": 0.992003367003367
+    }
+  ],
+  "leave_one_recipient_region_out_structural": [
+    {
+      "omitted_cluster": "ir",
+      "omitted_n": 324,
+      "remaining_n": 2052,
+      "remaining_fraction": 0.8636363636363636
+    },
+    {
+      "omitted_cluster": "lv",
+      "omitted_n": 307,
+      "remaining_n": 2069,
+      "remaining_fraction": 0.8707912457912458
+    },
+    {
+      "omitted_cluster": "lt",
+      "omitted_n": 234,
+      "remaining_n": 2142,
+      "remaining_fraction": 0.9015151515151515
+    },
+    {
+      "omitted_cluster": "id",
+      "omitted_n": 146,
+      "remaining_n": 2230,
+      "remaining_fraction": 0.9385521885521886
+    },
+    {
+      "omitted_cluster": "tn",
+      "omitted_n": 122,
+      "remaining_n": 2254,
+      "remaining_fraction": 0.9486531986531986
+    },
+    {
+      "omitted_cluster": "bd",
+      "omitted_n": 110,
+      "remaining_n": 2266,
+      "remaining_fraction": 0.9537037037037037
+    },
+    {
+      "omitted_cluster": "za",
+      "omitted_n": 99,
+      "remaining_n": 2277,
+      "remaining_fraction": 0.9583333333333334
+    },
+    {
+      "omitted_cluster": "kz",
+      "omitted_n": 87,
+      "remaining_n": 2289,
+      "remaining_fraction": 0.9633838383838383
+    },
+    {
+      "omitted_cluster": "uz",
+      "omitted_n": 87,
+      "remaining_n": 2289,
+      "remaining_fraction": 0.9633838383838383
+    },
+    {
+      "omitted_cluster": "no",
+      "omitted_n": 76,
+      "remaining_n": 2300,
+      "remaining_fraction": 0.968013468013468
+    },
+    {
+      "omitted_cluster": "ee",
+      "omitted_n": 64,
+      "remaining_n": 2312,
+      "remaining_fraction": 0.9730639730639731
+    },
+    {
+      "omitted_cluster": "uy",
+      "omitted_n": 60,
+      "remaining_n": 2316,
+      "remaining_fraction": 0.9747474747474747
+    },
+    {
+      "omitted_cluster": "ec",
+      "omitted_n": 59,
+      "remaining_n": 2317,
+      "remaining_fraction": 0.9751683501683501
+    },
+    {
+      "omitted_cluster": "eg",
+      "omitted_n": 58,
+      "remaining_n": 2318,
+      "remaining_fraction": 0.9755892255892256
+    },
+    {
+      "omitted_cluster": "ug",
+      "omitted_n": 50,
+      "remaining_n": 2326,
+      "remaining_fraction": 0.9789562289562289
+    },
+    {
+      "omitted_cluster": "gh",
+      "omitted_n": 41,
+      "remaining_n": 2335,
+      "remaining_fraction": 0.9827441077441077
+    },
+    {
+      "omitted_cluster": "ma",
+      "omitted_n": 40,
+      "remaining_n": 2336,
+      "remaining_fraction": 0.9831649831649831
+    },
+    {
+      "omitted_cluster": "az",
+      "omitted_n": 37,
+      "remaining_n": 2339,
+      "remaining_fraction": 0.9844276094276094
+    },
+    {
+      "omitted_cluster": "pa",
+      "omitted_n": 35,
+      "remaining_n": 2341,
+      "remaining_fraction": 0.9852693602693603
+    },
+    {
+      "omitted_cluster": "am",
+      "omitted_n": 32,
+      "remaining_n": 2344,
+      "remaining_fraction": 0.9865319865319865
+    },
+    {
+      "omitted_cluster": "se",
+      "omitted_n": 32,
+      "remaining_n": 2344,
+      "remaining_fraction": 0.9865319865319865
+    },
+    {
+      "omitted_cluster": "np",
+      "omitted_n": 28,
+      "remaining_n": 2348,
+      "remaining_fraction": 0.9882154882154882
+    },
+    {
+      "omitted_cluster": "ke",
+      "omitted_n": 23,
+      "remaining_n": 2353,
+      "remaining_fraction": 0.9903198653198653
+    },
+    {
+      "omitted_cluster": "cr",
+      "omitted_n": 21,
+      "remaining_n": 2355,
+      "remaining_fraction": 0.9911616161616161
+    },
+    {
+      "omitted_cluster": "ng",
+      "omitted_n": 21,
+      "remaining_n": 2355,
+      "remaining_fraction": 0.9911616161616161
+    }
+  ],
+  "subject_label_duplicates": {
+    "n_groups": 20,
+    "n_original_only_groups": 20,
+    "n_expansion_involved_groups": 0,
+    "n_test_pairs_touching_original_dup_entities": 4,
+    "test_pair_ordinals_touching_dups": [
+      254,
+      574,
+      808,
+      1607
+    ],
+    "exclusion_rule": "Keep pairs in primary analysis: entities have distinct Wikidata ids and pair construction uses indices/ids. Report as ambiguity limitation. Optional sensitivity: drop the listed pair ordinals (n=4); do not silently shrink the frozen test list.",
+    "groups": [
+      {
+        "subject_casefold": "berg municipality",
+        "indices": [
+          791,
+          1307
+        ],
+        "ids": [
+          "wikidata_no_admin:Q503912",
+          "wikidata_se_admin:Q845930"
+        ],
+        "answers": [
+          "Skaland",
+          "Svenstavik"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "b\u00f8 municipality",
+        "indices": [
+          548,
+          757
+        ],
+        "ids": [
+          "wikidata_no_admin:Q484012",
+          "wikidata_no_admin:Q499450"
+        ],
+        "answers": [
+          "Straume",
+          "B\u00f8"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "eid municipality",
+        "indices": [
+          492,
+          520
+        ],
+        "ids": [
+          "wikidata_no_admin:Q3422587",
+          "wikidata_no_admin:Q4588697"
+        ],
+        "answers": [
+          "Eidsbygda",
+          "Eidsvik"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "fl\u00e5 municipality",
+        "indices": [
+          748,
+          1003
+        ],
+        "ids": [
+          "wikidata_no_admin:Q4968489",
+          "wikidata_no_admin:Q93703"
+        ],
+        "answers": [
+          "Ler",
+          "Fl\u00e5"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "heim municipality",
+        "indices": [
+          578,
+          956
+        ],
+        "ids": [
+          "wikidata_no_admin:Q48475310",
+          "wikidata_no_admin:Q6515569"
+        ],
+        "answers": [
+          "Kyrks\u00e6ter\u00f8ra",
+          "Heim"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "her\u00f8y municipality",
+        "indices": [
+          720,
+          723
+        ],
+        "ids": [
+          "wikidata_no_admin:Q493762",
+          "wikidata_no_admin:Q493932"
+        ],
+        "answers": [
+          "Fosnav\u00e5g",
+          "Silvalen"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "hol municipality",
+        "indices": [
+          454,
+          552
+        ],
+        "ids": [
+          "wikidata_no_admin:Q2561326",
+          "wikidata_no_admin:Q484057"
+        ],
+        "answers": [
+          "Stamsund",
+          "Hol"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "kvam municipality",
+        "indices": [
+          620,
+          932
+        ],
+        "ids": [
+          "wikidata_no_admin:Q487529",
+          "wikidata_no_admin:Q6449608"
+        ],
+        "answers": [
+          "Norheimsund",
+          "Kvam"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "lillestr\u00f8m municipality",
+        "indices": [
+          366,
+          878
+        ],
+        "ids": [
+          "wikidata_no_admin:Q12716517",
+          "wikidata_no_admin:Q60806432"
+        ],
+        "answers": [
+          "Lillestr\u00f8m",
+          "Lillestr\u00f8m"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "loenen",
+        "indices": [
+          259,
+          260
+        ],
+        "ids": [
+          "wikidata_nl_admin:Q1020444",
+          "wikidata_nl_admin:Q106243296"
+        ],
+        "answers": [
+          "Loenen aan de Vecht",
+          "Loenen aan de Vecht"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "lund municipality",
+        "indices": [
+          806,
+          1202
+        ],
+        "ids": [
+          "wikidata_no_admin:Q515536",
+          "wikidata_se_admin:Q505018"
+        ],
+        "answers": [
+          "Moi",
+          "Lund"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "nes municipality",
+        "indices": [
+          629,
+          937
+        ],
+        "ids": [
+          "wikidata_no_admin:Q488026",
+          "wikidata_no_admin:Q6513900"
+        ],
+        "answers": [
+          "\u00c5rnes",
+          "Nes"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "orkland municipality",
+        "indices": [
+          500,
+          976
+        ],
+        "ids": [
+          "wikidata_no_admin:Q41030999",
+          "wikidata_no_admin:Q6979399"
+        ],
+        "answers": [
+          "Orkanger",
+          "Vormstad"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "os municipality",
+        "indices": [
+          724,
+          800
+        ],
+        "ids": [
+          "wikidata_no_admin:Q493936",
+          "wikidata_no_admin:Q507562"
+        ],
+        "answers": [
+          "Os\u00f8yro",
+          "Os"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "sogndal municipality",
+        "indices": [
+          511,
+          703
+        ],
+        "ids": [
+          "wikidata_no_admin:Q4582293",
+          "wikidata_no_admin:Q490923"
+        ],
+        "answers": [
+          "Sogndalstrand",
+          "Hermansverk"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "trosa municipality",
+        "indices": [
+          1034,
+          1206
+        ],
+        "ids": [
+          "wikidata_se_admin:Q15093355",
+          "wikidata_se_admin:Q505064"
+        ],
+        "answers": [
+          "Trosa",
+          "Trosa"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "vadstena municipality",
+        "indices": [
+          1036,
+          1297
+        ],
+        "ids": [
+          "wikidata_se_admin:Q15155416",
+          "wikidata_se_admin:Q515969"
+        ],
+        "answers": [
+          "Vadstena",
+          "Vadstena"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "v\u00e5ler municipality",
+        "indices": [
+          756,
+          778
+        ],
+        "ids": [
+          "wikidata_no_admin:Q499446",
+          "wikidata_no_admin:Q501413"
+        ],
+        "answers": [
+          "Kirkebygden",
+          "V\u00e5ler"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "\u00e5rdal municipality",
+        "indices": [
+          393,
+          459
+        ],
+        "ids": [
+          "wikidata_no_admin:Q1771620",
+          "wikidata_no_admin:Q271140"
+        ],
+        "answers": [
+          "\u00c5rdal",
+          "\u00c5rdalstangen"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      },
+      {
+        "subject_casefold": "\u00f8ygarden municipality",
+        "indices": [
+          484,
+          925
+        ],
+        "ids": [
+          "wikidata_no_admin:Q317321",
+          "wikidata_no_admin:Q63644915"
+        ],
+        "answers": [
+          "Rong",
+          "Straume"
+        ],
+        "all_original": true,
+        "any_expansion": false
+      }
+    ]
+  },
+  "aliases": {
+    "n_entities_with_answer_aliases": 0,
+    "n_entities_with_subject_aliases": 0,
+    "rule": "No alias lists present in curated jsonl; two-choice scoring uses primary answer strings only. If aliases are added later, predeclare expansion of preference matching before sealed execution."
+  },
+  "limitations": [
+    "Region either-endpoint connectivity forms a giant component because pairs are cross-region; do not treat donor\u00d7recipient interaction cells as independent sampling units.",
+    "Endpoints are unique across the 2376 test pairs (no shared-endpoint edges).",
+    "Structural DE proxies from class n_eff (~14\u201316) are severe upper bounds if ICC were near 1; planning continues to use DE\u2208{2,3} sensitivity with pair-level primary CI.",
+    "Leave-one-region-out here is structural remaining-n only; outcome LOO runs at sealed analyze time."
+  ],
+  "power_implication": "Recommended planning (DE=2, 505 eligible) unchanged. Conservative DE=3 cell remains the stress case. Dataset not enlarged further: dependence is cross-pair geographic linkage, not raw pair scarcity; enlarging without changing pairing policy would not dissolve the giant component."
+}

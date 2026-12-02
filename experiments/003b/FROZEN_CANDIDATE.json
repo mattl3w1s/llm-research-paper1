@@ -1,0 +1,84 @@
+{
+  "experiment": "003b",
+  "frozen_compressed_rank": 299,
+  "rank_label": "R_r calibration-supported numerical rank",
+  "baseline": "exact original full-map R_full (002 Frobenius semi-orthogonal), not a compression candidate",
+  "interface_vs_model_compression": "Rank 299 compresses the transferred interface (latent width / factorized encode-decode), not Qwen/Smol parameter counts.",
+  "map_calibration_n": 300,
+  "calibration_indices_sha256": "df3fd6db356b86102c1615142245e7989f9a4e710b693799c5fb7190fa03ed03",
+  "calibration_indices_count_used": 300,
+  "source_offset": -5,
+  "target_offset": -13,
+  "scale_convention": "frobenius",
+  "rank_convention": "map_svd",
+  "retention_fraction": 0.9,
+  "operator_rank_full": 1536,
+  "operator_rank_supported": 299,
+  "numerical_rank": 299,
+  "numerical_rank_tolerance_note": "Supported/numerical rank from cross-covariance SVD on calibration; frozen as 299 from development decision.",
+  "model_pins": {
+    "qwen": {
+      "repo": "Qwen/Qwen2.5-1.5B",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+    },
+    "smol": {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B",
+      "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+    }
+  },
+  "dataset_sha256": "8b5d921ac0ade441be168471480001660fdbf806d160f216f80896b18398c817",
+  "freeze_sha256": "6636e3bbcbf11b5768dfafde60eadeb1291d82e2998bf1562be9fbb8dd6e351b",
+  "development_run": "experiments/003b/runs/dev_1796133074363762000",
+  "development_decision_sha256": "58377d112ba473f42bd0f87b243ea3d97a8eaac25095a1a2e86853d80f410c1d",
+  "development_pairs_sha256": "e0f981ac19efebcfcce276fdf15b2dc3fb384ac224ba5e9e60c466f0e8e134d9",
+  "campaign_identity": {
+    "dataset_sha256": "8b5d921ac0ade441be168471480001660fdbf806d160f216f80896b18398c817",
+    "freeze_sha256": "6636e3bbcbf11b5768dfafde60eadeb1291d82e2998bf1562be9fbb8dd6e351b",
+    "source_offset": -5,
+    "target_offset": -13,
+    "scale_convention": "frobenius",
+    "rank_grid": [
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "model_pins": {
+      "qwen": {
+        "repo": "Qwen/Qwen2.5-1.5B",
+        "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+      },
+      "smol": {
+        "repo": "HuggingFaceTB/SmolLM2-1.7B",
+        "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71"
+      }
+    },
+    "models_lock_sha256": "247539d3827a297eaa4520ba13755477e58b4db0ca9167797c67bbfc623a4b5b",
+    "git_head": "c96923d6f61e071d563b1a3a0d558a9ce0fda4aa",
+    "device": "mps",
+    "approval_bound": {
+      "development_approved": true,
+      "dataset_sha256": "8b5d921ac0ade441be168471480001660fdbf806d160f216f80896b18398c817",
+      "source_offset": -5,
+      "target_offset": -13,
+      "scale_convention": "frobenius",
+      "rank_convention": "map_svd",
+      "retention_fraction": 0.9
+    }
+  },
+  "controls": {
+    "within_recipient_mandatory": true,
+    "full_map_causal_gate": true,
+    "compressed_vs_shuffled_gate": true,
+    "retention_surplus_gate": true,
+    "shuffle_full_seeds": [
+      200,
+      201,
+      202
+    ],
+    "factorized_scoring": true
+  },
+  "no_further_tuning": true,
+  "no_test_patched_inference_yet": true
+}

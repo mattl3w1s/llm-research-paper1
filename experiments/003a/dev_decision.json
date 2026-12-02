@@ -1,0 +1,54 @@
+{
+  "status": "freeze_candidate",
+  "a_offset": -9,
+  "b_offset": -5,
+  "c_offset": -13,
+  "n_eligible": 16,
+  "within_c": {
+    "mean": 2.30963134765625,
+    "median": 0.62109375,
+    "bootstrap_95": [
+      0.7478805541992187,
+      4.013163757324214
+    ],
+    "n": 16,
+    "n_resamples": 2000,
+    "seed": 42
+  },
+  "direct_primary": {
+    "mean": 2.123931884765625,
+    "median": 1.0598958333333335,
+    "bootstrap_95": [
+      0.6458526611328125,
+      3.88801549275716
+    ],
+    "n": 16,
+    "n_resamples": 2000,
+    "seed": 42
+  },
+  "composed_primary": {
+    "mean": 2.3609212239583335,
+    "median": 1.1360677083333335,
+    "bootstrap_95": [
+      0.8227813720703125,
+      4.142864990234374
+    ],
+    "n": 16,
+    "n_resamples": 2000,
+    "seed": 42
+  },
+  "paired_diff": {
+    "mean": 0.06976318359375,
+    "median": 0.0517578125,
+    "bootstrap_95": [
+      -0.1066925048828125,
+      0.2401229858398437
+    ],
+    "n": 16,
+    "n_resamples": 2000,
+    "seed": 42
+  },
+  "direct_rate": 0.1875,
+  "composed_rate": 0.1875,
+  "rate_gap": 0.0
+}

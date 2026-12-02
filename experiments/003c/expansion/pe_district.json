@@ -1,0 +1,41 @@
+{
+  "n": 80,
+  "sample": [
+    {
+      "id": "wikidata_pe_district:Q1183",
+      "subject": "Puerto Rico",
+      "prompt": "The capital of Puerto Rico is",
+      "answer": "San Juan",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pe_district",
+      "source_url": "https://www.wikidata.org/wiki/Q1183",
+      "capital_qid": "Q41211",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_pe_district:Q13904",
+      "subject": "Province of Lleida",
+      "prompt": "The capital of Province of Lleida is",
+      "answer": "Lleida",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pe_district",
+      "source_url": "https://www.wikidata.org/wiki/Q13904",
+      "capital_qid": "Q15090",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_pe_district:Q54888",
+      "subject": "Cuenca Province",
+      "prompt": "The capital of Cuenca Province is",
+      "answer": "Cuenca",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_pe_district",
+      "source_url": "https://www.wikidata.org/wiki/Q54888",
+      "capital_qid": "Q15098",
+      "expansion": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "n": 363,
+  "sample": [
+    {
+      "id": "wikidata_dk_muni:Q20770",
+      "subject": "Nordfyn Municipality",
+      "prompt": "The capital of Nordfyn Municipality is",
+      "answer": "Bogense",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_dk_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q20770",
+      "capital_qid": "Q890536",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_dk_muni:Q21006",
+      "subject": "Glostrup Municipality",
+      "prompt": "The capital of Glostrup Municipality is",
+      "answer": "Glostrup",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_dk_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q21006",
+      "capital_qid": "Q3226599",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_dk_muni:Q21101",
+      "subject": "Kolding Municipality",
+      "prompt": "The capital of Kolding Municipality is",
+      "answer": "Kolding",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_dk_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q21101",
+      "capital_qid": "Q27119",
+      "expansion": true
+    }
+  ]
+}

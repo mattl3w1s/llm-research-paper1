@@ -1,0 +1,41 @@
+{
+  "n": 82,
+  "sample": [
+    {
+      "id": "wikidata_be_muni:Q12892",
+      "subject": "Antwerp",
+      "prompt": "The capital of Antwerp is",
+      "answer": "District of Antwerp",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_be_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q12892",
+      "capital_qid": "Q1847918",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_be_muni:Q95004",
+      "subject": "Aiseau-Presles",
+      "prompt": "The capital of Aiseau-Presles is",
+      "answer": "Roselies",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_be_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q95004",
+      "capital_qid": "Q590654",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_be_muni:Q95123",
+      "subject": "Les Bons Villers",
+      "prompt": "The capital of Les Bons Villers is",
+      "answer": "Frasnes-lez-Gosselies",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_be_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q95123",
+      "capital_qid": "Q3086689",
+      "expansion": true
+    }
+  ]
+}

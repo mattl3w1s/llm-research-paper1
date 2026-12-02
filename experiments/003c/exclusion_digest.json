@@ -1,0 +1,13 @@
+{
+  "n_fetched": 5881,
+  "n_unique_ids": 5717,
+  "n_entity_subject_disjoint": 907,
+  "n_answer_disjoint": 615,
+  "n_kept": 615,
+  "curation_policy": "answer_and_entity_disjoint",
+  "sha256": "ee91d929ac2a1ebcf393837370cfeecefdb955fd157fc946d26a8a00bd218d7b",
+  "blocked_ids": 29711,
+  "blocked_subjects": 29751,
+  "blocked_answers": 25633,
+  "out": "<abs-path-redacted>"
+}

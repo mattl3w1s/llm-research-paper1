@@ -1,0 +1,41 @@
+{
+  "n": 52,
+  "sample": [
+    {
+      "id": "wikidata_nl_muni:Q9766",
+      "subject": "Eijsden-Margraten",
+      "prompt": "The capital of Eijsden-Margraten is",
+      "answer": "Eijsden",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_nl_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q9766",
+      "capital_qid": "Q1007134",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_nl_muni:Q9781",
+      "subject": "Sittard-Geleen",
+      "prompt": "The capital of Sittard-Geleen is",
+      "answer": "Sittard",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_nl_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q9781",
+      "capital_qid": "Q73022",
+      "expansion": true
+    },
+    {
+      "id": "wikidata_nl_muni:Q9901",
+      "subject": "Bergen",
+      "prompt": "The capital of Bergen is",
+      "answer": "Alkmaar",
+      "answer_aliases": [],
+      "subject_aliases": [],
+      "class": "wikidata_nl_muni",
+      "source_url": "https://www.wikidata.org/wiki/Q9901",
+      "capital_qid": "Q16977290",
+      "expansion": true
+    }
+  ]
+}
